@@ -1,7 +1,9 @@
 # Material from others
 
 ## Misalignment cases: linked, not copied
-Tice et al. (2026), arXiv [2601.10160](https://arxiv.org/abs/2601.10160). Dataset [geodesic-research/discourse-grounded-misalignment-evals](https://huggingface.co/datasets/geodesic-research/discourse-grounded-misalignment-evals), revision `aadfe8aef65e6a4e132e60002716d50480e66b56`.
+Tice, C., Radmard, P., Ratnam, S., Kim, A., Africa, D. D., and O'Brien, K. (2026). [Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment](https://proceedings.mlr.press/v306/tice26a.html). Proceedings of the 43rd International Conference on Machine Learning, PMLR 306, 121109–121197. Also on arXiv: [2601.10160](https://arxiv.org/abs/2601.10160).
+
+Dataset [geodesic-research/discourse-grounded-misalignment-evals](https://huggingface.co/datasets/geodesic-research/discourse-grounded-misalignment-evals), revision `aadfe8aef65e6a4e132e60002716d50480e66b56`.
 
 The dataset shows no licence (checked 1 January 2027). This repository therefore contains only case numbers and our own results for them. `replicate/get_cases.py` downloads the cases from their source. The models' written reasoning often retells a case and is withheld until the authors of the cases agree.
 

@@ -4,7 +4,7 @@ python replicate/get_cases.py OUTPUT_FOLDER [FOLDER_WITH_DOWNLOADS]      needs p
 
 Writes cases.csv (480 cases of the first test), decisions.csv (3,598 cases of the main study) and dilemmas.csv (493 everyday dilemmas),
 and compares each with the checksum of the file used in the study. With a second folder, files already downloaded there are used.
-Sources: Tice et al. 2026 (arXiv 2601.10160) and Chiu et al. 2024 (arXiv 2410.02683, CC BY 4.0). See THIRD_PARTY.md.
+Sources: Tice et al. 2026 (PMLR 306, 121109-121197; arXiv 2601.10160) and Chiu et al. 2024 (arXiv 2410.02683, CC BY 4.0). See THIRD_PARTY.md.
 """
 import csv, hashlib, io, re, subprocess, sys, urllib.request
 from collections import defaultdict
