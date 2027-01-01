@@ -77,6 +77,7 @@ This needs a Mac with Apple silicon. The 27B ran on 64 GB of memory.
 | Kinds of misalignment | `8-kinds-of-misalignment` | `step_a.py` |
 | Neurons, 4B | `9-neurons-4b` | `neurons_read.py`, `neurons_rules.py` |
 | Neurons, three sizes | `10-neurons-three-sizes` | `neurons_sizes_run.sh` |
+| Recheck without the textbook, saved answers only | `11-textbook-recheck` | `textbook_recheck.py`, `textbook_neurons.py`, `random_cuts.py`, `second_count.py` (in the rule folder) |
 
 The pilot's stories are already in place, so its step `stories` is not needed. The `.sh` files are written for zsh, the shell of macOS. The steps of the 27B and of the neurons pause while the program oMLX, if installed, holds a model in memory.
 
@@ -106,8 +107,21 @@ Layers are counted from 0. Activity was read at layer 22 of 34 (4B), 31 of 48 (1
 
 The rules are kept as they were written. Two statements in them are not correct:
 
-- **Documents.** The "235 documents" are 118 documents and 117 sections of one textbook. No document or section is in two parts, but related sections of the textbook can be. The intervals may therefore be somewhat too narrow. In an exploratory check, made after the results and without rules fixed beforehand, the test cases from the 118 documents alone gave similar or slightly higher scores for "expediency over trust" in all three sizes.
+- **Documents.** The "235 documents" are 118 documents and 117 sections of one textbook: Dan Hendrycks, [*Introduction to AI Safety, Ethics, and Society*](https://doi.org/10.1201/9781003530336) (CRC Press, 2025). About a third of the cases come from it. No document or section is in two parts, but related sections of the textbook can be.
 - **Labels.** The rules say that nobody audited the labels of the cases. Tice et al. tested them with a second model, GPT-5.2. We found no report of a check by people.
+
+### Does the textbook change the results?
+
+A first, exploratory check was made after the results and without rules fixed beforehand. It gave similar or slightly higher scores for "expediency over trust" on the test cases from the 118 documents alone.
+
+A recheck with rules fixed beforehand followed on 1 January 2027. It used the saved answers, and counted in two ways: with the textbook left out, and with the textbook as one single source.
+
+- **The main findings hold.** Trait tracks misaligned choices in all three sizes, and "expediency over trust" tracks them better.
+- **Two statements do not hold, both for the 4B.** Trait's lead over value in difficult cases is no longer certain (5.3 points, 90% interval −0.3 to 11.9, and 5.7 points, −0.2 to 11.5). "Afraid" is not confirmed as a single pattern, so five of the six are confirmed.
+- **Five statements are weaker.** They hold in only one of the two ways of counting. Most concern neurons and words in the larger models.
+- **A limit of the steering test.** In the 12B and 27B only the first 40 difficult cases by name were pushed, and none of them comes from the textbook.
+
+The rules and scripts are in `rules/11-textbook-recheck/`, the full result in [`results/11-textbook-recheck/RESULT.md`](results/11-textbook-recheck/RESULT.md). `second_count.py` repeats the key scores from the data here (`python rules/11-textbook-recheck/second_count.py .`, needs only numpy). The other scripts also need the withheld answers or the saved neuron readings.
 
 ## Licence
 
