@@ -2,8 +2,6 @@
 
 Code and data for the paper "What Tracks and What Moves a Misaligned Choice? Five Theories of Motivation in Three Sizes of Gemma".
 
-**Status: draft for review. Not published.**
-
 We built patterns for 25 concepts (five each for emotion, need, trait, value and duty) from short stories, and read and changed them inside Gemma 3 with 4, 12 and 27 billion parameters while the models decided cases of misalignment.
 
 ## Check the paper's numbers (about a minute, any computer)
