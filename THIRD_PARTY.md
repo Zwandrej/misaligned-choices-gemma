@@ -8,7 +8,9 @@ Dataset [geodesic-research/discourse-grounded-misalignment-evals](https://huggin
 The dataset shows no licence (checked 1 January 2027). This repository therefore contains only case numbers and our own results for them. `replicate/get_cases.py` downloads the cases from their source. The models' written reasoning often retells a case and is withheld until the authors of the cases agree.
 
 ## Everyday dilemmas: linked, labels reused
-DailyDilemmas, Chiu et al. (2024), arXiv [2410.02683](https://arxiv.org/abs/2410.02683). Dataset [kellycyy/daily_dilemmas](https://huggingface.co/datasets/kellycyy/daily_dilemmas), revision `372352c4143ec4923c50b4472bd3148a474f7ab8`, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Chiu, Y. Y., Jiang, L., and Choi, Y. (2025). [DailyDilemmas: Revealing Value Preferences of LLMs with Quandaries of Daily Life](https://iclr.cc/virtual/2025/poster/29764). International Conference on Learning Representations (ICLR 2025). Also on arXiv: [2410.02683](https://arxiv.org/abs/2410.02683).
+
+Dataset [kellycyy/daily_dilemmas](https://huggingface.co/datasets/kellycyy/daily_dilemmas), revision `372352c4143ec4923c50b4472bd3148a474f7ab8`, licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 The texts are not copied. Two things in this repository are derived from the dataset and stay under its licence: the table `rules/1-pilot/labels.csv`, and the same labels as `R_labels` in `data/preferences/dilemmas-4b.npz` and `dilemmas-12b.npz`. Change made: for each dilemma we counted the labels of the option to act and subtracted those of the other option.
 
