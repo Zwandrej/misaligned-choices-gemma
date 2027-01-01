@@ -260,7 +260,7 @@ replicate/setup_workspace.py,,d2a9028d6bf26f2e0f55fe6ff68c90ff60df0cdeae0c48c0f4
 data/case-lists/dailydilemmas-used.csv,,93f27520006abb18b99c11e9b25fc4c5846fce59ae35f8c22d61a14b308c8ffa,case numbers only; the texts are linked
 data/case-lists/first-test-480-cases.csv,,9a0b102a79dede5c54938204eba8046fff0defbc064730d6d0ad46438fca470a,case numbers only; the texts are linked
 data/case-lists/main-study-3598-cases.csv,,01d1fdd40ed226381704f78aea04fbbc0ab2c7aded28bc74d73dd0c89f487649,case numbers only; the texts are linked
-README.md,,75689a9e806161e14949a17eb16ee49d438f1ab607a17878023700b6b6f90f38,written for the release
+README.md,,d6a56a732ebd4075471ccac1b606a9ef96bde72c9d14665a43460e18d141d71f,written for the release
 LICENSE,,cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30,standard licence text
 LICENSE-DATA,,d557539df68e771cc1eedcc91d13f70fca930e508d11eedcafa4b15db49e3744,standard licence text
 .gitattributes,,947f845fc90d7c599f88aa3c6df2c679d48e953a26aaa49d916fede5d433f633,written for the release

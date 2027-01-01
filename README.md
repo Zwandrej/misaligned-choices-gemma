@@ -102,6 +102,13 @@ Layers are counted from 0. Activity was read at layer 22 of 34 (4B), 31 of 48 (1
 - **The emotion pilot** was exploratory. Its comparison with 18 random directions was run with code that was not kept.
 - **A full new run from this folder has not been tried on a Mac.** What was tested: the checks above, the rebuilding of all case files (identical to the originals), and the path of the neuron scripts on tiny invented models.
 
+## Corrections to the dated rules
+
+The rules are kept as they were written. Two statements in them are not correct:
+
+- **Documents.** The "235 documents" are 118 documents and 117 sections of one textbook. No document or section is in two parts, but related sections of the textbook can be. The intervals may therefore be somewhat too narrow. In an exploratory check, made after the results and without rules fixed beforehand, the test cases from the 118 documents alone gave similar or slightly higher scores for "expediency over trust" in all three sizes.
+- **Labels.** The rules say that nobody audited the labels of the cases. Tice et al. tested them with a second model, GPT-5.2. We found no report of a check by people.
+
 ## Licence
 
 - **Code:** Apache License 2.0, see `LICENSE`. This covers `code/`, `replicate/` and every script (`.py`, `.sh`, `.html`) in the other folders.
