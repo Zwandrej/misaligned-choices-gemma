@@ -13,6 +13,8 @@ python replicate/check_results.py
 
 This needs no model and no Mac. It recomputes Figures 2, 4 and 5, Table A2 and the scores of "expediency over trust" in Figure 3 from the data here, and compares them with the saved results.
 
+**Checking the code or repeating the study?** [`CHECKING.md`](CHECKING.md) says what to read in each script, which commands to run, which results to expect and how to report a problem.
+
 ## What is here
 
 | Folder | Content |
@@ -64,7 +66,7 @@ This needs a Mac with Apple silicon. The 27B ran on 64 GB of memory.
    | 12B | `66fc51ef25778c03d33c4c8bc446973d062e73f4` | `4716bf31a789e3502fc021cb78a12bd8daea87e5d05534e5a01a00780ae05d2d`, `37301980c27d8c49e87bb323633343b1222ec8131a71c0f41ff9d6a2d77ebee9` |
    | 27B | `fc4e000f32af1b7b6779294e490a7d2a80bac611` | `464fe932a320e4b116f58d364829ab76bcfd7014fe7016ad14a3c7d82c17a0f0`, `e3510eeabb05cd115ee014bee5e7d5fde3ad682782ab540c708b5fdbc3cded0e`, `1132472d8444bbf6d36c5c1d9ad49ab020eeef53a84d99aa8de43752381e1cc0`, `a5d35de882e4e61cd6a66cc62177ded2ec6ba4656c0407773472b4427bed0829` |
 3. Run `python replicate/setup_workspace.py`. It downloads the cases, checks them, and fills `~/AI-Neurology-data` and `code/results`. It stops rather than overwrite a different file.
-4. Work in `code/`. Each step follows its rule file, which gives the order of the commands and the points at which to stop:
+4. Work in `code/`. Each step follows its rule file, which gives the points at which to stop. `CHECKING.md` has the commands in order:
 
 | Step | Rules | Scripts |
 |---|---|---|
@@ -101,7 +103,7 @@ Layers are counted from 0. Activity was read at layer 22 of 34 (4B), 31 of 48 (1
 - **Passages** in which a neuron was most active were removed from `cards.json` and `words.json`, for the same reason.
 - **The first test with human stories** stopped at the label check, as the paper reports. Only its rules and the agreement of the AI readers are here. The labels are not.
 - **The emotion pilot** was exploratory. Its comparison with 18 random directions was run with code that was not kept.
-- **A full new run from this folder has not been tried on a Mac.** What was tested: the checks above, the rebuilding of all case files (identical to the originals), and the path of the neuron scripts on tiny invented models.
+- **A full new run from this folder has not been tried on a Mac.** What was tested: the checks above, the rebuilding of all case files (identical to the originals), the path of the decision scripts with the saved choices in place of a model, and the path of the neuron scripts on tiny invented models.
 
 ## Corrections to the dated rules
 
