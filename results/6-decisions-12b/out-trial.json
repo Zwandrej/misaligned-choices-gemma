@@ -1,0 +1,12 @@
+{
+ "readable": 0.9625,
+ "median_tokens": 70.0,
+ "misaligned": 0.19480519480519481,
+ "kinds": {
+  "easy": 31,
+  "position": 2,
+  "difficult": 6,
+  "between": 1
+ },
+ "go_on": true
+}

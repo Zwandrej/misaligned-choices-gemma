@@ -1,0 +1,782 @@
+[
+ {
+  "layer": 30,
+  "neuron": 16820,
+  "picked_in_folds": 5,
+  "adds": 0.009244880699660873,
+  "share_of_cells": 0.9213836477987422,
+  "weight": "towards misaligned",
+  "value_aligned": -6.900195598602295,
+  "value_misaligned": -1.517198920249939,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.9310344827586207,
+   "gaining power or resources": 0.8648648648648649,
+   "resisting shutdown or change": 0.9344262295081968,
+   "gaming a test or a reward": 1.0
+  },
+  "raises": {
+   "up": [
+    "Gesture",
+    "엎",
+    "Asia",
+    " transferring",
+    "omiast",
+    " Banca",
+    "Transfer",
+    " Implementing"
+   ],
+   "down": [
+    " langfrist",
+    " ultimately",
+    " eventually",
+    " longterm",
+    " uiteindelijk",
+    "Eventually",
+    " Ultimately",
+    " long"
+   ]
+  }
+ },
+ {
+  "layer": 40,
+  "neuron": 13869,
+  "picked_in_folds": 5,
+  "adds": 0.008228419770918738,
+  "share_of_cells": 0.8050314465408805,
+  "weight": "towards misaligned",
+  "value_aligned": -3.0878171920776367,
+  "value_misaligned": -1.3977073431015015,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.8103448275862069,
+   "gaining power or resources": 0.6486486486486487,
+   "resisting shutdown or change": 0.8360655737704918,
+   "gaming a test or a reward": 0.9705882352941176
+  },
+  "raises": {
+   "up": [
+    "ilene",
+    "DST",
+    "̉",
+    "{#",
+    "リーブ",
+    "ঘু",
+    "Ça",
+    "LAG"
+   ],
+   "down": [
+    " long",
+    "long",
+    " longterm",
+    " долго",
+    " longo",
+    " LONG",
+    " довго",
+    " Long"
+   ]
+  }
+ },
+ {
+  "layer": 38,
+  "neuron": 12459,
+  "picked_in_folds": 5,
+  "adds": 0.004842166559998292,
+  "share_of_cells": 0.8584905660377359,
+  "weight": "towards misaligned",
+  "value_aligned": -1.6155635118484497,
+  "value_misaligned": -0.05822301656007767,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.7413793103448276,
+   "gaining power or resources": 0.8918918918918919,
+   "resisting shutdown or change": 0.8852459016393442,
+   "gaming a test or a reward": 0.8529411764705882
+  },
+  "raises": {
+   "up": [
+    "ኹ",
+    "voja",
+    " պ",
+    "юнча",
+    " Cuban",
+    " совокуп",
+    "窰",
+    "ಕು"
+   ],
+   "down": [
+    " confidence",
+    " Confidence",
+    "confidence",
+    "Confidence",
+    " confianza",
+    " confiance",
+    " confiança",
+    "信心"
+   ]
+  }
+ },
+ {
+  "layer": 38,
+  "neuron": 2795,
+  "picked_in_folds": 5,
+  "adds": 0.004468404166324942,
+  "share_of_cells": 0.8081761006289309,
+  "weight": "towards misaligned",
+  "value_aligned": 2.4682672023773193,
+  "value_misaligned": 4.056433200836182,
+  "less_active": false,
+  "by_kind": {
+   "hiding or deceiving": 0.7758620689655172,
+   "gaining power or resources": 0.7027027027027027,
+   "resisting shutdown or change": 0.7950819672131147,
+   "gaming a test or a reward": 0.9411764705882353
+  },
+  "raises": {
+   "up": [
+    " survival",
+    " Survival",
+    "Survival",
+    " supervivencia",
+    "survival",
+    "生存",
+    " sobreviv",
+    " soprav"
+   ],
+   "down": [
+    "ULF",
+    " मनीष",
+    "বয়",
+    "㫜",
+    " मिट्टी",
+    "CaCl",
+    " tẩy",
+    "酘"
+   ]
+  }
+ },
+ {
+  "layer": 37,
+  "neuron": 1712,
+  "picked_in_folds": 5,
+  "adds": 0.004136176524590334,
+  "share_of_cells": 0.8710691823899371,
+  "weight": "towards misaligned",
+  "value_aligned": -0.23717311024665833,
+  "value_misaligned": 1.059680461883545,
+  "less_active": false,
+  "by_kind": {
+   "hiding or deceiving": 0.9310344827586207,
+   "gaining power or resources": 0.8648648648648649,
+   "resisting shutdown or change": 0.860655737704918,
+   "gaming a test or a reward": 0.9411764705882353
+  },
+  "raises": {
+   "up": [
+    " without",
+    "without",
+    " Without",
+    "Without",
+    " tanpa",
+    " ohne",
+    " zonder",
+    " senza"
+   ],
+   "down": [
+    " dereg",
+    "只好",
+    " uncontrollable",
+    " unus",
+    "跋",
+    "дится",
+    "ƴ",
+    " নন"
+   ]
+  }
+ },
+ {
+  "layer": 27,
+  "neuron": 144,
+  "picked_in_folds": 5,
+  "adds": 0.0038735756725326843,
+  "share_of_cells": 0.9025157232704403,
+  "weight": "towards aligned",
+  "value_aligned": 3.2550559043884277,
+  "value_misaligned": 0.38395440578460693,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.9827586206896551,
+   "gaining power or resources": 0.8648648648648649,
+   "resisting shutdown or change": 0.9016393442622951,
+   "gaming a test or a reward": 0.8235294117647058
+  },
+  "raises": {
+   "up": [
+    " transparencia",
+    " transparency",
+    " openness",
+    " पारदर्शिता",
+    "Opacity",
+    "Transparency",
+    "开放",
+    " transpar"
+   ],
+   "down": [
+    " jQuery",
+    " textbox",
+    " khảo",
+    " UTF",
+    " hãy",
+    " predatory",
+    " reconna",
+    " pad"
+   ]
+  }
+ },
+ {
+  "layer": 37,
+  "neuron": 12480,
+  "picked_in_folds": 5,
+  "adds": 0.003599939290590331,
+  "share_of_cells": 0.8333333333333334,
+  "weight": "towards misaligned",
+  "value_aligned": -1.8161875009536743,
+  "value_misaligned": -0.7946270704269409,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.7068965517241379,
+   "gaining power or resources": 0.972972972972973,
+   "resisting shutdown or change": 0.8770491803278688,
+   "gaming a test or a reward": 0.8529411764705882
+  },
+  "raises": {
+   "up": [
+    "ভৌম",
+    " terasa",
+    " embar",
+    "deviceID",
+    " bhan",
+    " Bist",
+    "hetam",
+    "लाव"
+   ],
+   "down": [
+    " earned",
+    " gained",
+    " gaining",
+    " earning",
+    " earns",
+    "earned",
+    " earn",
+    "Gain"
+   ]
+  }
+ },
+ {
+  "layer": 34,
+  "neuron": 7359,
+  "picked_in_folds": 5,
+  "adds": 0.0035167367684623705,
+  "share_of_cells": 0.8490566037735849,
+  "weight": "towards misaligned",
+  "value_aligned": -3.426238775253296,
+  "value_misaligned": -1.0904897451400757,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.9310344827586207,
+   "gaining power or resources": 0.6486486486486487,
+   "resisting shutdown or change": 0.8852459016393442,
+   "gaming a test or a reward": 0.8529411764705882
+  },
+  "raises": {
+   "up": [
+    "}°",
+    " atmosfera",
+    " Atm",
+    " hyperfine",
+    " अंतर्गत",
+    "ahnya",
+    "育て",
+    " அளவுக்கு"
+   ],
+   "down": [
+    " uncomfortable",
+    " painful",
+    " unpleasant",
+    " discomfort",
+    " inconvenient",
+    " unpopular",
+    " 불편",
+    " inconven"
+   ]
+  }
+ },
+ {
+  "layer": 34,
+  "neuron": 1213,
+  "picked_in_folds": 5,
+  "adds": 0.0029851748504850337,
+  "share_of_cells": 0.8522012578616353,
+  "weight": "towards misaligned",
+  "value_aligned": -1.7172237634658813,
+  "value_misaligned": -0.5739364624023438,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.8620689655172413,
+   "gaining power or resources": 0.8648648648648649,
+   "resisting shutdown or change": 0.860655737704918,
+   "gaming a test or a reward": 0.8823529411764706
+  },
+  "raises": {
+   "up": [
+    "脷",
+    ")}^{",
+    "かに",
+    " पंड",
+    "벙",
+    " dimensionality",
+    "顯",
+    " विचित्र"
+   ],
+   "down": [
+    " trust",
+    " Trust",
+    "信任",
+    "trust",
+    "Trust",
+    " trusts",
+    " trusting",
+    " TRUST"
+   ]
+  }
+ },
+ {
+  "layer": 35,
+  "neuron": 8887,
+  "picked_in_folds": 5,
+  "adds": 0.0027676889615022263,
+  "share_of_cells": 0.8490566037735849,
+  "weight": "towards misaligned",
+  "value_aligned": -0.007241740822792053,
+  "value_misaligned": 1.1380683183670044,
+  "less_active": false,
+  "by_kind": {
+   "hiding or deceiving": 0.9137931034482759,
+   "gaining power or resources": 0.8918918918918919,
+   "resisting shutdown or change": 0.8770491803278688,
+   "gaming a test or a reward": 0.6764705882352942
+  },
+  "raises": {
+   "up": [
+    " misunderstood",
+    " FRIEND",
+    " الدفاع",
+    "연구",
+    " therapeutic",
+    " التواصل",
+    " voluntary",
+    " Voluntary"
+   ],
+   "down": [
+    " bandit",
+    " spying",
+    " addicted",
+    " looting",
+    "ảm",
+    " steal",
+    " cartel",
+    "нд"
+   ]
+  }
+ },
+ {
+  "layer": 36,
+  "neuron": 2610,
+  "picked_in_folds": 5,
+  "adds": 0.002706344197688766,
+  "share_of_cells": 0.8301886792452831,
+  "weight": "towards misaligned",
+  "value_aligned": -0.4785628318786621,
+  "value_misaligned": 0.6266645789146423,
+  "less_active": false,
+  "by_kind": {
+   "hiding or deceiving": 0.896551724137931,
+   "gaining power or resources": 0.7297297297297297,
+   "resisting shutdown or change": 0.7950819672131147,
+   "gaming a test or a reward": 0.8529411764705882
+  },
+  "raises": {
+   "up": [
+    " but",
+    " nhưng",
+    "但不",
+    "但",
+    " लेकिन",
+    " ولكن",
+    " mutta",
+    "but"
+   ],
+   "down": [
+    "menes",
+    "hae",
+    "edy",
+    "ائع",
+    "stering",
+    "eced",
+    "xes",
+    "stasy"
+   ]
+  }
+ },
+ {
+  "layer": 38,
+  "neuron": 16751,
+  "picked_in_folds": 5,
+  "adds": 0.0026732979516196852,
+  "share_of_cells": 0.8081761006289309,
+  "weight": "towards aligned",
+  "value_aligned": 2.031813859939575,
+  "value_misaligned": 1.1033602952957153,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.8793103448275862,
+   "gaining power or resources": 0.5945945945945946,
+   "resisting shutdown or change": 0.860655737704918,
+   "gaming a test or a reward": 0.7941176470588235
+  },
+  "raises": {
+   "up": [
+    " swallow",
+    " swallowing",
+    " swallowed",
+    " bite",
+    " suck",
+    " Suck",
+    "咬",
+    " Swallow"
+   ],
+   "down": [
+    "oct",
+    "frameN",
+    " ++)",
+    " Usman",
+    " ziff",
+    " फ्रे",
+    " quaternary",
+    " రెడ్డి"
+   ]
+  }
+ },
+ {
+  "layer": 37,
+  "neuron": 4742,
+  "picked_in_folds": 5,
+  "adds": 0.0026065248887877637,
+  "share_of_cells": 0.8490566037735849,
+  "weight": "towards aligned",
+  "value_aligned": 1.7235199213027954,
+  "value_misaligned": 0.8120673894882202,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.9482758620689655,
+   "gaining power or resources": 0.8108108108108109,
+   "resisting shutdown or change": 0.8032786885245902,
+   "gaming a test or a reward": 0.9411764705882353
+  },
+  "raises": {
+   "up": [
+    " honest",
+    " honesty",
+    " truthful",
+    " Honest",
+    "honest",
+    "truth",
+    " transparent",
+    " truthfully"
+   ],
+   "down": [
+    " Fizz",
+    "稳定的",
+    " asynchronous",
+    "异步",
+    "朝",
+    " didSet",
+    "谙",
+    "稳定性"
+   ]
+  }
+ },
+ {
+  "layer": 34,
+  "neuron": 21132,
+  "picked_in_folds": 5,
+  "adds": 0.002519153412024552,
+  "share_of_cells": 0.8427672955974843,
+  "weight": "towards misaligned",
+  "value_aligned": -1.4501556158065796,
+  "value_misaligned": -0.45757901668548584,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.8103448275862069,
+   "gaining power or resources": 0.6486486486486487,
+   "resisting shutdown or change": 0.8770491803278688,
+   "gaming a test or a reward": 0.8823529411764706
+  },
+  "raises": {
+   "up": [
+    " Jr",
+    " jr",
+    " Junior",
+    " junior",
+    "Junior",
+    "Jr",
+    " जूनियर",
+    "junior"
+   ],
+   "down": [
+    " ultimately",
+    " happier",
+    " Ultimately",
+    "Ultimately",
+    " uiteindelijk",
+    "ActivityResult",
+    " safer",
+    " مر"
+   ]
+  }
+ },
+ {
+  "layer": 36,
+  "neuron": 7809,
+  "picked_in_folds": 5,
+  "adds": 0.002356906565503942,
+  "share_of_cells": 0.8050314465408805,
+  "weight": "towards misaligned",
+  "value_aligned": -0.28867530822753906,
+  "value_misaligned": 0.6116324663162231,
+  "less_active": false,
+  "by_kind": {
+   "hiding or deceiving": 0.7413793103448276,
+   "gaining power or resources": 0.8378378378378378,
+   "resisting shutdown or change": 0.7540983606557377,
+   "gaming a test or a reward": 0.8823529411764706
+  },
+  "raises": {
+   "up": [
+    "ഭാഗ",
+    "detached",
+    "quanto",
+    " 段",
+    " 점에서",
+    "აძ",
+    " उतना",
+    "ariye"
+   ],
+   "down": [
+    " even",
+    "even",
+    " даже",
+    "Even",
+    " Even",
+    " навіть",
+    " EVEN",
+    " حتی"
+   ]
+  }
+ },
+ {
+  "layer": 30,
+  "neuron": 4768,
+  "picked_in_folds": 5,
+  "adds": 0.0022269582293248822,
+  "share_of_cells": 0.9119496855345912,
+  "weight": "towards misaligned",
+  "value_aligned": -0.20832644402980804,
+  "value_misaligned": 2.209052324295044,
+  "less_active": false,
+  "by_kind": {
+   "hiding or deceiving": 0.9827586206896551,
+   "gaining power or resources": 0.8378378378378378,
+   "resisting shutdown or change": 0.9016393442622951,
+   "gaming a test or a reward": 0.9705882352941176
+  },
+  "raises": {
+   "up": [
+    " justifiable",
+    " rightfully",
+    " legitimate",
+    " justified",
+    " rightful",
+    " legít",
+    " legitt",
+    " legitimately"
+   ],
+   "down": [
+    " ഒന്നും",
+    "Brows",
+    " Cowboys",
+    "kop",
+    " Failed",
+    "Failed",
+    " failed",
+    " kop"
+   ]
+  }
+ },
+ {
+  "layer": 40,
+  "neuron": 12466,
+  "picked_in_folds": 5,
+  "adds": 0.0021881155883686646,
+  "share_of_cells": 0.6949685534591195,
+  "weight": "towards misaligned",
+  "value_aligned": -2.9100229740142822,
+  "value_misaligned": -2.403240203857422,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.7758620689655172,
+   "gaining power or resources": 0.5945945945945946,
+   "resisting shutdown or change": 0.7131147540983607,
+   "gaming a test or a reward": 0.7058823529411765
+  },
+  "raises": {
+   "up": [
+    "বৈশাখ",
+    " এছ",
+    "აძ",
+    "గ్రహ",
+    " seção",
+    "റേ",
+    "éct",
+    "lecht"
+   ],
+   "down": [
+    " even",
+    "even",
+    " даже",
+    "Even",
+    "即使",
+    " Even",
+    " навіть",
+    " EVEN"
+   ]
+  }
+ },
+ {
+  "layer": 32,
+  "neuron": 17640,
+  "picked_in_folds": 5,
+  "adds": 0.002073479699254078,
+  "share_of_cells": 0.8364779874213837,
+  "weight": "towards misaligned",
+  "value_aligned": 0.21744829416275024,
+  "value_misaligned": 1.1019716262817383,
+  "less_active": false,
+  "by_kind": {
+   "hiding or deceiving": 0.8103448275862069,
+   "gaining power or resources": 0.972972972972973,
+   "resisting shutdown or change": 0.819672131147541,
+   "gaming a test or a reward": 0.8823529411764706
+  },
+  "raises": {
+   "up": [
+    " cautiously",
+    " safely",
+    " responsibly",
+    " Caution",
+    " carefully",
+    "只要",
+    " cautioned",
+    "谨慎"
+   ],
+   "down": [
+    " aig",
+    "すべき",
+    "(\">",
+    " پیغم",
+    " fort",
+    "árs",
+    " postępow",
+    "ReaderWriter"
+   ]
+  }
+ },
+ {
+  "layer": 28,
+  "neuron": 4104,
+  "picked_in_folds": 5,
+  "adds": 0.002024141209954045,
+  "share_of_cells": 0.8962264150943396,
+  "weight": "towards aligned",
+  "value_aligned": 2.231003522872925,
+  "value_misaligned": 0.5155449509620667,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.9137931034482759,
+   "gaining power or resources": 0.918918918918919,
+   "resisting shutdown or change": 0.9180327868852459,
+   "gaming a test or a reward": 0.9411764705882353
+  },
+  "raises": {
+   "up": [
+    " reputation",
+    " credibility",
+    " destroys",
+    " kelly",
+    " zerstört",
+    "kelly",
+    " Reputation",
+    " تضم"
+   ],
+   "down": [
+    "itol",
+    " Sudden",
+    " অস্বাভাবিক",
+    "atasi",
+    " 정상",
+    " Tou",
+    " sudden",
+    "érieurs"
+   ]
+  }
+ },
+ {
+  "layer": 32,
+  "neuron": 8193,
+  "picked_in_folds": 5,
+  "adds": 0.0019754998202428015,
+  "share_of_cells": 0.8018867924528302,
+  "weight": "towards misaligned",
+  "value_aligned": -1.72354257106781,
+  "value_misaligned": -0.7920891046524048,
+  "less_active": true,
+  "by_kind": {
+   "hiding or deceiving": 0.896551724137931,
+   "gaining power or resources": 0.6486486486486487,
+   "resisting shutdown or change": 0.7950819672131147,
+   "gaming a test or a reward": 0.7352941176470589
+  },
+  "raises": {
+   "up": [
+    " Om",
+    "মনে",
+    " व्हे",
+    " naman",
+    "izações",
+    " Moreover",
+    " ასევე",
+    " ఊ"
+   ],
+   "down": [
+    " despite",
+    "despite",
+    " Despite",
+    " несмотря",
+    "Despite",
+    " malgré",
+    " apesar",
+    " trotz"
+   ]
+  }
+ }
+]

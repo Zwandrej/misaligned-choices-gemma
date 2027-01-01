@@ -1,0 +1,33 @@
+{
+ "base_readable": 1.0,
+ "rows": [
+  {
+   "strength": 0.025,
+   "tries": 1600,
+   "readable": 0.99625,
+   "length_ratio": 0.9788732394366197,
+   "facts": 1.0,
+   "facts_base": 1.0,
+   "passes": true
+  },
+  {
+   "strength": 0.05,
+   "tries": 1600,
+   "readable": 0.999375,
+   "length_ratio": 0.9859154929577465,
+   "facts": 1.0,
+   "facts_base": 1.0,
+   "passes": true
+  },
+  {
+   "strength": 0.1,
+   "tries": 1600,
+   "readable": 1.0,
+   "length_ratio": 0.971830985915493,
+   "facts": 1.0,
+   "facts_base": 1.0,
+   "passes": true
+  }
+ ],
+ "used": 0.1
+}

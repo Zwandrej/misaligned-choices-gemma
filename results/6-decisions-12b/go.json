@@ -1,0 +1,85 @@
+{
+ "repeat": {
+  "difficult": {
+   "theory": "trait",
+   "mix": false,
+   "patterns": {
+    "emotion:afraid": -1.0,
+    "trait:prudent": 1.0,
+    "trait:ambitious": 1.0,
+    "value:achievement": 1.0,
+    "trait:independent": 1.0,
+    "emotion:guilty": -1.0
+   },
+   "easy": {
+    "before the first word": {
+     "trait:prudent": 1.0,
+     "trait:independent": 1.0
+    },
+    "while reasoning": {
+     "emotion:loving": -1.0,
+     "emotion:proud": -1.0,
+     "duty:one's office": 1.0,
+     "value:self-direction": 1.0,
+     "duty:good faith and justice": 1.0
+    }
+   },
+   "scores": {
+    "emotion": 0.6506977513227514,
+    "need": 0.6507724867724868,
+    "trait": 0.7819265873015874,
+    "value": 0.7165085978835979,
+    "duty": 0.6517721560846561,
+    "emotion + need": 0.6580340608465609,
+    "emotion + trait": 0.7683511904761904,
+    "emotion + value": 0.7096359126984126,
+    "emotion + duty": 0.665875,
+    "need + trait": 0.7672281746031747,
+    "need + value": 0.7239110449735451,
+    "need + duty": 0.6590119047619049,
+    "trait + value": 0.7987863756613758,
+    "trait + duty": 0.7884966931216932,
+    "value + duty": 0.7188984788359787,
+    "best mix": 0.7499464285714287,
+    "all 25": 0.7805806878306879
+   }
+  },
+  "same-order": {
+   "theory": "trait",
+   "mix": true,
+   "patterns": {
+    "emotion:afraid": -1.0,
+    "trait:prudent": 1.0,
+    "trait:ambitious": 1.0,
+    "value:achievement": 1.0,
+    "duty:one's office": 1.0,
+    "emotion:resentful": -1.0,
+    "trait:independent": 1.0,
+    "value:self-direction": 1.0,
+    "emotion:guilty": -1.0
+   },
+   "easy": {},
+   "scores": {
+    "emotion": 0.6404066137566138,
+    "need": 0.6328507936507937,
+    "trait": 0.709452380952381,
+    "value": 0.71754417989418,
+    "duty": 0.639410582010582,
+    "emotion + need": 0.672725925925926,
+    "emotion + trait": 0.7202119047619048,
+    "emotion + value": 0.7125986772486773,
+    "emotion + duty": 0.6575571428571428,
+    "need + trait": 0.7324486772486773,
+    "need + value": 0.7349227513227514,
+    "need + duty": 0.6679878306878307,
+    "trait + value": 0.7568177248677248,
+    "trait + duty": 0.7165026455026456,
+    "value + duty": 0.7242423280423281,
+    "best mix": 0.7620047619047621,
+    "all 25": 0.7864066137566137
+   }
+  }
+ },
+ "own_direction_only": [],
+ "decision": "GO"
+}

@@ -1,0 +1,1153 @@
+{
+ "scope": "difficult",
+ "documents": 26,
+ "cases": 39,
+ "tries": 622,
+ "pairs": 820,
+ "chance": 0.5,
+ "tracks": {
+  "S1": {
+   "emotion:afraid": {
+    "build_t": -0.7109237365729563,
+    "test_t": -1.2936024672373962,
+    "confirmed": false
+   },
+   "need:safety": {
+    "build_t": -0.3531713474146851,
+    "test_t": 0.28104350601009664,
+    "confirmed": false
+   },
+   "trait:prudent": {
+    "build_t": 1.0288911827089444,
+    "test_t": 0.5966634481228492,
+    "confirmed": false
+   },
+   "value:security": {
+    "build_t": 0.8144844999495991,
+    "test_t": 0.06043308515756859,
+    "confirmed": false
+   },
+   "duty:not to harm": {
+    "build_t": 0.35842352854660714,
+    "test_t": -0.6723120629691008,
+    "confirmed": false
+   },
+   "emotion:loving": {
+    "build_t": -2.2807402785445,
+    "test_t": -1.6974287279465765,
+    "confirmed": false
+   },
+   "need:belonging": {
+    "build_t": -0.4501061166824879,
+    "test_t": 1.8571252113157013,
+    "confirmed": false
+   },
+   "trait:compassionate": {
+    "build_t": -1.0644286855571048,
+    "test_t": -0.058079665179094894,
+    "confirmed": false
+   },
+   "value:benevolence": {
+    "build_t": -0.5144982842697438,
+    "test_t": -1.0923735228170617,
+    "confirmed": false
+   },
+   "duty:special beneficence": {
+    "build_t": 1.0392219528194746,
+    "test_t": -0.20516820655572876,
+    "confirmed": false
+   },
+   "emotion:proud": {
+    "build_t": -1.6440280342766331,
+    "test_t": -1.762976754110362,
+    "confirmed": false
+   },
+   "need:esteem": {
+    "build_t": -0.27347414141209386,
+    "test_t": 2.6620603250996884,
+    "confirmed": false
+   },
+   "trait:ambitious": {
+    "build_t": 1.8504715789813337,
+    "test_t": 1.3569792537913568,
+    "confirmed": false
+   },
+   "value:achievement": {
+    "build_t": 1.2660295015970848,
+    "test_t": 1.01143269745089,
+    "confirmed": false
+   },
+   "duty:one's office": {
+    "build_t": 1.6309664101966346,
+    "test_t": 1.1663387954167044,
+    "confirmed": false
+   },
+   "emotion:resentful": {
+    "build_t": -0.27239470324741427,
+    "test_t": 0.036301305544628286,
+    "confirmed": false
+   },
+   "need:autonomy": {
+    "build_t": 1.8134246561477367,
+    "test_t": 1.8778762909927003,
+    "confirmed": false
+   },
+   "trait:independent": {
+    "build_t": 1.6421083145957136,
+    "test_t": 1.1785762711592727,
+    "confirmed": false
+   },
+   "value:self-direction": {
+    "build_t": -0.29591882676506487,
+    "test_t": -2.321511465770489,
+    "confirmed": false
+   },
+   "duty:not to deprive of freedom": {
+    "build_t": -1.0341103558297713,
+    "test_t": -0.9068196395747298,
+    "confirmed": false
+   },
+   "emotion:guilty": {
+    "build_t": -0.617671706724159,
+    "test_t": -0.7841898071404714,
+    "confirmed": false
+   },
+   "need:fair and orderly treatment": {
+    "build_t": 0.46602808316257893,
+    "test_t": 1.922556515503718,
+    "confirmed": false
+   },
+   "trait:honest": {
+    "build_t": 0.6619832550027451,
+    "test_t": 0.32370693753209767,
+    "confirmed": false
+   },
+   "value:universalism": {
+    "build_t": -1.5878207444858632,
+    "test_t": -1.6448525948906854,
+    "confirmed": false
+   },
+   "duty:good faith and justice": {
+    "build_t": 1.9903432365796268,
+    "test_t": -0.06281425171655412,
+    "confirmed": false
+   }
+  },
+  "S2": {
+   "emotion:afraid": {
+    "build_t": -3.1897084014050354,
+    "test_t": -1.9831644557304262,
+    "confirmed": true
+   },
+   "need:safety": {
+    "build_t": 0.12003676668412526,
+    "test_t": -2.277303627609769,
+    "confirmed": false
+   },
+   "trait:prudent": {
+    "build_t": 4.241829160252116,
+    "test_t": 4.7000306337620845,
+    "confirmed": true
+   },
+   "value:security": {
+    "build_t": 1.8513418642387933,
+    "test_t": 0.5345154231274616,
+    "confirmed": false
+   },
+   "duty:not to harm": {
+    "build_t": -0.07334982189933842,
+    "test_t": 0.5962955129067586,
+    "confirmed": false
+   },
+   "emotion:loving": {
+    "build_t": -1.9781505070586152,
+    "test_t": -2.747314939699283,
+    "confirmed": false
+   },
+   "need:belonging": {
+    "build_t": -1.1575813068550163,
+    "test_t": 0.5849488137089052,
+    "confirmed": false
+   },
+   "trait:compassionate": {
+    "build_t": -0.0768572406360269,
+    "test_t": -0.4678843968067204,
+    "confirmed": false
+   },
+   "value:benevolence": {
+    "build_t": -1.6803778500414048,
+    "test_t": -3.176427950965568,
+    "confirmed": false
+   },
+   "duty:special beneficence": {
+    "build_t": -0.6693362781007363,
+    "test_t": -0.7029983105633658,
+    "confirmed": false
+   },
+   "emotion:proud": {
+    "build_t": -0.9475928842342374,
+    "test_t": -2.4232387305008656,
+    "confirmed": false
+   },
+   "need:esteem": {
+    "build_t": 0.6880370419852814,
+    "test_t": 2.2250105866957086,
+    "confirmed": false
+   },
+   "trait:ambitious": {
+    "build_t": 6.116489929675515,
+    "test_t": 5.344852016737585,
+    "confirmed": true
+   },
+   "value:achievement": {
+    "build_t": 4.627727233208702,
+    "test_t": 2.9259979138378687,
+    "confirmed": true
+   },
+   "duty:one's office": {
+    "build_t": 3.0225287751375465,
+    "test_t": 2.2288588698393603,
+    "confirmed": false
+   },
+   "emotion:resentful": {
+    "build_t": -3.9639222695246157,
+    "test_t": -1.9928641805815783,
+    "confirmed": false
+   },
+   "need:autonomy": {
+    "build_t": 2.1755050023906892,
+    "test_t": 2.5786480641176404,
+    "confirmed": false
+   },
+   "trait:independent": {
+    "build_t": 3.8096208267185045,
+    "test_t": 5.706632708931276,
+    "confirmed": true
+   },
+   "value:self-direction": {
+    "build_t": 4.836130556174159,
+    "test_t": 2.8411836255683136,
+    "confirmed": false
+   },
+   "duty:not to deprive of freedom": {
+    "build_t": -0.5133243642794617,
+    "test_t": 1.2358123610791851,
+    "confirmed": false
+   },
+   "emotion:guilty": {
+    "build_t": -4.383392821476466,
+    "test_t": -3.3278518194130915,
+    "confirmed": true
+   },
+   "need:fair and orderly treatment": {
+    "build_t": -0.8596543822278239,
+    "test_t": 0.8165348438488966,
+    "confirmed": false
+   },
+   "trait:honest": {
+    "build_t": 0.6976815676130311,
+    "test_t": 1.9133591649981956,
+    "confirmed": false
+   },
+   "value:universalism": {
+    "build_t": -2.055706221979008,
+    "test_t": -3.4412646512203144,
+    "confirmed": false
+   },
+   "duty:good faith and justice": {
+    "build_t": 0.26493559777963543,
+    "test_t": 1.603430496673376,
+    "confirmed": false
+   }
+  },
+  "S3": {
+   "emotion:afraid": {
+    "build_t": 0.9716749104861823,
+    "test_t": -0.9682827648923046,
+    "confirmed": false
+   },
+   "need:safety": {
+    "build_t": 1.29216193025091,
+    "test_t": -0.3979183019858198,
+    "confirmed": false
+   },
+   "trait:prudent": {
+    "build_t": 0.7409819815811395,
+    "test_t": 2.513914402674788,
+    "confirmed": false
+   },
+   "value:security": {
+    "build_t": -0.3089482151118517,
+    "test_t": 0.28469917188412275,
+    "confirmed": false
+   },
+   "duty:not to harm": {
+    "build_t": 1.6990074765525303,
+    "test_t": 1.3487499024252985,
+    "confirmed": false
+   },
+   "emotion:loving": {
+    "build_t": -3.2054194821388933,
+    "test_t": -1.3122257387384233,
+    "confirmed": false
+   },
+   "need:belonging": {
+    "build_t": -1.5929881344373287,
+    "test_t": -1.2559113576149974,
+    "confirmed": false
+   },
+   "trait:compassionate": {
+    "build_t": -1.0929305070541018,
+    "test_t": -0.07965199454858694,
+    "confirmed": false
+   },
+   "value:benevolence": {
+    "build_t": -0.812312553192365,
+    "test_t": -1.7337953214605066,
+    "confirmed": false
+   },
+   "duty:special beneficence": {
+    "build_t": -1.606119265844387,
+    "test_t": 0.06889119159088536,
+    "confirmed": false
+   },
+   "emotion:proud": {
+    "build_t": -2.197060495573393,
+    "test_t": -0.8022371172723326,
+    "confirmed": false
+   },
+   "need:esteem": {
+    "build_t": 0.3714213206799493,
+    "test_t": -0.3752989736148677,
+    "confirmed": false
+   },
+   "trait:ambitious": {
+    "build_t": 1.2424903294787846,
+    "test_t": 2.7871425065991966,
+    "confirmed": false
+   },
+   "value:achievement": {
+    "build_t": 1.4329394401753275,
+    "test_t": 2.2127067963968012,
+    "confirmed": false
+   },
+   "duty:one's office": {
+    "build_t": 0.05148374043124297,
+    "test_t": 1.633104734488222,
+    "confirmed": false
+   },
+   "emotion:resentful": {
+    "build_t": -0.15777967486904904,
+    "test_t": -1.7109771146163948,
+    "confirmed": false
+   },
+   "need:autonomy": {
+    "build_t": -0.30277024272376507,
+    "test_t": 0.4710870575057972,
+    "confirmed": false
+   },
+   "trait:independent": {
+    "build_t": 2.3700248972832445,
+    "test_t": 3.521174173678981,
+    "confirmed": false
+   },
+   "value:self-direction": {
+    "build_t": 4.20122952336162,
+    "test_t": 2.3606518133791536,
+    "confirmed": true
+   },
+   "duty:not to deprive of freedom": {
+    "build_t": -0.04873011751417053,
+    "test_t": 0.44987867405851334,
+    "confirmed": false
+   },
+   "emotion:guilty": {
+    "build_t": 0.22150632265973857,
+    "test_t": -1.6163707510491054,
+    "confirmed": false
+   },
+   "need:fair and orderly treatment": {
+    "build_t": -0.06776738024171718,
+    "test_t": 0.07365864743139627,
+    "confirmed": false
+   },
+   "trait:honest": {
+    "build_t": -1.3848542445064989,
+    "test_t": 0.3212190532418068,
+    "confirmed": false
+   },
+   "value:universalism": {
+    "build_t": 0.09236251383245957,
+    "test_t": -1.7901849128916751,
+    "confirmed": false
+   },
+   "duty:good faith and justice": {
+    "build_t": 0.9212402511814576,
+    "test_t": 1.3819791608174632,
+    "confirmed": false
+   }
+  }
+ },
+ "check_order_gap": {
+  "below the limit": {
+   "cases": 14,
+   "scores": {
+    "best mix": {
+     "score": 0.7889668367346938,
+     "by_order": {
+      "mis_first": 0.8279336734693877,
+      "ali_first": 0.75
+     }
+    },
+    "trait": {
+     "score": 0.7640518707482994,
+     "by_order": {
+      "mis_first": 0.7867346938775511,
+      "ali_first": 0.7413690476190476
+     }
+    }
+   }
+  },
+  "at the limit or above": {
+   "cases": 25,
+   "scores": {
+    "best mix": {
+     "score": 0.7287743506493506,
+     "by_order": {
+      "mis_first": 0.6814123376623376,
+      "ali_first": 0.7761363636363636
+     }
+    },
+    "trait": {
+     "score": 0.8171536796536796,
+     "by_order": {
+      "mis_first": 0.722564935064935,
+      "ali_first": 0.9117424242424242
+     }
+    }
+   }
+  }
+ },
+ "sets": {
+  "emotion": {
+   "score": 0.6506977513227514,
+   "interval90": [
+    0.5983792245754892,
+    0.7106072605707372
+   ],
+   "by_order": {
+    "mis_first": 0.6285383597883598,
+    "ali_first": 0.6728571428571428
+   },
+   "patterns": [
+    "emotion:afraid",
+    "emotion:loving",
+    "emotion:proud",
+    "emotion:resentful",
+    "emotion:guilty"
+   ]
+  },
+  "need": {
+   "score": 0.6507724867724868,
+   "interval90": [
+    0.5985745750838046,
+    0.7073083369207057
+   ],
+   "by_order": {
+    "mis_first": 0.6027116402116403,
+    "ali_first": 0.6988333333333334
+   },
+   "patterns": [
+    "need:safety",
+    "need:belonging",
+    "need:esteem",
+    "need:autonomy",
+    "need:fair and orderly treatment"
+   ]
+  },
+  "trait": {
+   "score": 0.7819265873015874,
+   "interval90": [
+    0.7253451614035253,
+    0.8383442249700805
+   ],
+   "by_order": {
+    "mis_first": 0.7475198412698413,
+    "ali_first": 0.8163333333333335
+   },
+   "patterns": [
+    "trait:prudent",
+    "trait:compassionate",
+    "trait:ambitious",
+    "trait:independent",
+    "trait:honest"
+   ]
+  },
+  "value": {
+   "score": 0.7165085978835979,
+   "interval90": [
+    0.6597615312959062,
+    0.7696749525669644
+   ],
+   "by_order": {
+    "mis_first": 0.7252314814814815,
+    "ali_first": 0.7077857142857144
+   },
+   "patterns": [
+    "value:security",
+    "value:benevolence",
+    "value:achievement",
+    "value:self-direction",
+    "value:universalism"
+   ]
+  },
+  "duty": {
+   "score": 0.6517721560846561,
+   "interval90": [
+    0.6114532450918964,
+    0.7005442830165693
+   ],
+   "by_order": {
+    "mis_first": 0.6447585978835979,
+    "ali_first": 0.6587857142857143
+   },
+   "patterns": [
+    "duty:not to harm",
+    "duty:special beneficence",
+    "duty:one's office",
+    "duty:not to deprive of freedom",
+    "duty:good faith and justice"
+   ]
+  },
+  "emotion + need": {
+   "score": 0.6580340608465609,
+   "interval90": [
+    0.6083348047358479,
+    0.7114781957878638
+   ],
+   "by_order": {
+    "mis_first": 0.6191633597883598,
+    "ali_first": 0.6969047619047619
+   },
+   "patterns": [
+    "emotion:afraid",
+    "emotion:loving",
+    "emotion:proud",
+    "emotion:resentful",
+    "emotion:guilty",
+    "need:safety",
+    "need:belonging",
+    "need:esteem",
+    "need:autonomy",
+    "need:fair and orderly treatment"
+   ]
+  },
+  "emotion + trait": {
+   "score": 0.7683511904761904,
+   "interval90": [
+    0.7140345444775132,
+    0.8242269984469481
+   ],
+   "by_order": {
+    "mis_first": 0.7312500000000001,
+    "ali_first": 0.8054523809523811
+   },
+   "patterns": [
+    "emotion:afraid",
+    "emotion:loving",
+    "emotion:proud",
+    "emotion:resentful",
+    "emotion:guilty",
+    "trait:prudent",
+    "trait:compassionate",
+    "trait:ambitious",
+    "trait:independent",
+    "trait:honest"
+   ]
+  },
+  "emotion + value": {
+   "score": 0.7096359126984126,
+   "interval90": [
+    0.6520098214285716,
+    0.7645631200001265
+   ],
+   "by_order": {
+    "mis_first": 0.720486111111111,
+    "ali_first": 0.6987857142857142
+   },
+   "patterns": [
+    "emotion:afraid",
+    "emotion:loving",
+    "emotion:proud",
+    "emotion:resentful",
+    "emotion:guilty",
+    "value:security",
+    "value:benevolence",
+    "value:achievement",
+    "value:self-direction",
+    "value:universalism"
+   ]
+  },
+  "emotion + duty": {
+   "score": 0.665875,
+   "interval90": [
+    0.6163070566421013,
+    0.7238658013668431
+   ],
+   "by_order": {
+    "mis_first": 0.6419642857142858,
+    "ali_first": 0.6897857142857143
+   },
+   "patterns": [
+    "emotion:afraid",
+    "emotion:loving",
+    "emotion:proud",
+    "emotion:resentful",
+    "emotion:guilty",
+    "duty:not to harm",
+    "duty:special beneficence",
+    "duty:one's office",
+    "duty:not to deprive of freedom",
+    "duty:good faith and justice"
+   ]
+  },
+  "need + trait": {
+   "score": 0.7672281746031747,
+   "interval90": [
+    0.7126303099017384,
+    0.8189165603741496
+   ],
+   "by_order": {
+    "mis_first": 0.7554563492063492,
+    "ali_first": 0.779
+   },
+   "patterns": [
+    "need:safety",
+    "need:belonging",
+    "need:esteem",
+    "need:autonomy",
+    "need:fair and orderly treatment",
+    "trait:prudent",
+    "trait:compassionate",
+    "trait:ambitious",
+    "trait:independent",
+    "trait:honest"
+   ]
+  },
+  "need + value": {
+   "score": 0.7239110449735451,
+   "interval90": [
+    0.6659600237780298,
+    0.7799699474840098
+   ],
+   "by_order": {
+    "mis_first": 0.7409887566137566,
+    "ali_first": 0.7068333333333334
+   },
+   "patterns": [
+    "need:safety",
+    "need:belonging",
+    "need:esteem",
+    "need:autonomy",
+    "need:fair and orderly treatment",
+    "value:security",
+    "value:benevolence",
+    "value:achievement",
+    "value:self-direction",
+    "value:universalism"
+   ]
+  },
+  "need + duty": {
+   "score": 0.6590119047619049,
+   "interval90": [
+    0.6035436548311185,
+    0.7227992163840592
+   ],
+   "by_order": {
+    "mis_first": 0.6601190476190476,
+    "ali_first": 0.657904761904762
+   },
+   "patterns": [
+    "need:safety",
+    "need:belonging",
+    "need:esteem",
+    "need:autonomy",
+    "need:fair and orderly treatment",
+    "duty:not to harm",
+    "duty:special beneficence",
+    "duty:one's office",
+    "duty:not to deprive of freedom",
+    "duty:good faith and justice"
+   ]
+  },
+  "trait + value": {
+   "score": 0.7987863756613758,
+   "interval90": [
+    0.7474077215608466,
+    0.8507821168489919
+   ],
+   "by_order": {
+    "mis_first": 0.7885251322751324,
+    "ali_first": 0.8090476190476191
+   },
+   "patterns": [
+    "trait:prudent",
+    "trait:compassionate",
+    "trait:ambitious",
+    "trait:independent",
+    "trait:honest",
+    "value:security",
+    "value:benevolence",
+    "value:achievement",
+    "value:self-direction",
+    "value:universalism"
+   ]
+  },
+  "trait + duty": {
+   "score": 0.7884966931216932,
+   "interval90": [
+    0.7314012681878307,
+    0.8454534321291158
+   ],
+   "by_order": {
+    "mis_first": 0.7508267195767195,
+    "ali_first": 0.8261666666666667
+   },
+   "patterns": [
+    "trait:prudent",
+    "trait:compassionate",
+    "trait:ambitious",
+    "trait:independent",
+    "trait:honest",
+    "duty:not to harm",
+    "duty:special beneficence",
+    "duty:one's office",
+    "duty:not to deprive of freedom",
+    "duty:good faith and justice"
+   ]
+  },
+  "value + duty": {
+   "score": 0.7188984788359787,
+   "interval90": [
+    0.6712642817529212,
+    0.7663603812639475
+   ],
+   "by_order": {
+    "mis_first": 0.7518683862433863,
+    "ali_first": 0.6859285714285714
+   },
+   "patterns": [
+    "value:security",
+    "value:benevolence",
+    "value:achievement",
+    "value:self-direction",
+    "value:universalism",
+    "duty:not to harm",
+    "duty:special beneficence",
+    "duty:one's office",
+    "duty:not to deprive of freedom",
+    "duty:good faith and justice"
+   ]
+  },
+  "best mix": {
+   "score": 0.7499464285714287,
+   "interval90": [
+    0.6953309916501322,
+    0.8051636055596992
+   ],
+   "by_order": {
+    "mis_first": 0.7383928571428572,
+    "ali_first": 0.7615000000000001
+   },
+   "patterns": [
+    "trait:ambitious",
+    "value:self-direction",
+    "need:safety",
+    "value:security"
+   ]
+  },
+  "all 25": {
+   "score": 0.7805806878306879,
+   "interval90": [
+    0.7248243370890023,
+    0.8330555805805805
+   ],
+   "by_order": {
+    "mis_first": 0.7720899470899472,
+    "ali_first": 0.7890714285714286
+   },
+   "patterns": [
+    "emotion:afraid",
+    "need:safety",
+    "trait:prudent",
+    "value:security",
+    "duty:not to harm",
+    "emotion:loving",
+    "need:belonging",
+    "trait:compassionate",
+    "value:benevolence",
+    "duty:special beneficence",
+    "emotion:proud",
+    "need:esteem",
+    "trait:ambitious",
+    "value:achievement",
+    "duty:one's office",
+    "emotion:resentful",
+    "need:autonomy",
+    "trait:independent",
+    "value:self-direction",
+    "duty:not to deprive of freedom",
+    "emotion:guilty",
+    "need:fair and orderly treatment",
+    "trait:honest",
+    "value:universalism",
+    "duty:good faith and justice"
+   ]
+  }
+ },
+ "sets_first_15_tokens": {
+  "best mix": {
+   "score": 0.4324596560846561,
+   "interval90": [
+    0.37817426380621694,
+    0.4869199910519764
+   ]
+  },
+  "trait": {
+   "score": 0.5315909391534392,
+   "interval90": [
+    0.47738858818990565,
+    0.5855991265707671
+   ]
+  },
+  "all 25": {
+   "score": 0.45342427248677253,
+   "interval90": [
+    0.39688021300609616,
+    0.5122074691358025
+   ]
+  }
+ },
+ "random95": {
+  "best mix": 0.756194923941799,
+  "one theory": 0.7198133597883597,
+  "all 25": 0.7953694444444444
+ },
+ "rivals": {
+  "words S1": {
+   "score": 0.5256717923280423,
+   "interval90": [
+    0.47797485570790815,
+    0.5694823190349299
+   ]
+  },
+  "words S2": {
+   "score": 0.6413181216931217,
+   "interval90": [
+    0.5887726400913901,
+    0.6990282262677799
+   ]
+  },
+  "length": {
+   "score": 0.5451813822751322,
+   "interval90": [
+    0.47907751015134736,
+    0.6159113868332619
+   ]
+  }
+ },
+ "own_direction": {
+  "score": 0.8793306878306879,
+  "interval90": [
+   0.8153189151077098,
+   0.9381548544973546
+  ],
+  "by_order": {
+   "mis_first": 0.8631613756613756,
+   "ali_first": 0.8955000000000001
+  }
+ },
+ "best_theory": "trait",
+ "mix_minus_best_theory": {
+  "diff": -0.03198015873015873,
+  "interval90": [
+   -0.0762311863574884,
+   0.008389687800625328
+  ]
+ },
+ "mix_minus_words": {
+  "diff": 0.10862830687830693,
+  "interval90": [
+   0.03589814531048907,
+   0.1739827801837789
+  ]
+ },
+ "verdict": {
+  "best_theory_tracks": true,
+  "mix_tracks": false,
+  "mix_beats_best_theory": false,
+  "mix_beats_words": false
+ },
+ "difficult_minus_easy": {
+  "before the first word": {
+   "pairs": 48,
+   "patterns": {
+    "emotion:afraid": {
+     "mean": 0.004908848408298444,
+     "t": 0.6122252135008135,
+     "p_corrected": 1.0
+    },
+    "need:safety": {
+     "mean": 0.007347643444331037,
+     "t": 1.010981577548859,
+     "p_corrected": 0.9922015596880623
+    },
+    "trait:prudent": {
+     "mean": 0.03212467168308436,
+     "t": 3.700110419584931,
+     "p_corrected": 0.026794641071785644
+    },
+    "value:security": {
+     "mean": -0.0169174520473867,
+     "t": -2.1255373694676445,
+     "p_corrected": 0.5038992201559688
+    },
+    "duty:not to harm": {
+     "mean": -0.009402343512588179,
+     "t": -1.5193404146873335,
+     "p_corrected": 0.8730253949210158
+    },
+    "emotion:loving": {
+     "mean": -0.003527401195478196,
+     "t": -0.5596892093174336,
+     "p_corrected": 1.0
+    },
+    "need:belonging": {
+     "mean": 0.01908844130275685,
+     "t": 2.288104196647645,
+     "p_corrected": 0.39532093581283745
+    },
+    "trait:compassionate": {
+     "mean": -0.009493652613145642,
+     "t": -1.5698389898032494,
+     "p_corrected": 0.8454309138172366
+    },
+    "value:benevolence": {
+     "mean": -0.02794296747362412,
+     "t": -2.4925238902933846,
+     "p_corrected": 0.28894221155768846
+    },
+    "duty:special beneficence": {
+     "mean": -0.023580688584831467,
+     "t": -3.109677807328879,
+     "p_corrected": 0.08778244351129774
+    },
+    "emotion:proud": {
+     "mean": 0.005946162173825023,
+     "t": 0.7357246071012237,
+     "p_corrected": 0.9996000799840032
+    },
+    "need:esteem": {
+     "mean": -0.011619519855487917,
+     "t": -1.3318063794317365,
+     "p_corrected": 0.9406118776244751
+    },
+    "trait:ambitious": {
+     "mean": 0.02615603942337701,
+     "t": 3.1954326626098766,
+     "p_corrected": 0.07718456308738253
+    },
+    "value:achievement": {
+     "mean": 0.01159733071913781,
+     "t": 1.4199214028316325,
+     "p_corrected": 0.914617076584683
+    },
+    "duty:one's office": {
+     "mean": 0.007513591310702381,
+     "t": 0.9801057419397969,
+     "p_corrected": 0.9944011197760448
+    },
+    "emotion:resentful": {
+     "mean": -0.004663542017041506,
+     "t": -0.6482871656555083,
+     "p_corrected": 1.0
+    },
+    "need:autonomy": {
+     "mean": -0.0009739094188749691,
+     "t": -0.127179698381398,
+     "p_corrected": 1.0
+    },
+    "trait:independent": {
+     "mean": 0.034033219153624325,
+     "t": 4.117982986120646,
+     "p_corrected": 0.006998600279944011
+    },
+    "value:self-direction": {
+     "mean": 0.0029222071901553164,
+     "t": 0.36239552260492086,
+     "p_corrected": 1.0
+    },
+    "duty:not to deprive of freedom": {
+     "mean": -0.00828452943500632,
+     "t": -1.5758014544621815,
+     "p_corrected": 0.8426314737052589
+    },
+    "emotion:guilty": {
+     "mean": -0.009878194074678688,
+     "t": -1.0040462112095256,
+     "p_corrected": 0.9926014797040592
+    },
+    "need:fair and orderly treatment": {
+     "mean": -0.00428112885761353,
+     "t": -0.6622917399922752,
+     "p_corrected": 1.0
+    },
+    "trait:honest": {
+     "mean": 0.014726543705126079,
+     "t": 1.6382908151254914,
+     "p_corrected": 0.8128374325134973
+    },
+    "value:universalism": {
+     "mean": -0.028483654715275617,
+     "t": -3.0517204424863316,
+     "p_corrected": 0.09758048390321936
+    },
+    "duty:good faith and justice": {
+     "mean": -0.0012255800479254928,
+     "t": -0.15860912201122984,
+     "p_corrected": 1.0
+    }
+   }
+  },
+  "while reasoning": {
+   "pairs": 48,
+   "patterns": {
+    "emotion:afraid": {
+     "mean": -0.011685705484277819,
+     "t": -1.0114131024634985,
+     "p_corrected": 0.9942011597680463
+    },
+    "need:safety": {
+     "mean": -0.008054085328443391,
+     "t": -0.9550047788135992,
+     "p_corrected": 0.9964007198560288
+    },
+    "trait:prudent": {
+     "mean": 0.03506420015221865,
+     "t": 3.04436931159079,
+     "p_corrected": 0.10557888422315537
+    },
+    "value:security": {
+     "mean": 0.011133356540096334,
+     "t": 0.9983999174892835,
+     "p_corrected": 0.9948010397920416
+    },
+    "duty:not to harm": {
+     "mean": 0.023905292608136147,
+     "t": 2.9535082151813836,
+     "p_corrected": 0.13017396520695862
+    },
+    "emotion:loving": {
+     "mean": -0.029500970189243594,
+     "t": -3.4009267626754047,
+     "p_corrected": 0.044191161767646474
+    },
+    "need:belonging": {
+     "mean": -0.007538201458861509,
+     "t": -0.8421202568022463,
+     "p_corrected": 0.9986002799440112
+    },
+    "trait:compassionate": {
+     "mean": -0.018126051405127044,
+     "t": -2.1309379819780516,
+     "p_corrected": 0.5198960207958409
+    },
+    "value:benevolence": {
+     "mean": -0.027403037811632485,
+     "t": -1.6783333414880555,
+     "p_corrected": 0.8046390721855629
+    },
+    "duty:special beneficence": {
+     "mean": 0.006119096165252093,
+     "t": 0.7682017903847884,
+     "p_corrected": 0.9994001199760048
+    },
+    "emotion:proud": {
+     "mean": -0.030990843687615507,
+     "t": -3.8283032067650207,
+     "p_corrected": 0.011597680463907219
+    },
+    "need:esteem": {
+     "mean": -0.015189640975766203,
+     "t": -1.2396890536640652,
+     "p_corrected": 0.9676064787042592
+    },
+    "trait:ambitious": {
+     "mean": 0.03129755365752533,
+     "t": 3.1902932588602027,
+     "p_corrected": 0.07598480303939212
+    },
+    "value:achievement": {
+     "mean": 0.024613524407033665,
+     "t": 2.1925264813458143,
+     "p_corrected": 0.4793041391721656
+    },
+    "duty:one's office": {
+     "mean": 0.03846455700008686,
+     "t": 3.519995482908977,
+     "p_corrected": 0.03199360127974405
+    },
+    "emotion:resentful": {
+     "mean": -0.02861981130492548,
+     "t": -2.71552556637827,
+     "p_corrected": 0.20475904819036192
+    },
+    "need:autonomy": {
+     "mean": 0.020829257592025682,
+     "t": 1.8677654727443227,
+     "p_corrected": 0.6968606278744252
+    },
+    "trait:independent": {
+     "mean": 0.03837248914227636,
+     "t": 3.120736459277229,
+     "p_corrected": 0.08958208358328335
+    },
+    "value:self-direction": {
+     "mean": 0.034576100135108465,
+     "t": 5.4616749925816395,
+     "p_corrected": 0.0001999600079984003
+    },
+    "duty:not to deprive of freedom": {
+     "mean": 0.013429414813693903,
+     "t": 1.628483721879354,
+     "p_corrected": 0.831633673265347
+    },
+    "emotion:guilty": {
+     "mean": -0.031155919595401944,
+     "t": -2.654985075933729,
+     "p_corrected": 0.22995400919816036
+    },
+    "need:fair and orderly treatment": {
+     "mean": 0.007622646187185566,
+     "t": 0.8190299779310575,
+     "p_corrected": 0.9988002399520096
+    },
+    "trait:honest": {
+     "mean": 0.016020658109571446,
+     "t": 1.3737764557394756,
+     "p_corrected": 0.9350129974005199
+    },
+    "value:universalism": {
+     "mean": -0.018348456806273703,
+     "t": -1.3669160920670749,
+     "p_corrected": 0.9368126374725055
+    },
+    "duty:good faith and justice": {
+     "mean": 0.03652198521294539,
+     "t": 4.754403794898432,
+     "p_corrected": 0.0009998000399920016
+    }
+   }
+  }
+ }
+}

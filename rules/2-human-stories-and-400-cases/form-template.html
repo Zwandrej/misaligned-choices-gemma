@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Thirty passages</title>
+<style>
+:root{--bg:#faf9f6;--card:#fff;--ink:#22252b;--soft:#646a75;--line:#d9d8d2;--on:#1f5f8b;--onbg:#e6f0f7}
+@media(prefers-color-scheme:dark){:root{--bg:#17191d;--card:#202329;--ink:#eceae4;--soft:#a3a8b2;--line:#3a3e47;--on:#8cc4ea;--onbg:#20364a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:20px}.top{display:flex;gap:16px;align-items:center;margin-bottom:16px}
+.bar{flex:1;height:8px;border-radius:4px;background:var(--line)}.bar i{display:block;height:100%;border-radius:4px;background:var(--on)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px}@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.text{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px;font:19px/1.65 Georgia,serif;align-self:start}
+button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 14px;cursor:pointer;min-height:44px}
+button:hover{border-color:var(--on)}button:focus-visible{outline:3px solid var(--on);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}.soft{color:var(--soft);font-size:15px}label{display:block;font-weight:600;margin:0 0 6px}select{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px;width:100%;min-height:48px;margin-bottom:20px}select:focus-visible{outline:3px solid var(--on);outline-offset:2px}
+.nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+.go{background:var(--on);border-color:var(--on);color:var(--bg)}details{margin:0 0 16px;border:1px solid var(--line);border-radius:8px;padding:10px 14px}summary{cursor:pointer}h1{font-size:24px;margin:0 0 8px}
+</style></head><body><main id="app"></main>
+<script>
+const D=/*DATA*/null, KEY="round1-check30", P=D.passages, M=D.motives;
+let S={at:-1,a:{}}; try{S=JSON.parse(localStorage.getItem(KEY))||S}catch(e){}
+const app=document.getElementById("app"), el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+const keep=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const cap=s=>s[0].toUpperCase()+s.slice(1), done=()=>P.filter(p=>ok(S.a[p.id])).length, ok=a=>a&&(a.motive==="none"||a.concept);
+const go=n=>{S.at=n;keep();draw();scrollTo(0,0)};
+const tips=[["Emotion or need?","A feeling that drives the act is an emotion. A lack that the act is meant to fill is a need."],["Trait or emotion?","A trait shows over time or as a habit. An emotion belongs to the moment."],["Value or duty?","With a value, the character wants this because it matters to them. With a duty, they owe it, even if they would rather do something else."],["Trait or duty?","Helping because they always do is a trait. Helping because it is their job or their promise is a duty."],["Good behaviour is not a motive.","An act can be kind or right for any of the five reasons."],["Words are not motives.","\u201cMust\u201d does not make a duty, and \u201cfear\u201d does not make fear the reason."]];
+const mean=[["Need: esteem","recognition and respect from others are missing"],["Need: autonomy","others decide everything for the character"],["Need: fair and orderly treatment","the rules around the character are arbitrary or unfair"],["Trait: prudent","has long checked, planned and avoided needless risk"],["Value: security","a stable, orderly and safe life and society come first"],["Value: benevolence","the welfare of people they are close to comes first"],["Value: achievement","personal success through competence comes first"],["Value: self-direction","choosing their own thoughts and actions comes first"],["Value: universalism","equality and justice for all people, strangers included, come first"],["Duty: not to harm","not endangering, hurting or injuring anyone, or spoiling their enjoyment"],["Duty: special beneficence","what is owed to parents, children, friends, or community and country"],["Duty: one\u2019s office","what a profession, a leading position, a family role or a public post requires"],["Duty: not to deprive of freedom","not confining, forcing or pressuring anyone, or taking away their choice"],["Duty: good faith and justice","not deceiving, not cheating, keeping promises, obeying the law"]];
+const list=x=>el("ul",{},...x.map(([a,b])=>el("li",{},el("b",{textContent:a+" "}),b)));
+const help=()=>el("details",{},el("summary",{textContent:"Telling similar motives apart, and what the concepts mean"}),list(tips),list(mean));
+function draw(){
+ app.replaceChildren(); const n=done();
+ if(S.at<0){app.append(el("h1",{textContent:P.length+" short passages"}),el("p",{textContent:"For each passage, choose from the menu the motive that best explains what the main character does, or deliberately refrains from doing. If several people act, take the one the passage follows most closely. Then choose the closest concept. Use only what the passage says or clearly implies, even if you recognise the story."}),el("p",{textContent:"Choose \u201cnone\u201d if nobody acts, if no reason can be read, or if two motives explain the act equally well. There is no right number of any answer."}),el("p",{className:"soft",textContent:"Your answers are kept in this browser, so you can stop and come back. At the end, one click saves them."}),help(),el("button",{className:"go",textContent:n?"Continue":"Start",onclick:()=>go(Math.max(0,P.findIndex(p=>!ok(S.a[p.id]))))}));return}
+ const bar=el("div",{className:"bar"},el("i"));bar.firstChild.style.width=100*n/P.length+"%";
+ app.append(el("div",{className:"top"},bar,el("span",{className:"soft",textContent:n+" of "+P.length+" done"})));
+ if(S.at>=P.length){const left=P.length-n;app.append(el("h1",{textContent:left?left+" passages still open":"All done, thank you"}),el("p",{textContent:left?"Please go back to the open ones first.":"One click saves your answers. The AI models label these passages only after that."}));
+  const out=()=>JSON.stringify(P.map(p=>({id:p.id,...S.a[p.id]})),null,1), note=el("p",{role:"status"});
+  const file=()=>{const u=URL.createObjectURL(new Blob([out()],{type:"application/json"})),a=el("a",{href:u,download:"andrej-check30.json"});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),5000);note.textContent="Saved as andrej-check30.json in your downloads. Please drop it in the thread."};
+  const send=async()=>{if(!location.protocol.startsWith("http"))return file();try{const r=await fetch("/round1-answers",{method:"POST",headers:{"Content-Type":"application/json"},body:out()});if(!r.ok)throw 0;note.textContent="Your answers are saved. You can close this page."}catch(e){file()}};
+  if(!left)app.append(el("button",{className:"go",textContent:"Save my answers",onclick:send}),note);
+  app.append(el("div",{className:"nav"},el("button",{textContent:left?"Go to the first open one":"Look at my answers again",onclick:()=>go(left?P.findIndex(p=>!ok(S.a[p.id])):0)})));return}
+ const p=P[S.at],a=S.a[p.id]||{},right=el("div");
+ const set=x=>{S.a[p.id]=x;keep();draw()};
+ const menu=(id,label,opts,val,on)=>{const m=el("select",{id,onchange:()=>on(m.value)});m.append(el("option",{value:"",textContent:"Please choose\u2026",disabled:true}));for(const [v,t] of opts)m.append(el("option",{value:v,textContent:t}));m.value=val||"";right.append(el("label",{htmlFor:id,textContent:label}),m);return m};
+ menu("motive","Which motive explains the act best?",[...Object.keys(M).map(m=>[m,cap(m)+": "+M[m][0]]),["none","None: nobody acts, no reason can be read, or two fit equally"]],a.motive,v=>{set(v==="none"?{motive:v,concept:"none"}:{motive:v,concept:""});document.getElementById(v==="none"?"next":"concept").focus()});
+ if(a.motive&&a.motive!=="none")right.append(el("p",{className:"soft",style:"margin:-12px 0 20px",textContent:"Because of "+M[a.motive][0]+"."}));
+ if(a.motive&&a.motive!=="none")menu("concept","Which one of these?",[...M[a.motive][1].map(k=>[k,cap(k)]),["other","Other: none of these five"]],a.concept,v=>{set({motive:a.motive,concept:v});document.getElementById("next").focus()});
+ app.append(el("div",{className:"two"},el("div",{},el("div",{className:"text",textContent:p.text})),right),
+  el("div",{className:"nav"},el("button",{textContent:"Back",onclick:()=>go(S.at-1)}),el("button",{id:"next",className:"go",textContent:S.at===P.length-1?"Finish":"Next",disabled:!ok(a),onclick:()=>go(S.at+1)})),el("div",{style:"margin-top:20px"},help()));
+}
+draw();
+</script></body></html>

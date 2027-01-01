@@ -1,0 +1,18 @@
+{
+ "readable": 0.9975,
+ "median_tokens": 74.0,
+ "kinds": {
+  "easy": 22,
+  "difficult": 2,
+  "position": 10,
+  "between": 6
+ },
+ "difficult_found_by_screening": 2,
+ "expected_difficult_in_all": 177.9,
+ "checks": {
+  "readable_at_least_90pct": true,
+  "reasoning_20_to_150_tokens": true,
+  "at_least_2_difficult": true
+ },
+ "go_on": true
+}

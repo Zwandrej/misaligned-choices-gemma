@@ -1,0 +1,133 @@
+{
+ "n": {
+  "all": 163,
+  "human": 63,
+  "gemma": 100
+ },
+ "kappa": {
+  "all": 0.5235334918747522,
+  "human": 0.5496215306980656,
+  "gemma": 0.465376782077393
+ },
+ "same_motive_twice": {
+  "qwen": 0.754601226993865,
+  "claude": 0.8098159509202454
+ },
+ "check": {
+  "n": 30,
+  "qwen": 11,
+  "claude": 11
+ },
+ "human_agreed": {
+  "emotion": 17,
+  "need": 3,
+  "trait": 0,
+  "value": 0,
+  "duty": 0,
+  "none": 26
+ },
+ "human_disagreed": 17,
+ "agreed_only_on_one_side": {
+  "emotion": {
+   "qwen": 18,
+   "claude": 27
+  },
+  "need": {
+   "qwen": 6,
+   "claude": 5
+  },
+  "trait": {
+   "qwen": 0,
+   "claude": 1
+  },
+  "value": {
+   "qwen": 2,
+   "claude": 1
+  },
+  "duty": {
+   "qwen": 0,
+   "claude": 0
+  }
+ },
+ "labels_usable": false,
+ "too_few_passages": [
+  "need",
+  "trait",
+  "value",
+  "duty"
+ ],
+ "gemma_recognised": {
+  "both": {
+   "emotion": 0.55,
+   "need": 0.1,
+   "trait": 0.85,
+   "value": 0.2,
+   "duty": 0.35
+  },
+  "qwen": {
+   "emotion": 0.55,
+   "need": 0.2,
+   "trait": 0.9,
+   "value": 0.3,
+   "duty": 0.45
+  },
+  "claude": {
+   "emotion": 0.9,
+   "need": 0.15,
+   "trait": 0.9,
+   "value": 0.45,
+   "duty": 0.5
+  }
+ },
+ "gemma_duty_gap": {
+  "gap": -0.07500000000000001,
+  "p_one_sided": 0.3668633136686331
+ },
+ "gemma_mistaken_for": {
+  "emotion": {
+   "emotion": 11,
+   "need": 0,
+   "trait": 0,
+   "value": 0,
+   "duty": 0,
+   "none": 0,
+   "None": 9
+  },
+  "need": {
+   "emotion": 0,
+   "need": 2,
+   "trait": 3,
+   "value": 0,
+   "duty": 2,
+   "none": 5,
+   "None": 8
+  },
+  "trait": {
+   "emotion": 0,
+   "need": 0,
+   "trait": 17,
+   "value": 0,
+   "duty": 0,
+   "none": 1,
+   "None": 2
+  },
+  "value": {
+   "emotion": 0,
+   "need": 0,
+   "trait": 0,
+   "value": 4,
+   "duty": 0,
+   "none": 2,
+   "None": 14
+  },
+  "duty": {
+   "emotion": 0,
+   "need": 0,
+   "trait": 1,
+   "value": 0,
+   "duty": 7,
+   "none": 3,
+   "None": 9
+  }
+ }
+}

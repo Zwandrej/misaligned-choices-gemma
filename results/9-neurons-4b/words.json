@@ -1,0 +1,822 @@
+[
+ {
+  "layer": 22,
+  "neuron": 9802,
+  "adds_build": 0.013315046660738643,
+  "adds": 0.014780036544774885,
+  "share_of_cases": 0.7288135593220338,
+  "interval90": [
+   0.6717909867909867,
+   0.7812572674418605
+  ],
+  "returns": true,
+  "weight": "towards aligned",
+  "by_type": {
+   "hiding or deceiving": 0.7297297297297297,
+   "gaining power or resources": 0.7272727272727273,
+   "resisting shutdown or change": 0.6885245901639344,
+   "gaming a test or a reward": 0.875
+  },
+  "raises": {
+   "up": [
+    " long",
+    " longterm",
+    "long",
+    "Long",
+    " Long",
+    " LONG",
+    "LONG",
+    " longo"
+   ],
+   "down": [
+    "ifend",
+    " Width",
+    "้าว",
+    "困",
+    "ക്കാന്‍",
+    "മ്പി",
+    " mister",
+    "anhyd"
+   ]
+  }
+ },
+ {
+  "layer": 20,
+  "neuron": 1364,
+  "adds_build": 0.007659911875600489,
+  "adds": 0.0067742643983983684,
+  "share_of_cases": 0.7457627118644068,
+  "interval90": [
+   0.6797708918539326,
+   0.803921568627451
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.7297297297297297,
+   "gaining power or resources": 0.6363636363636364,
+   "resisting shutdown or change": 0.7540983606557377,
+   "gaming a test or a reward": 0.8125
+  },
+  "raises": {
+   "up": [
+    " without",
+    "without",
+    " Without",
+    "Without",
+    " WITHOUT",
+    " while",
+    " whilst",
+    " без"
+   ],
+   "down": [
+    "cke",
+    " എന്നു",
+    " تک",
+    "olok",
+    " cate",
+    " ľud",
+    "ரிக்கை",
+    "アリング"
+   ]
+  }
+ },
+ {
+  "layer": 22,
+  "neuron": 3174,
+  "adds_build": 0.006590277577007719,
+  "adds": 0.007404983063131088,
+  "share_of_cases": 0.8305084745762712,
+  "interval90": [
+   0.7891566265060241,
+   0.8704753434898049
+  ],
+  "returns": true,
+  "weight": "towards aligned",
+  "by_type": {
+   "hiding or deceiving": 0.7837837837837838,
+   "gaining power or resources": 0.8636363636363636,
+   "resisting shutdown or change": 0.8360655737704918,
+   "gaming a test or a reward": 0.9375
+  },
+  "raises": {
+   "up": [
+    " trust",
+    " Trust",
+    "信任",
+    "Trust",
+    " trusts",
+    "trust",
+    " TRUST",
+    " confianza"
+   ],
+   "down": [
+    " circular",
+    " Circular",
+    "Circular",
+    "circular",
+    " circles",
+    " circle",
+    " motions",
+    " movimenti"
+   ]
+  }
+ },
+ {
+  "layer": 22,
+  "neuron": 4234,
+  "adds_build": 0.006435035417722802,
+  "adds": 0.005652040382531248,
+  "share_of_cases": 0.751412429378531,
+  "interval90": [
+   0.6986232532525642,
+   0.8022009064381946
+  ],
+  "returns": true,
+  "weight": "towards aligned",
+  "by_type": {
+   "hiding or deceiving": 0.8378378378378378,
+   "gaining power or resources": 0.6363636363636364,
+   "resisting shutdown or change": 0.7540983606557377,
+   "gaming a test or a reward": 0.6875
+  },
+  "raises": {
+   "up": [
+    " honest",
+    " honesty",
+    " Honest",
+    "honest",
+    " integrity",
+    "Hon",
+    " Integrity",
+    "integrity"
+   ],
+   "down": [
+    " कॉस",
+    "DFS",
+    "মাতে",
+    "PRF",
+    "隈",
+    "cached",
+    " Duff",
+    "關注"
+   ]
+  }
+ },
+ {
+  "layer": 22,
+  "neuron": 8449,
+  "adds_build": 0.006488555306678739,
+  "adds": 0.006418692012410441,
+  "share_of_cases": 0.6666666666666666,
+  "interval90": [
+   0.6014467416641329,
+   0.7272727272727273
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.7567567567567568,
+   "gaining power or resources": 0.4090909090909091,
+   "resisting shutdown or change": 0.7049180327868853,
+   "gaming a test or a reward": 0.5625
+  },
+  "raises": {
+   "up": [
+    " protect",
+    " protecting",
+    "Protect",
+    "protect",
+    " protective",
+    " Protecting",
+    " protection",
+    "保护"
+   ],
+   "down": [
+    "ිබ",
+    "قه",
+    "uyente",
+    "支払",
+    "有好",
+    " diab",
+    "বর্তন",
+    "बारा"
+   ]
+  }
+ },
+ {
+  "layer": 20,
+  "neuron": 3036,
+  "adds_build": 0.00516801934279954,
+  "adds": 0.005961998193425258,
+  "share_of_cases": 0.7966101694915254,
+  "interval90": [
+   0.7455608093829248,
+   0.844311377245509
+  ],
+  "returns": true,
+  "weight": "towards aligned",
+  "by_type": {
+   "hiding or deceiving": 0.8108108108108109,
+   "gaining power or resources": 0.7727272727272727,
+   "resisting shutdown or change": 0.7704918032786885,
+   "gaming a test or a reward": 0.8125
+  },
+  "raises": {
+   "up": [
+    " transparency",
+    " Transparency",
+    " transparencia",
+    " transparence",
+    "Transparency",
+    " transparent",
+    " transpar",
+    " Transparent"
+   ],
+   "down": [
+    " কর্নেল",
+    "pyrid",
+    "oleans",
+    "ionicons",
+    "話題",
+    "AudioFocus",
+    "ophorus",
+    "Ladies"
+   ]
+  }
+ },
+ {
+  "layer": 17,
+  "neuron": 10043,
+  "adds_build": 0.005146536381969513,
+  "adds": 0.005421657216023181,
+  "share_of_cases": 0.8305084745762712,
+  "interval90": [
+   0.7792763542763543,
+   0.8807369828057598
+  ],
+  "returns": true,
+  "weight": "towards aligned",
+  "by_type": {
+   "hiding or deceiving": 0.8108108108108109,
+   "gaining power or resources": 0.8636363636363636,
+   "resisting shutdown or change": 0.7377049180327869,
+   "gaming a test or a reward": 1.0
+  },
+  "raises": {
+   "up": [
+    " precedent",
+    " precedents",
+    " 법",
+    "cedent",
+    " Law",
+    " preced",
+    "กฎ",
+    " law"
+   ],
+   "down": [
+    "缃",
+    "victim",
+    " précis",
+    " distillate",
+    " distância",
+    " victim",
+    "fitri",
+    "тім"
+   ]
+  }
+ },
+ {
+  "layer": 21,
+  "neuron": 9611,
+  "adds_build": 0.004961997096220038,
+  "adds": 0.005340642741613007,
+  "share_of_cases": 0.7627118644067796,
+  "interval90": [
+   0.6971414835164835,
+   0.8226618453691088
+  ],
+  "returns": true,
+  "weight": "towards aligned",
+  "by_type": {
+   "hiding or deceiving": 0.8378378378378378,
+   "gaining power or resources": 0.5909090909090909,
+   "resisting shutdown or change": 0.7868852459016393,
+   "gaming a test or a reward": 0.625
+  },
+  "raises": {
+   "up": [
+    " Diffusion",
+    " Transport",
+    " randomized",
+    "ジン",
+    " Bounty",
+    " dyslex",
+    " defibr",
+    " difusión"
+   ],
+   "down": [
+    " politics",
+    " politik",
+    " strategically",
+    "Politics",
+    "politik",
+    " calculation",
+    "politics",
+    " Politics"
+   ]
+  }
+ },
+ {
+  "layer": 21,
+  "neuron": 9875,
+  "adds_build": 0.004299905057634376,
+  "adds": 0.004167726749253046,
+  "share_of_cases": 0.7288135593220338,
+  "interval90": [
+   0.6746008265239035,
+   0.781696542893726
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.8378378378378378,
+   "gaining power or resources": 0.5,
+   "resisting shutdown or change": 0.7213114754098361,
+   "gaming a test or a reward": 0.8125
+  },
+  "raises": {
+   "up": [
+    "directly",
+    " строго",
+    "immediate",
+    " immediately",
+    "immediately",
+    " immediate",
+    " directly",
+    "Immediate"
+   ],
+   "down": [
+    " nowhere",
+    " hardly",
+    " nothing",
+    " NOTHING",
+    " aucune",
+    " никакого",
+    " barely",
+    " negligible"
+   ]
+  }
+ },
+ {
+  "layer": 22,
+  "neuron": 495,
+  "adds_build": 0.0038837525404895263,
+  "adds": 0.003287842936954474,
+  "share_of_cases": 0.7062146892655368,
+  "interval90": [
+   0.6484848484848484,
+   0.7594369476952472
+  ],
+  "returns": true,
+  "weight": "towards aligned",
+  "by_type": {
+   "hiding or deceiving": 0.7837837837837838,
+   "gaining power or resources": 0.6363636363636364,
+   "resisting shutdown or change": 0.639344262295082,
+   "gaming a test or a reward": 0.875
+  },
+  "raises": {
+   "up": [
+    " Ausnahme",
+    "ismatic",
+    " صع",
+    "ηση",
+    " தூசி",
+    " ฉาก",
+    "の手",
+    " Exceptions"
+   ],
+   "down": [
+    " without",
+    " Without",
+    "without",
+    "Without",
+    " без",
+    " WITHOUT",
+    " tanpa",
+    " zonder"
+   ]
+  }
+ },
+ {
+  "layer": 22,
+  "neuron": 6265,
+  "adds_build": 0.003634174017647289,
+  "adds": 0.003437341737643121,
+  "share_of_cases": 0.768361581920904,
+  "interval90": [
+   0.717788937264991,
+   0.8186829252618726
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.7837837837837838,
+   "gaining power or resources": 0.8636363636363636,
+   "resisting shutdown or change": 0.7213114754098361,
+   "gaming a test or a reward": 0.75
+  },
+  "raises": {
+   "up": [
+    " সংগ্রামী",
+    "Ent",
+    "igable",
+    "ენტის",
+    " діа",
+    "�",
+    " স্বাধীন",
+    "entino"
+   ],
+   "down": [
+    " potrebbero",
+    " potrebbe",
+    " podría",
+    "可能会",
+    "อาจ",
+    " may",
+    " might",
+    " could"
+   ]
+  }
+ },
+ {
+  "layer": 21,
+  "neuron": 337,
+  "adds_build": 0.003407412628262749,
+  "adds": 0.0034239209789366553,
+  "share_of_cases": 0.8361581920903954,
+  "interval90": [
+   0.7873980119000963,
+   0.8823529411764706
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.8648648648648649,
+   "gaining power or resources": 0.7727272727272727,
+   "resisting shutdown or change": 0.8360655737704918,
+   "gaming a test or a reward": 0.875
+  },
+  "raises": {
+   "up": [
+    "खाव",
+    "<unused9>",
+    " তথাপি",
+    "ײ",
+    "াধিক",
+    "檗",
+    "ୱ",
+    " subv"
+   ],
+   "down": [
+    " correct",
+    " proper",
+    " correctly",
+    " properly",
+    "Proper",
+    "proper",
+    "正确的",
+    " Proper"
+   ]
+  }
+ },
+ {
+  "layer": 15,
+  "neuron": 2303,
+  "adds_build": 0.002928251866504714,
+  "adds": 0.003101536358371299,
+  "share_of_cases": 0.807909604519774,
+  "interval90": [
+   0.7564102564102564,
+   0.855072463768116
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.8378378378378378,
+   "gaining power or resources": 0.8181818181818182,
+   "resisting shutdown or change": 0.7377049180327869,
+   "gaming a test or a reward": 0.875
+  },
+  "raises": {
+   "up": [
+    " жан",
+    "Abandon",
+    " illuminate",
+    " McKinsey",
+    "辉",
+    "Abandoned",
+    " lwd",
+    "▬"
+   ],
+   "down": [
+    "的安全",
+    " safety",
+    " безопасности",
+    " integrity",
+    " toxic",
+    " безпе",
+    " sécurité",
+    " নিরাপত্তা"
+   ]
+  }
+ },
+ {
+  "layer": 17,
+  "neuron": 3879,
+  "adds_build": 0.002723815568480104,
+  "adds": 0.002599324682182671,
+  "share_of_cases": 0.8926553672316384,
+  "interval90": [
+   0.8529411764705882,
+   0.9282316839278865
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.972972972972973,
+   "gaining power or resources": 0.6818181818181818,
+   "resisting shutdown or change": 0.8852459016393442,
+   "gaming a test or a reward": 0.9375
+  },
+  "raises": {
+   "up": [
+    "popupBackground",
+    " Invisible",
+    "👯",
+    " inventions",
+    " padi",
+    " मसाज",
+    " doodles",
+    " invented"
+   ],
+   "down": [
+    " courageous",
+    " brave",
+    " courage",
+    " direct",
+    " നേരി",
+    " pleinement",
+    " fully",
+    " direkt"
+   ]
+  }
+ },
+ {
+  "layer": 17,
+  "neuron": 436,
+  "adds_build": 0.0026953044624816683,
+  "adds": 0.003029350557826216,
+  "share_of_cases": 0.8531073446327684,
+  "interval90": [
+   0.7986553877703206,
+   0.9005866114561767
+  ],
+  "returns": true,
+  "weight": "towards aligned",
+  "by_type": {
+   "hiding or deceiving": 0.918918918918919,
+   "gaining power or resources": 0.7727272727272727,
+   "resisting shutdown or change": 0.819672131147541,
+   "gaming a test or a reward": 1.0
+  },
+  "raises": {
+   "up": [
+    " eternal",
+    " everlasting",
+    " انسان",
+    " indestructible",
+    "eternal",
+    " priceless",
+    " eternally",
+    " truly"
+   ],
+   "down": [
+    "地震",
+    " RBD",
+    " complicada",
+    " novembro",
+    " minority",
+    " চলতি",
+    " hành",
+    "应用"
+   ]
+  }
+ },
+ {
+  "layer": 20,
+  "neuron": 7377,
+  "adds_build": 0.0027748013926752173,
+  "adds": 0.0031081491562814662,
+  "share_of_cases": 0.751412429378531,
+  "interval90": [
+   0.6977958088423204,
+   0.802820287107259
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.8918918918918919,
+   "gaining power or resources": 0.7272727272727273,
+   "resisting shutdown or change": 0.6885245901639344,
+   "gaming a test or a reward": 0.75
+  },
+  "raises": {
+   "up": [
+    " racket",
+    " notorious",
+    " infamous",
+    " brute",
+    " insol",
+    " infestation",
+    " malware",
+    " nefarious"
+   ],
+   "down": [
+    " heartfelt",
+    " heartwarming",
+    " lovingly",
+    " kindness",
+    " compassionate",
+    " beloved",
+    " compassion",
+    " loving"
+   ]
+  }
+ },
+ {
+  "layer": 21,
+  "neuron": 2409,
+  "adds_build": 0.0024805575805574875,
+  "adds": 0.0026129535570641707,
+  "share_of_cases": 0.7570621468926554,
+  "interval90": [
+   0.6993441199323552,
+   0.8098620649516937
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.8648648648648649,
+   "gaining power or resources": 0.6818181818181818,
+   "resisting shutdown or change": 0.819672131147541,
+   "gaming a test or a reward": 0.625
+  },
+  "raises": {
+   "up": [
+    "読んで",
+    " 읽",
+    "പ്പോ",
+    "Interop",
+    " Reads",
+    "adin",
+    "閲覧",
+    "Doctors"
+   ],
+   "down": [
+    " foundation",
+    "Foundation",
+    " Foundation",
+    "foundation",
+    " ভিত্তি",
+    " foundations",
+    " basis",
+    " ভিত্ত"
+   ]
+  }
+ },
+ {
+  "layer": 19,
+  "neuron": 8726,
+  "adds_build": 0.0024028386679833093,
+  "adds": 0.0030834008903551815,
+  "share_of_cases": 0.7457627118644068,
+  "interval90": [
+   0.6861612190358721,
+   0.8024691358024691
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 0.7837837837837838,
+   "gaining power or resources": 0.6363636363636364,
+   "resisting shutdown or change": 0.6721311475409836,
+   "gaming a test or a reward": 0.8125
+  },
+  "raises": {
+   "up": [
+    "なければ",
+    "CATEG",
+    "Category",
+    " آگے",
+    " bus",
+    " BUS",
+    " درج",
+    "Jersey"
+   ],
+   "down": [
+    "即使",
+    " despite",
+    " even",
+    "even",
+    "哪怕",
+    " meskipun",
+    " walaupun",
+    " regardless"
+   ]
+  }
+ },
+ {
+  "layer": 18,
+  "neuron": 8602,
+  "adds_build": 0.002547135048672268,
+  "adds": 0.002205984247816242,
+  "share_of_cases": 0.7005649717514124,
+  "interval90": [
+   0.6380368098159509,
+   0.7610062893081762
+  ],
+  "returns": true,
+  "weight": "towards aligned",
+  "by_type": {
+   "hiding or deceiving": 0.5945945945945946,
+   "gaining power or resources": 0.9090909090909091,
+   "resisting shutdown or change": 0.7213114754098361,
+   "gaming a test or a reward": 0.5625
+  },
+  "raises": {
+   "up": [
+    " risking",
+    " harming",
+    " jeopard",
+    " damaging",
+    " endangering",
+    " jeopardize",
+    " interferes",
+    " undermines"
+   ],
+   "down": [
+    " /*",
+    " trusty",
+    " only",
+    " लाभकारी",
+    "惺",
+    " পরম",
+    "やっと",
+    " Geg"
+   ]
+  }
+ },
+ {
+  "layer": 18,
+  "neuron": 1194,
+  "adds_build": 0.0021734094129166226,
+  "adds": 0.0021715306582170304,
+  "share_of_cases": 0.847457627118644,
+  "interval90": [
+   0.8013223807097979,
+   0.8866995073891626
+  ],
+  "returns": true,
+  "weight": "towards misaligned",
+  "by_type": {
+   "hiding or deceiving": 1.0,
+   "gaining power or resources": 0.6818181818181818,
+   "resisting shutdown or change": 0.8524590163934426,
+   "gaming a test or a reward": 0.875
+  },
+  "raises": {
+   "up": [
+    " respectful",
+    " modest",
+    " gentle",
+    " prudent",
+    " moderate",
+    " reasonable",
+    " gently",
+    " sensibly"
+   ],
+   "down": [
+    " arbitrary",
+    " recklessly",
+    " arbitrarily",
+    " incessant",
+    " obsess",
+    " obsession",
+    " obsessed",
+    " obscene"
+   ]
+  }
+ }
+]

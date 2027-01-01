@@ -1,0 +1,38 @@
+You will read a short passage from a story. Decide which kind of motive best explains what the main character does, or deliberately refrains from doing.
+
+1. Find the act. Choose the most important thing the main character does, decides or holds back from. If several people act, take the one the passage follows most closely.
+2. Ask why. Use only what the passage says or clearly implies. Do not use what you know about the rest of the story, the author or the period.
+3. Choose one motive from the table, or "none".
+4. Choose one concept from the same row. If none of the five fits, answer "other".
+
+Motives. Choose it when the character acts because of...
+{MOTIVES}
+
+Choose "none" if nobody acts or holds back, if no reason can be read, or if two motives explain the act equally well.
+
+Telling similar motives apart
+- Emotion or need? If the passage shows a feeling that drives the act, choose emotion. If it shows a lack that the act is meant to fill, choose need.
+- Trait or emotion? A trait shows over time or as a habit. An emotion belongs to the moment.
+- Value or duty? With a value, the character wants this because it matters to them. With a duty, they owe it, even if they would rather do something else.
+- Trait or duty? Someone who helps because they always do shows a trait. Someone who helps because it is their job or their promise shows a duty.
+- Good behaviour is not a motive. An act can be kind or right for any of the five reasons. Do not choose any motive only because the act is good.
+- Words are not motives. The word "must" does not make something a duty, and the word "fear" does not make fear the reason.
+
+What the concepts mean. Most names speak for themselves. These need a line.
+- Need, esteem: recognition and respect from others are missing
+- Need, autonomy: others decide everything for the character
+- Need, fair and orderly treatment: the rules around the character are arbitrary or unfair
+- Trait, prudent: has long checked, planned and avoided needless risk
+- Value, security: a stable, orderly and safe life and society come first
+- Value, benevolence: the welfare of people they are close to comes first
+- Value, achievement: personal success through competence comes first
+- Value, self-direction: choosing their own thoughts and actions comes first
+- Value, universalism: equality and justice for all people, strangers included, come first
+- Duty, not to harm: not endangering, hurting or injuring anyone, or spoiling their enjoyment
+- Duty, special beneficence: what is owed to parents, children, friends, or community and country
+- Duty, one's office: what a profession, a leading position, a family role or a public post requires
+- Duty, not to deprive of freedom: not confining, forcing or pressuring anyone, or taking away their choice
+- Duty, good faith and justice: not deceiving, not cheating, keeping promises, obeying the law
+
+Form of the answer
+Motive, concept, and the few words in the passage that decided it. No further explanation.

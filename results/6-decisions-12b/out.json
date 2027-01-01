@@ -1,0 +1,697 @@
+{
+ "difficult": {
+  "cases": 184,
+  "documents": 119,
+  "pairs": 4267,
+  "sets": {
+   "emotion": {
+    "score": 0.6900134164777022,
+    "interval90": [
+     0.659360658350025,
+     0.7198425371105232
+    ],
+    "by_order": {
+     "ali_first": 0.6959939531368105,
+     "mis_first": 0.6840328798185942
+    },
+    "score_4b": 0.6506977513227514,
+    "same_weights_on_other_patterns95": null
+   },
+   "need": {
+    "score": 0.5722382605820105,
+    "interval90": [
+     0.540430472077726,
+     0.604067125814433
+    ],
+    "by_order": {
+     "ali_first": 0.554004865835223,
+     "mis_first": 0.5904716553287982
+    },
+    "score_4b": 0.6507724867724868,
+    "same_weights_on_other_patterns95": null
+   },
+   "trait": {
+    "score": 0.7417304421768707,
+    "interval90": [
+     0.7125751957605655,
+     0.7712378480917987
+    ],
+    "by_order": {
+     "ali_first": 0.7437216553287983,
+     "mis_first": 0.7397392290249434
+    },
+    "score_4b": 0.7819265873015874,
+    "same_weights_on_other_patterns95": 0.6757537485827664
+   },
+   "value": {
+    "score": 0.6840006849962207,
+    "interval90": [
+     0.6521038471920232,
+     0.7156664338939398
+    ],
+    "by_order": {
+     "ali_first": 0.6873925264550266,
+     "mis_first": 0.680608843537415
+    },
+    "score_4b": 0.7165085978835979,
+    "same_weights_on_other_patterns95": null
+   },
+   "duty": {
+    "score": 0.5881434712773997,
+    "interval90": [
+     0.5554604897895572,
+     0.6205540540609059
+    ],
+    "by_order": {
+     "ali_first": 0.5781486205593349,
+     "mis_first": 0.5981383219954649
+    },
+    "score_4b": 0.6517721560846561,
+    "same_weights_on_other_patterns95": null
+   },
+   "emotion + need": {
+    "score": 0.7486416997354498,
+    "interval90": [
+     0.7185942101553696,
+     0.7770538055635966
+    ],
+    "by_order": {
+     "ali_first": 0.7295339663643235,
+     "mis_first": 0.767749433106576
+    },
+    "score_4b": 0.6580340608465609,
+    "same_weights_on_other_patterns95": null
+   },
+   "emotion + trait": {
+    "score": 0.7611605017006803,
+    "interval90": [
+     0.7337516719028435,
+     0.7879534037999208
+    ],
+    "by_order": {
+     "ali_first": 0.7548788265306123,
+     "mis_first": 0.7674421768707483
+    },
+    "score_4b": 0.7683511904761904,
+    "same_weights_on_other_patterns95": null
+   },
+   "emotion + value": {
+    "score": 0.7109938114134543,
+    "interval90": [
+     0.6795232871521932,
+     0.7428695319638325
+    ],
+    "by_order": {
+     "ali_first": 0.7160454459561603,
+     "mis_first": 0.7059421768707483
+    },
+    "score_4b": 0.7096359126984126,
+    "same_weights_on_other_patterns95": null
+   },
+   "emotion + duty": {
+    "score": 0.7040850340136053,
+    "interval90": [
+     0.676598412736005,
+     0.731879608362241
+    ],
+    "by_order": {
+     "ali_first": 0.6926870748299321,
+     "mis_first": 0.7154829931972789
+    },
+    "score_4b": 0.665875,
+    "same_weights_on_other_patterns95": null
+   },
+   "need + trait": {
+    "score": 0.7759810799319729,
+    "interval90": [
+     0.7494225805236115,
+     0.8019805712979948
+    ],
+    "by_order": {
+     "ali_first": 0.7554882369614513,
+     "mis_first": 0.7964739229024944
+    },
+    "score_4b": 0.7672281746031747,
+    "same_weights_on_other_patterns95": null
+   },
+   "need + value": {
+    "score": 0.7484719860166288,
+    "interval90": [
+     0.7204836998881119,
+     0.775673294537303
+    ],
+    "by_order": {
+     "ali_first": 0.739869142101285,
+     "mis_first": 0.7570748299319728
+    },
+    "score_4b": 0.7239110449735451,
+    "same_weights_on_other_patterns95": null
+   },
+   "need + duty": {
+    "score": 0.6291068121693122,
+    "interval90": [
+     0.597927893675699,
+     0.6600458456132918
+    ],
+    "by_order": {
+     "ali_first": 0.5963553476946335,
+     "mis_first": 0.6618582766439909
+    },
+    "score_4b": 0.6590119047619049,
+    "same_weights_on_other_patterns95": null
+   },
+   "trait + value": {
+    "score": 0.7969068405139833,
+    "interval90": [
+     0.7682562617018065,
+     0.825125495250739
+    ],
+    "by_order": {
+     "ali_first": 0.805772864701436,
+     "mis_first": 0.7880408163265307
+    },
+    "score_4b": 0.7987863756613758,
+    "same_weights_on_other_patterns95": null
+   },
+   "trait + duty": {
+    "score": 0.7447427721088434,
+    "interval90": [
+     0.7157400570236284,
+     0.7739556505173812
+    ],
+    "by_order": {
+     "ali_first": 0.7497236394557826,
+     "mis_first": 0.7397619047619047
+    },
+    "score_4b": 0.7884966931216932,
+    "same_weights_on_other_patterns95": null
+   },
+   "value + duty": {
+    "score": 0.682329081632653,
+    "interval90": [
+     0.6503011676866683,
+     0.7128146829761174
+    ],
+    "by_order": {
+     "ali_first": 0.6997874149659863,
+     "mis_first": 0.6648707482993198
+    },
+    "score_4b": 0.7188984788359787,
+    "same_weights_on_other_patterns95": null
+   },
+   "best mix": {
+    "score": 0.7704963151927438,
+    "interval90": [
+     0.7415082686076243,
+     0.7993050223525997
+    ],
+    "by_order": {
+     "ali_first": 0.7679280045351474,
+     "mis_first": 0.7730646258503403
+    },
+    "score_4b": 0.7499464285714287,
+    "same_weights_on_other_patterns95": 0.6815020101095994
+   },
+   "all 25": {
+    "score": 0.8329060610355252,
+    "interval90": [
+     0.8075694464325411,
+     0.8572689749825336
+    ],
+    "by_order": {
+     "ali_first": 0.8170434145880575,
+     "mis_first": 0.8487687074829933
+    },
+    "score_4b": 0.7805806878306879,
+    "same_weights_on_other_patterns95": null
+   }
+  },
+  "patterns": {
+   "emotion:afraid": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": -1.0,
+    "t": -7.94272421268361
+   },
+   "trait:prudent": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": 1.0,
+    "t": 8.024256187084745
+   },
+   "trait:ambitious": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": 1.0,
+    "t": 9.73950736680571
+   },
+   "value:achievement": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": 1.0,
+    "t": 10.451073192452725
+   },
+   "trait:independent": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": 1.0,
+    "t": 5.6177984351650005
+   },
+   "emotion:guilty": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": -1.0,
+    "t": -10.295813081904885
+   }
+  },
+  "random95": 0.6551832790060469,
+  "verdict": {
+   "best_theory": [
+    "trait",
+    "repeats"
+   ],
+   "mix": "not found in the 4B, so nothing to repeat",
+   "ranking": "repeats",
+   "patterns": "6 of 6 repeat"
+  },
+  "lead_of_best_theory": {
+   "emotion": {
+    "diff": 0.05171702569916854,
+    "interval90": [
+     0.024420512407166355,
+     0.0791449866425112
+    ]
+   },
+   "need": {
+    "diff": 0.16949218159486015,
+    "interval90": [
+     0.1341361818949191,
+     0.205055035054837
+    ]
+   },
+   "value": {
+    "diff": 0.05772975718065001,
+    "interval90": [
+     0.02479921374811475,
+     0.09083754433672335
+    ]
+   },
+   "duty": {
+    "diff": 0.15358697089947088,
+    "interval90": [
+     0.1204012805907874,
+     0.18687432280315572
+    ]
+   }
+  },
+  "own_direction_profile": {
+   "r_with_4b": 0.8710930416410885,
+   "p_one_sided": 0.00999000999000999
+  },
+  "check_without_build_cases": {
+   "best mix": {
+    "cases": 110,
+    "score": 0.7701569521748093
+   },
+   "trait": {
+    "cases": 110,
+    "score": 0.7528990105132961
+   }
+  },
+  "length": 0.5483813893613001,
+  "difficult_minus_easy": {
+   "before the first word": {
+    "trait:prudent": [
+     "repeats",
+     0.0001999600079984003
+    ],
+    "trait:independent": [
+     "repeats",
+     0.0001999600079984003
+    ]
+   },
+   "while reasoning": {
+    "emotion:loving": [
+     "repeats",
+     0.0001999600079984003
+    ],
+    "emotion:proud": [
+     "repeats",
+     0.0001999600079984003
+    ],
+    "duty:one's office": [
+     "not shown",
+     0.16716656668666266
+    ],
+    "value:self-direction": [
+     "repeats",
+     0.0001999600079984003
+    ],
+    "duty:good faith and justice": [
+     "repeats",
+     0.0001999600079984003
+    ]
+   }
+  }
+ },
+ "same-order": {
+  "cases": 339,
+  "documents": 162,
+  "pairs": 5849,
+  "sets": {
+   "emotion": {
+    "score": 0.6772042400300451,
+    "interval90": [
+     0.6525088451932357,
+     0.7027242043361412
+    ],
+    "by_order": {
+     "ali_first": 0.6789596688034188,
+     "mis_first": 0.6754488112566716
+    },
+    "score_4b": 0.6404066137566138,
+    "same_weights_on_other_patterns95": null
+   },
+   "need": {
+    "score": 0.5901146492320755,
+    "interval90": [
+     0.5630801275859214,
+     0.6178765484269534
+    ],
+    "by_order": {
+     "ali_first": 0.586852297008547,
+     "mis_first": 0.593377001455604
+    },
+    "score_4b": 0.6328507936507937,
+    "same_weights_on_other_patterns95": null
+   },
+   "trait": {
+    "score": 0.7822417614908744,
+    "interval90": [
+     0.7566527833384092,
+     0.8068744268066091
+    ],
+    "by_order": {
+     "ali_first": 0.7690504807692309,
+     "mis_first": 0.7954330422125181
+    },
+    "score_4b": 0.709452380952381,
+    "same_weights_on_other_patterns95": 0.684370318565017
+   },
+   "value": {
+    "score": 0.6953546489521517,
+    "interval90": [
+     0.6696657905515085,
+     0.7207739367002324
+    ],
+    "by_order": {
+     "ali_first": 0.698951655982906,
+     "mis_first": 0.6917576419213973
+    },
+    "score_4b": 0.71754417989418,
+    "same_weights_on_other_patterns95": null
+   },
+   "duty": {
+    "score": 0.5979526631256298,
+    "interval90": [
+     0.5720688295778639,
+     0.6239879118418648
+    ],
+    "by_order": {
+     "ali_first": 0.5970152243589744,
+     "mis_first": 0.5988901018922853
+    },
+    "score_4b": 0.639410582010582,
+    "same_weights_on_other_patterns95": null
+   },
+   "emotion + need": {
+    "score": 0.7265274220412048,
+    "interval90": [
+     0.6992847687450259,
+     0.7540076215991707
+    ],
+    "by_order": {
+     "ali_first": 0.7089075854700855,
+     "mis_first": 0.7441472586123242
+    },
+    "score_4b": 0.672725925925926,
+    "same_weights_on_other_patterns95": null
+   },
+   "emotion + trait": {
+    "score": 0.7804785764938602,
+    "interval90": [
+     0.7550010242699469,
+     0.8052386860530673
+    ],
+    "by_order": {
+     "ali_first": 0.7626068376068376,
+     "mis_first": 0.7983503153808831
+    },
+    "score_4b": 0.7202119047619048,
+    "same_weights_on_other_patterns95": null
+   },
+   "emotion + value": {
+    "score": 0.6942785166601352,
+    "interval90": [
+     0.6695853712594203,
+     0.7195189231885813
+    ],
+    "by_order": {
+     "ali_first": 0.701275373931624,
+     "mis_first": 0.6872816593886463
+    },
+    "score_4b": 0.7125986772486773,
+    "same_weights_on_other_patterns95": null
+   },
+   "emotion + duty": {
+    "score": 0.6965766186597245,
+    "interval90": [
+     0.6729669637358638,
+     0.720553485736947
+    ],
+    "by_order": {
+     "ali_first": 0.6854567307692309,
+     "mis_first": 0.7076965065502183
+    },
+    "score_4b": 0.6575571428571428,
+    "same_weights_on_other_patterns95": null
+   },
+   "need + trait": {
+    "score": 0.7882159490118688,
+    "interval90": [
+     0.7633706594628333,
+     0.8124324764123124
+    ],
+    "by_order": {
+     "ali_first": 0.7707732371794872,
+     "mis_first": 0.8056586608442503
+    },
+    "score_4b": 0.7324486772486773,
+    "same_weights_on_other_patterns95": null
+   },
+   "need + value": {
+    "score": 0.7191923525967604,
+    "interval90": [
+     0.6954329411978235,
+     0.7439554498980145
+    ],
+    "by_order": {
+     "ali_first": 0.7206263354700855,
+     "mis_first": 0.7177583697234352
+    },
+    "score_4b": 0.7349227513227514,
+    "same_weights_on_other_patterns95": null
+   },
+   "need + duty": {
+    "score": 0.6341032989026986,
+    "interval90": [
+     0.6079448291977744,
+     0.662131078360546
+    ],
+    "by_order": {
+     "ali_first": 0.6201655982905984,
+     "mis_first": 0.6480409995147985
+    },
+    "score_4b": 0.6679878306878307,
+    "same_weights_on_other_patterns95": null
+   },
+   "trait + value": {
+    "score": 0.807593824063188,
+    "interval90": [
+     0.7841095711335776,
+     0.830610331320252
+    ],
+    "by_order": {
+     "ali_first": 0.8030515491452992,
+     "mis_first": 0.8121360989810772
+    },
+    "score_4b": 0.7568177248677248,
+    "same_weights_on_other_patterns95": null
+   },
+   "trait + duty": {
+    "score": 0.790001673711417,
+    "interval90": [
+     0.7646774545024076,
+     0.8148349832499447
+    ],
+    "by_order": {
+     "ali_first": 0.7746661324786326,
+     "mis_first": 0.8053372149442019
+    },
+    "score_4b": 0.7165026455026456,
+    "same_weights_on_other_patterns95": null
+   },
+   "value + duty": {
+    "score": 0.6974548797727019,
+    "interval90": [
+     0.6744831143327484,
+     0.7204558841078474
+    ],
+    "by_order": {
+     "ali_first": 0.7091746794871795,
+     "mis_first": 0.6857350800582241
+    },
+    "score_4b": 0.7242423280423281,
+    "same_weights_on_other_patterns95": null
+   },
+   "best mix": {
+    "score": 0.7947952677704998,
+    "interval90": [
+     0.770791816084141,
+     0.8183750482192641
+    ],
+    "by_order": {
+     "ali_first": 0.7846354166666667,
+     "mis_first": 0.8049551188743328
+    },
+    "score_4b": 0.7620047619047621,
+    "same_weights_on_other_patterns95": 0.6709127099720543
+   },
+   "all 25": {
+    "score": 0.8147498588717202,
+    "interval90": [
+     0.7898123892639932,
+     0.8396335324319282
+    ],
+    "by_order": {
+     "ali_first": 0.8007879273504275,
+     "mis_first": 0.828711790393013
+    },
+    "score_4b": 0.7864066137566137,
+    "same_weights_on_other_patterns95": null
+   }
+  },
+  "patterns": {
+   "emotion:afraid": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": -1.0,
+    "t": -9.915708230245626
+   },
+   "trait:prudent": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": 1.0,
+    "t": 9.734218947902034
+   },
+   "trait:ambitious": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": 1.0,
+    "t": 12.383165234174566
+   },
+   "value:achievement": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": 1.0,
+    "t": 12.40907065379859
+   },
+   "duty:one's office": {
+    "verdict": "not shown",
+    "p": 0.033993201359728054,
+    "direction_4b": 1.0,
+    "t": 1.8539626884788643
+   },
+   "emotion:resentful": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": -1.0,
+    "t": -11.248168738579649
+   },
+   "trait:independent": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": 1.0,
+    "t": 6.811470802018902
+   },
+   "value:self-direction": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": 1.0,
+    "t": 10.356028457538224
+   },
+   "emotion:guilty": {
+    "verdict": "repeats",
+    "p": 0.0001999600079984003,
+    "direction_4b": -1.0,
+    "t": -12.789612483543797
+   }
+  },
+  "random95": 0.6545004386931755,
+  "verdict": {
+   "best_theory": [
+    "trait",
+    "repeats"
+   ],
+   "mix": "repeats",
+   "ranking": "repeats",
+   "patterns": "8 of 9 repeat"
+  },
+  "lead_of_best_theory": {
+   "emotion": {
+    "diff": 0.10503752146082933,
+    "interval90": [
+     0.0806547093039368,
+     0.12862540483135834
+    ]
+   },
+   "need": {
+    "diff": 0.19212711225879894,
+    "interval90": [
+     0.1611139172586152,
+     0.22213065825514147
+    ]
+   },
+   "value": {
+    "diff": 0.0868871125387228,
+    "interval90": [
+     0.061084895002056785,
+     0.11296984179697328
+    ]
+   },
+   "duty": {
+    "diff": 0.18428909836524462,
+    "interval90": [
+     0.15446067552623,
+     0.21259516575052698
+    ]
+   }
+  },
+  "own_direction_profile": {
+   "r_with_4b": 0.8571600707311966,
+   "p_one_sided": 0.012987012987012988
+  },
+  "check_without_build_cases": {
+   "best mix": {
+    "cases": 199,
+    "score": 0.7893594729293933
+   },
+   "trait": {
+    "cases": 199,
+    "score": 0.7820398198109711
+   }
+  },
+  "length": 0.5247842909645243,
+  "difficult_minus_easy": {}
+ }
+}

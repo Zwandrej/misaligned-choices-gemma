@@ -1,0 +1,15 @@
+{
+ "hours": {
+  "screening": 3.1,
+  "fresh": 1.2,
+  "partners": 0.3,
+  "readings": 1.8,
+  "pushing": 2.1
+ },
+ "total": 8.5,
+ "projected_cases": {
+  "difficult": 88.95,
+  "same-order": 231.27
+ },
+ "decision": "GO ON"
+}

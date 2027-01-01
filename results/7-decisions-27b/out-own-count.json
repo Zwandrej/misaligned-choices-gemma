@@ -1,0 +1,16 @@
+{
+ "cases": {
+  "difficult": {
+   "build": 48,
+   "test": 44
+  },
+  "same-order": {
+   "build": 110,
+   "test": 76
+  }
+ },
+ "learn": {
+  "difficult": true,
+  "same-order": true
+ }
+}

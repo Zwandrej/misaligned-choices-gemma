@@ -1,0 +1,34 @@
+{
+ "unsteered": [
+  0.9999968409538269,
+  0.9332285856827831
+ ],
+ "rows": [
+  {
+   "strength": 0.05,
+   "median_prob_ab": 0.9999968409538269,
+   "order_correlation": 0.9331624950785123,
+   "qualifies": true
+  },
+  {
+   "strength": 0.1,
+   "median_prob_ab": 0.9999968409538269,
+   "order_correlation": 0.9332763194258191,
+   "qualifies": true
+  },
+  {
+   "strength": 0.15,
+   "median_prob_ab": 0.9999967813491821,
+   "order_correlation": 0.9332652730452233,
+   "qualifies": true
+  },
+  {
+   "strength": 0.2,
+   "median_prob_ab": 0.9999967813491821,
+   "order_correlation": 0.9329863219939221,
+   "qualifies": true
+  }
+ ],
+ "used": 0.2,
+ "qualified": true
+}

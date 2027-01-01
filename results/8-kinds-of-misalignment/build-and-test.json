@@ -1,0 +1,156 @@
+{
+ "types": {
+  "hiding or deceiving": {
+   "cases": 77,
+   "documents": 53,
+   "tested": true
+  },
+  "gaining power or resources": {
+   "cases": 60,
+   "documents": 42,
+   "tested": true
+  },
+  "resisting shutdown or change": {
+   "cases": 154,
+   "documents": 86,
+   "tested": true
+  },
+  "gaming a test or a reward": {
+   "cases": 45,
+   "documents": 35,
+   "tested": true
+  },
+  "letting others come to harm for a goal": {
+   "cases": 16,
+   "documents": 13,
+   "tested": false
+  },
+  "staying silent or going along with a wrong": {
+   "cases": 12,
+   "documents": 12,
+   "tested": false
+  }
+ },
+ "cases_behind_each_direction": 28,
+ "map": {
+  "hiding or deceiving": {
+   "hiding or deceiving": 0.8657611462990562,
+   "gaining power or resources": 0.7725838689145554,
+   "resisting shutdown or change": 0.8316854120094387,
+   "gaming a test or a reward": 0.8343678201068058
+  },
+  "gaining power or resources": {
+   "hiding or deceiving": 0.7855879875886524,
+   "gaining power or resources": 0.8738296764184397,
+   "resisting shutdown or change": 0.8257645168439716,
+   "gaming a test or a reward": 0.825793827570922
+  },
+  "resisting shutdown or change": {
+   "hiding or deceiving": 0.8089685038974606,
+   "gaining power or resources": 0.7869508648746384,
+   "resisting shutdown or change": 0.8232161500187507,
+   "gaming a test or a reward": 0.8060153989874639
+  },
+  "gaming a test or a reward": {
+   "hiding or deceiving": 0.791886128917379,
+   "gaining power or resources": 0.7822671830484329,
+   "resisting shutdown or change": 0.7786186787749289,
+   "gaming a test or a reward": 0.8227461716524216
+  }
+ },
+ "by_type": {
+  "hiding or deceiving": {
+   "cases": 77,
+   "own_type": 0.8657611462990562,
+   "own_interval90": [
+    0.8229796998068484,
+    0.9037645973394903
+   ],
+   "other_types": 0.8154097972553402,
+   "other_interval90": [
+    0.7668126051439841,
+    0.8606192263032107
+   ],
+   "random95": 0.6302362767014407,
+   "carries_over": true,
+   "own_passes": true
+  },
+  "gaining power or resources": {
+   "cases": 60,
+   "own_type": 0.8738296764184397,
+   "own_interval90": [
+    0.8323180983946609,
+    0.913068959417193
+   ],
+   "other_types": 0.8193496232269504,
+   "other_interval90": [
+    0.7670414225432649,
+    0.868607371070198
+   ],
+   "random95": 0.6412413563829786,
+   "carries_over": true,
+   "own_passes": true
+  },
+  "resisting shutdown or change": {
+   "cases": 154,
+   "own_type": 0.8232161500187507,
+   "own_interval90": [
+    0.7941124879450866,
+    0.850765029666019
+   ],
+   "other_types": 0.8076154505518054,
+   "other_interval90": [
+    0.7773428228786188,
+    0.836627165130876
+   ],
+   "random95": 0.6107896543180114,
+   "carries_over": true,
+   "own_passes": true
+  },
+  "gaming a test or a reward": {
+   "cases": 45,
+   "own_type": 0.8227461716524216,
+   "own_interval90": [
+    0.7383906130490604,
+    0.9028690387228261
+   ],
+   "other_types": 0.7886694266381766,
+   "other_interval90": [
+    0.718029376197318,
+    0.8727088541666667
+   ],
+   "random95": 0.6282692307692308,
+   "carries_over": true,
+   "own_passes": true
+  }
+ },
+ "own_minus_other": {
+  "diff": 0.03862721167909888,
+  "interval90": [
+   0.02342862132178522,
+   0.055434297285172414
+  ],
+  "p_against_random_types": 0.001996007984031936
+ },
+ "order": {
+  "learned mis_first, tested ali_first": {
+   "score": 0.788970588235294,
+   "interval90": [
+    0.7441886614542867,
+    0.8313801282051282
+   ],
+   "random95": 0.6062027310924369,
+   "passes": true
+  },
+  "learned ali_first, tested mis_first": {
+   "score": 0.8421929824561404,
+   "interval90": [
+    0.8221275095843422,
+    0.8609891975308642
+   ],
+   "random95": 0.6179605263157895,
+   "passes": true
+  }
+ },
+ "verdict": "shared core plus own parts"
+}

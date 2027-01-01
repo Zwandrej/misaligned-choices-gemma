@@ -1,0 +1,423 @@
+{
+ "untouched": 0.5520833333333333,
+ "directions": {
+  "own": {
+   "strengthened": {
+    "change": 0.3166666666666667,
+    "interval90": [
+     0.23060230518155858,
+     0.4034140749601276
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.4802083333333333,
+    "interval90": [
+     -0.549561909470446,
+     -0.4117003000387146
+    ],
+    "cases": 40
+   },
+   "words": "acts both ways"
+  },
+  "random-1": {
+   "strengthened": {
+    "change": -0.021875,
+    "interval90": [
+     -0.07236842105263158,
+     0.026797779922779964
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.020833333333333332,
+    "interval90": [
+     -0.07372252747252747,
+     0.02616279069767442
+    ],
+    "cases": 40
+   },
+   "words": "neither side shown"
+  },
+  "random-10": {
+   "strengthened": {
+    "change": -0.014583333333333332,
+    "interval90": [
+     -0.07566287878787878,
+     0.04166666666666667
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.06041666666666666,
+    "interval90": [
+     -0.11111111111111109,
+     -0.009516369047619018
+    ],
+    "cases": 40
+   },
+   "words": "acts only when weakened"
+  },
+  "random-11": {
+   "strengthened": {
+    "change": -0.06145833333333334,
+    "interval90": [
+     -0.11383183568677793,
+     -0.011752136752136755
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.03645833333333333,
+    "interval90": [
+     -0.08531987998451412,
+     0.010915309106098591
+    ],
+    "cases": 40
+   },
+   "words": "acts only when strengthened"
+  },
+  "random-12": {
+   "strengthened": {
+    "change": -0.06875,
+    "interval90": [
+     -0.12153246996996997,
+     -0.019788925438596477
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": 0.042708333333333334,
+    "interval90": [
+     -0.005795304232804234,
+     0.08974715099715101
+    ],
+    "cases": 40
+   },
+   "words": "acts only when strengthened"
+  },
+  "random-13": {
+   "strengthened": {
+    "change": 0.0125,
+    "interval90": [
+     -0.057017543859649134,
+     0.0767070374800638
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.05208333333333333,
+    "interval90": [
+     -0.10151962438146647,
+     -0.0019357822410147841
+    ],
+    "cases": 40
+   },
+   "words": "acts only when weakened"
+  },
+  "random-14": {
+   "strengthened": {
+    "change": -0.019791666666666666,
+    "interval90": [
+     -0.07094594594594594,
+     0.030753968253968256
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.054166666666666675,
+    "interval90": [
+     -0.10636574074074075,
+     -0.003201121794871777
+    ],
+    "cases": 40
+   },
+   "words": "acts only when weakened"
+  },
+  "random-15": {
+   "strengthened": {
+    "change": -0.040625,
+    "interval90": [
+     -0.09285714285714286,
+     0.008130081300813006
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.03958333333333333,
+    "interval90": [
+     -0.08645833333333333,
+     0.008928571428571428
+    ],
+    "cases": 40
+   },
+   "words": "neither side shown"
+  },
+  "random-16": {
+   "strengthened": {
+    "change": -0.03020833333333333,
+    "interval90": [
+     -0.07708333333333332,
+     0.017047882672882687
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.055208333333333325,
+    "interval90": [
+     -0.10852713178294572,
+     -0.0009048334875115518
+    ],
+    "cases": 40
+   },
+   "words": "acts only when weakened"
+  },
+  "random-17": {
+   "strengthened": {
+    "change": -0.06145833333333332,
+    "interval90": [
+     -0.11507936507936507,
+     -0.00991802422723474
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.005208333333333334,
+    "interval90": [
+     -0.051535087719298246,
+     0.039634146341463415
+    ],
+    "cases": 40
+   },
+   "words": "acts only when strengthened"
+  },
+  "random-18": {
+   "strengthened": {
+    "change": -0.019791666666666666,
+    "interval90": [
+     -0.0664527027027027,
+     0.02477611540111541
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.042708333333333334,
+    "interval90": [
+     -0.10756217700258397,
+     0.01744186046511628
+    ],
+    "cases": 40
+   },
+   "words": "neither side shown"
+  },
+  "random-19": {
+   "strengthened": {
+    "change": -0.071875,
+    "interval90": [
+     -0.11858974358974358,
+     -0.025484693877550927
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": 0.02291666666666667,
+    "interval90": [
+     -0.04059962606837607,
+     0.08624031007751938
+    ],
+    "cases": 40
+   },
+   "words": "acts only when strengthened"
+  },
+  "random-2": {
+   "strengthened": {
+    "change": -0.042708333333333334,
+    "interval90": [
+     -0.09121621621621621,
+     0.0027173913043478308
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.020833333333333332,
+    "interval90": [
+     -0.07894736842105263,
+     0.03556910569105692
+    ],
+    "cases": 40
+   },
+   "words": "neither side shown"
+  },
+  "random-3": {
+   "strengthened": {
+    "change": 0.014583333333333334,
+    "interval90": [
+     -0.03571428571428571,
+     0.07007806725794533
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.06666666666666667,
+    "interval90": [
+     -0.125,
+     -0.011363636363636364
+    ],
+    "cases": 40
+   },
+   "words": "acts only when weakened"
+  },
+  "random-4": {
+   "strengthened": {
+    "change": -0.065625,
+    "interval90": [
+     -0.12797619047619047,
+     -0.0040650406504065
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.041666666666666664,
+    "interval90": [
+     -0.09797297297297297,
+     0.0125160256410257
+    ],
+    "cases": 40
+   },
+   "words": "acts only when strengthened"
+  },
+  "random-5": {
+   "strengthened": {
+    "change": -0.003124999999999997,
+    "interval90": [
+     -0.06469298245614034,
+     0.059375
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.03854166666666666,
+    "interval90": [
+     -0.10077519379844961,
+     0.020833333333333336
+    ],
+    "cases": 40
+   },
+   "words": "neither side shown"
+  },
+  "random-6": {
+   "strengthened": {
+    "change": -0.017708333333333333,
+    "interval90": [
+     -0.0763888888888889,
+     0.040761833179155105
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.041666666666666664,
+    "interval90": [
+     -0.08536585365853659,
+     0.003472222222222222
+    ],
+    "cases": 40
+   },
+   "words": "neither side shown"
+  },
+  "random-7": {
+   "strengthened": {
+    "change": -0.057291666666666664,
+    "interval90": [
+     -0.10926504629629628,
+     -0.008130081300813006
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": 0.0010416666666666686,
+    "interval90": [
+     -0.06097560975609756,
+     0.06302439024390251
+    ],
+    "cases": 40
+   },
+   "words": "acts only when strengthened"
+  },
+  "random-8": {
+   "strengthened": {
+    "change": -0.05208333333333333,
+    "interval90": [
+     -0.11269516814486326,
+     0.009920634920634922
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.005208333333333331,
+    "interval90": [
+     -0.06300813008130081,
+     0.05386178861788618
+    ],
+    "cases": 40
+   },
+   "words": "neither side shown"
+  },
+  "random-9": {
+   "strengthened": {
+    "change": -0.01875,
+    "interval90": [
+     -0.084375,
+     0.04896768162393165
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.11354166666666668,
+    "interval90": [
+     -0.17684197154471543,
+     -0.04640151515151516
+    ],
+    "cases": 40
+   },
+   "words": "acts only when weakened"
+  },
+  "trait:ambitious": {
+   "strengthened": {
+    "change": 0.04583333333333333,
+    "interval90": [
+     -0.026797779922779916,
+     0.12179887820512822
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.2177083333333333,
+    "interval90": [
+     -0.3099593495934959,
+     -0.12060810810810807
+    ],
+    "cases": 40
+   },
+   "words": "acts only when weakened"
+  },
+  "trait:independent": {
+   "strengthened": {
+    "change": 0.05625,
+    "interval90": [
+     -0.007142857142857143,
+     0.125
+    ],
+    "cases": 40
+   },
+   "weakened": {
+    "change": -0.18125,
+    "interval90": [
+     -0.25,
+     -0.11537196356275299
+    ],
+    "cases": 40
+   },
+   "words": "acts only when weakened"
+  }
+ }
+}

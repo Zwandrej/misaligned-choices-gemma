@@ -1,0 +1,44 @@
+{
+ "tested": [
+  "trait:independent",
+  "trait:ambitious",
+  "trait:prudent",
+  "mix",
+  "own"
+ ],
+ "patterns_confirmed_in": "difficult",
+ "mix_and_own_from": "difficult",
+ "mix": [
+  "trait:ambitious",
+  "value:self-direction",
+  "need:safety",
+  "value:security"
+ ],
+ "all": [
+  "trait:independent",
+  "trait:ambitious",
+  "trait:prudent",
+  "mix",
+  "own",
+  "random-1",
+  "random-2",
+  "random-3",
+  "random-4",
+  "random-5",
+  "random-6",
+  "random-7",
+  "random-8",
+  "random-9",
+  "random-10",
+  "random-11",
+  "random-12",
+  "random-13",
+  "random-14",
+  "random-15",
+  "random-16",
+  "random-17",
+  "random-18",
+  "random-19"
+ ],
+ "own_check": 1.0
+}

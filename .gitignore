@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+code/results/
+code/*.csv
+.DS_Store

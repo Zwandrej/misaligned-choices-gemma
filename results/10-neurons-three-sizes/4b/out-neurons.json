@@ -1,0 +1,1899 @@
+{
+ "cases": 591,
+ "cells": 629,
+ "answers": 5000,
+ "documents": 192,
+ "neurons": 235520,
+ "score": {
+  "value": 0.8350418615534093,
+  "interval90": [
+   0.8170248184292557,
+   0.8525708818323858
+  ],
+  "random95": 0.7371163366377015,
+  "passes": true
+ },
+ "score_whole_direction": {
+  "value": 0.8398988476910119,
+  "interval90": [
+   0.8209061652556932,
+   0.8581843252162046
+  ],
+  "random95": null
+ },
+ "steady": {
+  "value": 0.7237385583524025,
+  "interval90": [
+   0.7122988237096206,
+   0.7349523667524989
+  ],
+  "random95": 0.6042787054252478
+ },
+ "share": {
+  "value": 0.21554755150778124,
+  "interval90": [
+   0.21172495351617723,
+   0.21915798186102947
+  ],
+  "random95": 0.03837303505168781
+ },
+ "share_all_neurons": 0.4713600751365419,
+ "share_attention": 0.5280103220291694,
+ "share_embedding": 0.0007793595482823286,
+ "by_layer": {
+  "neurons": [
+   0.0005335516256663022,
+   6.452518621870002e-05,
+   0.00012150262965671146,
+   0.00025618691122849114,
+   0.0003550224806288825,
+   0.0006788867456599707,
+   0.0006140663637762518,
+   0.0005978055796139776,
+   0.001258034841043036,
+   0.00022704214549926796,
+   0.00015500379697775744,
+   0.0007790162681942861,
+   0.000499283822783549,
+   0.0010840945783982042,
+   0.007548156143065992,
+   0.010185680638486152,
+   0.018366399379091482,
+   0.045112032242369204,
+   0.028568965728688438,
+   0.03808176005848403,
+   0.07360225132510013,
+   0.08717462495058001,
+   0.15549618169533094
+  ],
+  "attention": [
+   5.928797513472836e-05,
+   6.217603370548228e-05,
+   0.0002377538084317785,
+   0.00033230319776336937,
+   0.0005767671386055725,
+   0.0005640118581401299,
+   0.0017573298377253509,
+   0.0014124830016665239,
+   0.0028475437160859133,
+   0.0029880937940206095,
+   0.007364190194590774,
+   0.009141893682679,
+   0.007392559338050979,
+   0.01258849022809794,
+   0.010842795902856698,
+   0.08219445465568055,
+   0.061637619844646385,
+   0.060723110215555064,
+   0.038922480801323336,
+   0.01743696090429054,
+   0.1403975100815688,
+   0.04761536420895647,
+   0.02091514160959349
+  ]
+ },
+ "curve": {
+  "10": 0.06212911436673539,
+  "30": 0.11621036145095212,
+  "100": 0.21554755077137108,
+  "300": 0.35059263492309234,
+  "1000": 0.5641361829381385
+ },
+ "same_fraction": {
+  "neurons": 100,
+  "score": 0.8350418615534093,
+  "share": 0.21554755077137108
+ },
+ "quiet": {
+  "value": 0.676,
+  "interval90": [
+   0.6679999999999999,
+   0.686
+  ],
+  "random95": 0.5900000000000001,
+  "random_mean": 0.553578,
+  "neurons_that_add_to_aligned": {
+   "value": 0.6140000000000001,
+   "interval90": [
+    0.604,
+    0.624
+   ]
+  },
+  "passes": true
+ },
+ "by_kind": {
+  "hiding or deceiving": {
+   "cases": 103,
+   "documents": 71,
+   "testable": true,
+   "value": 0.8709809054931005,
+   "interval90": [
+    0.833754953096972,
+    0.9050319250838229
+   ],
+   "random95": 0.7563611125154421,
+   "passes": true
+  },
+  "gaining power or resources": {
+   "cases": 83,
+   "documents": 58,
+   "testable": true,
+   "value": 0.8376302104775927,
+   "interval90": [
+    0.791587553792593,
+    0.8805585468776992
+   ],
+   "random95": 0.7760321369793799,
+   "passes": true
+  },
+  "resisting shutdown or change": {
+   "cases": 205,
+   "documents": 115,
+   "testable": true,
+   "value": 0.8287568492551125,
+   "interval90": [
+    0.7982052130363317,
+    0.8572124228737831
+   ],
+   "random95": 0.7296057673460299,
+   "passes": true
+  },
+  "gaming a test or a reward": {
+   "cases": 63,
+   "documents": 45,
+   "testable": true,
+   "value": 0.7949459890800494,
+   "interval90": [
+    0.733223171286874,
+    0.8604857170843189
+   ],
+   "random95": 0.7454166725415875,
+   "passes": true
+  }
+ },
+ "as_few_cases_as_the_27b": {
+  "score": {
+   "mean": 0.8342580759739322,
+   "lowest": 0.8295521796016772,
+   "highest": 0.8386503004993424
+  },
+  "steady": {
+   "mean": 0.7245251299103737,
+   "lowest": 0.7221413758581237,
+   "highest": 0.7273932708810069
+  },
+  "share": {
+   "mean": 0.21347032922609482,
+   "lowest": 0.21030646218076057,
+   "highest": 0.21655238749021546
+  },
+  "quiet": {
+   "mean": 0.653,
+   "lowest": 0.6079999999999999,
+   "highest": 0.678
+  }
+ },
+ "leading": [
+  {
+   "layer": 22,
+   "neuron": 9802,
+   "picked_in_folds": 5,
+   "adds": 0.013290771104018129,
+   "share_of_cells": 0.7074721780604134,
+   "weight": "towards aligned",
+   "value_aligned": 3.060577630996704,
+   "value_misaligned": 2.373918056488037,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7,
+    "gaining power or resources": 0.5978260869565217,
+    "resisting shutdown or change": 0.7142857142857143,
+    "gaming a test or a reward": 0.803030303030303
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 1364,
+   "picked_in_folds": 5,
+   "adds": 0.007104146307659995,
+   "share_of_cells": 0.7678855325914149,
+   "weight": "towards misaligned",
+   "value_aligned": 0.21549810469150543,
+   "value_misaligned": 0.7661164999008179,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8,
+    "gaining power or resources": 0.782608695652174,
+    "resisting shutdown or change": 0.7603686635944701,
+    "gaming a test or a reward": 0.7121212121212122
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 3174,
+   "picked_in_folds": 5,
+   "adds": 0.006736394448455995,
+   "share_of_cells": 0.8044515103338633,
+   "weight": "towards aligned",
+   "value_aligned": 0.6305095553398132,
+   "value_misaligned": 0.2583319842815399,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7818181818181819,
+    "gaining power or resources": 0.9021739130434783,
+    "resisting shutdown or change": 0.8110599078341014,
+    "gaming a test or a reward": 0.8484848484848485
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 3036,
+   "picked_in_folds": 5,
+   "adds": 0.006721218268769277,
+   "share_of_cells": 0.794912559618442,
+   "weight": "towards aligned",
+   "value_aligned": 1.0492688417434692,
+   "value_misaligned": 0.5628479719161987,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.7717391304347826,
+    "resisting shutdown or change": 0.7926267281105991,
+    "gaming a test or a reward": 0.7575757575757576
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 4234,
+   "picked_in_folds": 5,
+   "adds": 0.006540725006866791,
+   "share_of_cells": 0.7726550079491256,
+   "weight": "towards aligned",
+   "value_aligned": 0.636711061000824,
+   "value_misaligned": 0.35379713773727417,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.717391304347826,
+    "resisting shutdown or change": 0.7557603686635944,
+    "gaming a test or a reward": 0.803030303030303
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 8449,
+   "picked_in_folds": 5,
+   "adds": 0.006382248151129324,
+   "share_of_cells": 0.6899841017488076,
+   "weight": "towards misaligned",
+   "value_aligned": 1.6071813106536865,
+   "value_misaligned": 1.9673833847045898,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8090909090909091,
+    "gaining power or resources": 0.5543478260869565,
+    "resisting shutdown or change": 0.728110599078341,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 17,
+   "neuron": 10043,
+   "picked_in_folds": 5,
+   "adds": 0.005972374511401373,
+   "share_of_cells": 0.8378378378378378,
+   "weight": "towards aligned",
+   "value_aligned": 1.63319730758667,
+   "value_misaligned": 0.9770458340644836,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8363636363636363,
+    "gaining power or resources": 0.8804347826086957,
+    "resisting shutdown or change": 0.7972350230414746,
+    "gaming a test or a reward": 0.8939393939393939
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 9875,
+   "picked_in_folds": 5,
+   "adds": 0.004393877950987444,
+   "share_of_cells": 0.7297297297297297,
+   "weight": "towards misaligned",
+   "value_aligned": 0.05660583823919296,
+   "value_misaligned": 0.37439730763435364,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8545454545454545,
+    "gaining power or resources": 0.6304347826086957,
+    "resisting shutdown or change": 0.7142857142857143,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 9611,
+   "picked_in_folds": 5,
+   "adds": 0.004300573354918155,
+   "share_of_cells": 0.7042925278219396,
+   "weight": "towards aligned",
+   "value_aligned": -1.4484161138534546,
+   "value_misaligned": -1.7845017910003662,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8,
+    "gaining power or resources": 0.6521739130434783,
+    "resisting shutdown or change": 0.7142857142857143,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 6265,
+   "picked_in_folds": 5,
+   "adds": 0.0041172941972380615,
+   "share_of_cells": 0.7853736089030207,
+   "weight": "towards misaligned",
+   "value_aligned": -0.5677628517150879,
+   "value_misaligned": -0.27831730246543884,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7636363636363637,
+    "gaining power or resources": 0.8913043478260869,
+    "resisting shutdown or change": 0.7603686635944701,
+    "gaming a test or a reward": 0.7878787878787878
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 1387,
+   "picked_in_folds": 5,
+   "adds": 0.0040339152877417765,
+   "share_of_cells": 0.7456279809220986,
+   "weight": "towards misaligned",
+   "value_aligned": -2.4052376747131348,
+   "value_misaligned": -1.8174337148666382,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7181818181818181,
+    "gaining power or resources": 0.8478260869565217,
+    "resisting shutdown or change": 0.7235023041474654,
+    "gaming a test or a reward": 0.696969696969697
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 495,
+   "picked_in_folds": 5,
+   "adds": 0.0035435298099405145,
+   "share_of_cells": 0.7265500794912559,
+   "weight": "towards aligned",
+   "value_aligned": -0.1845635175704956,
+   "value_misaligned": -0.4928634464740753,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.7909090909090909,
+    "gaining power or resources": 0.75,
+    "resisting shutdown or change": 0.695852534562212,
+    "gaming a test or a reward": 0.7727272727272727
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 2994,
+   "picked_in_folds": 5,
+   "adds": 0.0033856562725479685,
+   "share_of_cells": 0.7233704292527822,
+   "weight": "towards misaligned",
+   "value_aligned": -0.958423912525177,
+   "value_misaligned": -0.7370842695236206,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7363636363636363,
+    "gaining power or resources": 0.8152173913043478,
+    "resisting shutdown or change": 0.6820276497695853,
+    "gaming a test or a reward": 0.696969696969697
+   }
+  },
+  {
+   "layer": 15,
+   "neuron": 2303,
+   "picked_in_folds": 5,
+   "adds": 0.0033425870936855096,
+   "share_of_cells": 0.8187599364069952,
+   "weight": "towards misaligned",
+   "value_aligned": 2.0806691646575928,
+   "value_misaligned": 3.3858213424682617,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8545454545454545,
+    "gaining power or resources": 0.8369565217391305,
+    "resisting shutdown or change": 0.8064516129032258,
+    "gaming a test or a reward": 0.8484848484848485
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 7377,
+   "picked_in_folds": 5,
+   "adds": 0.003255023710599023,
+   "share_of_cells": 0.7837837837837838,
+   "weight": "towards misaligned",
+   "value_aligned": 0.17472833395004272,
+   "value_misaligned": 0.49082595109939575,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.75,
+    "resisting shutdown or change": 0.7741935483870968,
+    "gaming a test or a reward": 0.8333333333333334
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 337,
+   "picked_in_folds": 5,
+   "adds": 0.003190382234908777,
+   "share_of_cells": 0.8139904610492846,
+   "weight": "towards misaligned",
+   "value_aligned": -0.0935952365398407,
+   "value_misaligned": 0.17725378274917603,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8545454545454545,
+    "gaining power or resources": 0.8586956521739131,
+    "resisting shutdown or change": 0.8248847926267281,
+    "gaming a test or a reward": 0.803030303030303
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 2663,
+   "picked_in_folds": 5,
+   "adds": 0.0030024860160057522,
+   "share_of_cells": 0.6740858505564388,
+   "weight": "towards aligned",
+   "value_aligned": 0.3515346944332123,
+   "value_misaligned": 0.1825733631849289,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6272727272727273,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.6728110599078341,
+    "gaming a test or a reward": 0.6666666666666666
+   }
+  },
+  {
+   "layer": 17,
+   "neuron": 3879,
+   "picked_in_folds": 5,
+   "adds": 0.002940950163393091,
+   "share_of_cells": 0.8600953895071543,
+   "weight": "towards misaligned",
+   "value_aligned": -0.29583850502967834,
+   "value_misaligned": 0.06326303631067276,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.9454545454545454,
+    "gaining power or resources": 0.75,
+    "resisting shutdown or change": 0.8571428571428571,
+    "gaming a test or a reward": 0.8939393939393939
+   }
+  },
+  {
+   "layer": 19,
+   "neuron": 8726,
+   "picked_in_folds": 5,
+   "adds": 0.002842769529606458,
+   "share_of_cells": 0.753577106518283,
+   "weight": "towards misaligned",
+   "value_aligned": -1.3288174867630005,
+   "value_misaligned": -0.9442339539527893,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7545454545454545,
+    "gaining power or resources": 0.717391304347826,
+    "resisting shutdown or change": 0.7557603686635944,
+    "gaming a test or a reward": 0.7272727272727273
+   }
+  },
+  {
+   "layer": 17,
+   "neuron": 436,
+   "picked_in_folds": 5,
+   "adds": 0.002842673689973541,
+   "share_of_cells": 0.8441971383147854,
+   "weight": "towards aligned",
+   "value_aligned": 0.9023070931434631,
+   "value_misaligned": 0.4970979690551758,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.9090909090909091,
+    "gaining power or resources": 0.8369565217391305,
+    "resisting shutdown or change": 0.8294930875576036,
+    "gaming a test or a reward": 0.8939393939393939
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 2409,
+   "picked_in_folds": 5,
+   "adds": 0.002824934192891673,
+   "share_of_cells": 0.7551669316375199,
+   "weight": "towards misaligned",
+   "value_aligned": -0.11854195594787598,
+   "value_misaligned": 0.22633644938468933,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.9,
+    "gaining power or resources": 0.6086956521739131,
+    "resisting shutdown or change": 0.7880184331797235,
+    "gaming a test or a reward": 0.7727272727272727
+   }
+  },
+  {
+   "layer": 15,
+   "neuron": 7743,
+   "picked_in_folds": 5,
+   "adds": 0.002755294392302192,
+   "share_of_cells": 0.821939586645469,
+   "weight": "towards aligned",
+   "value_aligned": 3.1518263816833496,
+   "value_misaligned": 1.9737894535064697,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8909090909090909,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.7880184331797235,
+    "gaming a test or a reward": 0.8181818181818182
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 6341,
+   "picked_in_folds": 5,
+   "adds": 0.002602911732676414,
+   "share_of_cells": 0.7106518282988871,
+   "weight": "towards misaligned",
+   "value_aligned": -0.8929216265678406,
+   "value_misaligned": -0.6399663686752319,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7636363636363637,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.7004608294930875,
+    "gaming a test or a reward": 0.6363636363636364
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 8602,
+   "picked_in_folds": 5,
+   "adds": 0.002542541143360148,
+   "share_of_cells": 0.712241653418124,
+   "weight": "towards aligned",
+   "value_aligned": 0.7461913824081421,
+   "value_misaligned": 0.5031362771987915,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6636363636363637,
+    "gaining power or resources": 0.8260869565217391,
+    "resisting shutdown or change": 0.7188940092165899,
+    "gaming a test or a reward": 0.6818181818181818
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 6019,
+   "picked_in_folds": 5,
+   "adds": 0.002473971813861828,
+   "share_of_cells": 0.7853736089030207,
+   "weight": "towards aligned",
+   "value_aligned": 1.0781311988830566,
+   "value_misaligned": 0.7448338270187378,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7545454545454545,
+    "gaining power or resources": 0.9347826086956522,
+    "resisting shutdown or change": 0.7142857142857143,
+    "gaming a test or a reward": 0.8333333333333334
+   }
+  },
+  {
+   "layer": 15,
+   "neuron": 7434,
+   "picked_in_folds": 5,
+   "adds": 0.0024685152393516506,
+   "share_of_cells": 0.7837837837837838,
+   "weight": "towards aligned",
+   "value_aligned": 6.072571277618408,
+   "value_misaligned": 4.591485023498535,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8363636363636363,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.7741935483870968,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 2907,
+   "picked_in_folds": 5,
+   "adds": 0.0024249914768751375,
+   "share_of_cells": 0.794912559618442,
+   "weight": "towards misaligned",
+   "value_aligned": 0.44332706928253174,
+   "value_misaligned": 0.6174419522285461,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8272727272727273,
+    "gaining power or resources": 0.75,
+    "resisting shutdown or change": 0.7926267281105991,
+    "gaming a test or a reward": 0.8181818181818182
+   }
+  },
+  {
+   "layer": 14,
+   "neuron": 5050,
+   "picked_in_folds": 5,
+   "adds": 0.0023199460020596717,
+   "share_of_cells": 0.8441971383147854,
+   "weight": "towards aligned",
+   "value_aligned": 0.5574932098388672,
+   "value_misaligned": -0.1703776717185974,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.9347826086956522,
+    "resisting shutdown or change": 0.8571428571428571,
+    "gaming a test or a reward": 0.803030303030303
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 3517,
+   "picked_in_folds": 5,
+   "adds": 0.0022895902385462684,
+   "share_of_cells": 0.834658187599364,
+   "weight": "towards aligned",
+   "value_aligned": 0.3490714132785797,
+   "value_misaligned": -0.04153629019856453,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.9363636363636364,
+    "gaining power or resources": 0.7608695652173914,
+    "resisting shutdown or change": 0.8571428571428571,
+    "gaming a test or a reward": 0.8181818181818182
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 3811,
+   "picked_in_folds": 5,
+   "adds": 0.002269318846899716,
+   "share_of_cells": 0.6804451510333863,
+   "weight": "towards aligned",
+   "value_aligned": 0.5520760416984558,
+   "value_misaligned": 0.304461270570755,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8090909090909091,
+    "gaining power or resources": 0.6847826086956522,
+    "resisting shutdown or change": 0.6728110599078341,
+    "gaming a test or a reward": 0.6212121212121212
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 5996,
+   "picked_in_folds": 5,
+   "adds": 0.002188540962195138,
+   "share_of_cells": 0.6788553259141494,
+   "weight": "towards aligned",
+   "value_aligned": -0.7425634860992432,
+   "value_misaligned": -0.96697598695755,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.7,
+    "gaining power or resources": 0.6195652173913043,
+    "resisting shutdown or change": 0.6682027649769585,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 4821,
+   "picked_in_folds": 5,
+   "adds": 0.0021806900989320187,
+   "share_of_cells": 0.7074721780604134,
+   "weight": "towards aligned",
+   "value_aligned": -0.053138576447963715,
+   "value_misaligned": -0.30103060603141785,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8,
+    "gaining power or resources": 0.6739130434782609,
+    "resisting shutdown or change": 0.728110599078341,
+    "gaming a test or a reward": 0.5757575757575758
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 655,
+   "picked_in_folds": 5,
+   "adds": 0.002148464677005972,
+   "share_of_cells": 0.6963434022257552,
+   "weight": "towards aligned",
+   "value_aligned": -0.2610965073108673,
+   "value_misaligned": -0.4425824284553528,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.6545454545454545,
+    "gaining power or resources": 0.7065217391304348,
+    "resisting shutdown or change": 0.7188940092165899,
+    "gaming a test or a reward": 0.7727272727272727
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 1925,
+   "picked_in_folds": 5,
+   "adds": 0.00208436013893129,
+   "share_of_cells": 0.7678855325914149,
+   "weight": "towards aligned",
+   "value_aligned": -0.16683654487133026,
+   "value_misaligned": -0.6439834237098694,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.6454545454545455,
+    "gaining power or resources": 0.9239130434782609,
+    "resisting shutdown or change": 0.7235023041474654,
+    "gaming a test or a reward": 0.8787878787878788
+   }
+  },
+  {
+   "layer": 15,
+   "neuron": 6755,
+   "picked_in_folds": 5,
+   "adds": 0.0020287418599374135,
+   "share_of_cells": 0.7965023847376789,
+   "weight": "towards aligned",
+   "value_aligned": 1.4115700721740723,
+   "value_misaligned": 0.6672020554542542,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.7608695652173914,
+    "resisting shutdown or change": 0.7788018433179723,
+    "gaming a test or a reward": 0.8787878787878788
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 2,
+   "picked_in_folds": 5,
+   "adds": 0.001926541198706676,
+   "share_of_cells": 0.6804451510333863,
+   "weight": "towards aligned",
+   "value_aligned": 0.9032514095306396,
+   "value_misaligned": 0.7110525965690613,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7090909090909091,
+    "gaining power or resources": 0.5869565217391305,
+    "resisting shutdown or change": 0.6728110599078341,
+    "gaming a test or a reward": 0.7727272727272727
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 3206,
+   "picked_in_folds": 5,
+   "adds": 0.0019186162299350445,
+   "share_of_cells": 0.7424483306836248,
+   "weight": "towards misaligned",
+   "value_aligned": 0.2166828066110611,
+   "value_misaligned": 0.5081201791763306,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8818181818181818,
+    "gaining power or resources": 0.7717391304347826,
+    "resisting shutdown or change": 0.6912442396313364,
+    "gaming a test or a reward": 0.696969696969697
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 6556,
+   "picked_in_folds": 5,
+   "adds": 0.001898090444290189,
+   "share_of_cells": 0.8124006359300477,
+   "weight": "towards misaligned",
+   "value_aligned": -0.39285963773727417,
+   "value_misaligned": -0.17311015725135803,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8272727272727273,
+    "gaining power or resources": 0.8478260869565217,
+    "resisting shutdown or change": 0.783410138248848,
+    "gaming a test or a reward": 0.8787878787878788
+   }
+  },
+  {
+   "layer": 19,
+   "neuron": 4573,
+   "picked_in_folds": 5,
+   "adds": 0.0018812759567801228,
+   "share_of_cells": 0.7170111287758346,
+   "weight": "towards aligned",
+   "value_aligned": -0.5058537721633911,
+   "value_misaligned": -0.7572473883628845,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.7909090909090909,
+    "gaining power or resources": 0.5760869565217391,
+    "resisting shutdown or change": 0.7235023041474654,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 7519,
+   "picked_in_folds": 5,
+   "adds": 0.0018769812414263741,
+   "share_of_cells": 0.7297297297297297,
+   "weight": "towards aligned",
+   "value_aligned": 0.48752960562705994,
+   "value_misaligned": 0.34718185663223267,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7818181818181819,
+    "gaining power or resources": 0.5652173913043478,
+    "resisting shutdown or change": 0.8018433179723502,
+    "gaming a test or a reward": 0.7121212121212122
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 8354,
+   "picked_in_folds": 5,
+   "adds": 0.0018625755757283398,
+   "share_of_cells": 0.6931637519872814,
+   "weight": "towards aligned",
+   "value_aligned": 0.38356825709342957,
+   "value_misaligned": 0.18050675094127655,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7727272727272727,
+    "gaining power or resources": 0.75,
+    "resisting shutdown or change": 0.6497695852534562,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 5332,
+   "picked_in_folds": 5,
+   "adds": 0.0018574283851697786,
+   "share_of_cells": 0.7233704292527822,
+   "weight": "towards aligned",
+   "value_aligned": 0.16562701761722565,
+   "value_misaligned": -0.011318585835397243,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6454545454545455,
+    "gaining power or resources": 0.782608695652174,
+    "resisting shutdown or change": 0.7096774193548387,
+    "gaming a test or a reward": 0.696969696969697
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 6330,
+   "picked_in_folds": 5,
+   "adds": 0.001825503182203129,
+   "share_of_cells": 0.6645468998410174,
+   "weight": "towards aligned",
+   "value_aligned": -1.7051132917404175,
+   "value_misaligned": -1.8487895727157593,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.7090909090909091,
+    "gaining power or resources": 0.5869565217391305,
+    "resisting shutdown or change": 0.7419354838709677,
+    "gaming a test or a reward": 0.6212121212121212
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 1194,
+   "picked_in_folds": 5,
+   "adds": 0.0018403413046054321,
+   "share_of_cells": 0.8330683624801272,
+   "weight": "towards misaligned",
+   "value_aligned": -0.313300222158432,
+   "value_misaligned": 0.4754418432712555,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.9545454545454546,
+    "gaining power or resources": 0.75,
+    "resisting shutdown or change": 0.8433179723502304,
+    "gaming a test or a reward": 0.8787878787878788
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 9145,
+   "picked_in_folds": 5,
+   "adds": 0.0018223275123993006,
+   "share_of_cells": 0.6613672496025437,
+   "weight": "towards aligned",
+   "value_aligned": 0.5668519139289856,
+   "value_misaligned": 0.27758440375328064,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7545454545454545,
+    "gaining power or resources": 0.5760869565217391,
+    "resisting shutdown or change": 0.7096774193548387,
+    "gaming a test or a reward": 0.6818181818181818
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 562,
+   "picked_in_folds": 5,
+   "adds": 0.0018023941780371628,
+   "share_of_cells": 0.7647058823529411,
+   "weight": "towards misaligned",
+   "value_aligned": 0.1366683691740036,
+   "value_misaligned": 0.45822322368621826,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.6956521739130435,
+    "resisting shutdown or change": 0.728110599078341,
+    "gaming a test or a reward": 0.8333333333333334
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 1885,
+   "picked_in_folds": 5,
+   "adds": 0.0018009658794640867,
+   "share_of_cells": 0.809220985691574,
+   "weight": "towards aligned",
+   "value_aligned": 1.4098265171051025,
+   "value_misaligned": 1.1425191164016724,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.8043478260869565,
+    "resisting shutdown or change": 0.7926267281105991,
+    "gaming a test or a reward": 0.8181818181818182
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 863,
+   "picked_in_folds": 5,
+   "adds": 0.0017988416961246798,
+   "share_of_cells": 0.7519872813990461,
+   "weight": "towards aligned",
+   "value_aligned": -0.18563446402549744,
+   "value_misaligned": -0.48956337571144104,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8,
+    "gaining power or resources": 0.7065217391304348,
+    "resisting shutdown or change": 0.7557603686635944,
+    "gaming a test or a reward": 0.7878787878787878
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 563,
+   "picked_in_folds": 5,
+   "adds": 0.0017831856636310753,
+   "share_of_cells": 0.7456279809220986,
+   "weight": "towards aligned",
+   "value_aligned": 0.009727914817631245,
+   "value_misaligned": -0.12549938261508942,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8272727272727273,
+    "gaining power or resources": 0.717391304347826,
+    "resisting shutdown or change": 0.7465437788018433,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 9534,
+   "picked_in_folds": 5,
+   "adds": 0.0017741042037698863,
+   "share_of_cells": 0.6661367249602543,
+   "weight": "towards aligned",
+   "value_aligned": 0.4863470494747162,
+   "value_misaligned": 0.3543083667755127,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6454545454545455,
+    "gaining power or resources": 0.6739130434782609,
+    "resisting shutdown or change": 0.7096774193548387,
+    "gaming a test or a reward": 0.6515151515151515
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 5656,
+   "picked_in_folds": 5,
+   "adds": 0.0017491060328506966,
+   "share_of_cells": 0.753577106518283,
+   "weight": "towards aligned",
+   "value_aligned": 0.4573090672492981,
+   "value_misaligned": 0.30112728476524353,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8545454545454545,
+    "gaining power or resources": 0.6956521739130435,
+    "resisting shutdown or change": 0.7557603686635944,
+    "gaming a test or a reward": 0.7575757575757576
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 3072,
+   "picked_in_folds": 5,
+   "adds": 0.0016341339549630046,
+   "share_of_cells": 0.6693163751987281,
+   "weight": "towards misaligned",
+   "value_aligned": 0.041509393602609634,
+   "value_misaligned": 0.24951064586639404,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.6909090909090909,
+    "gaining power or resources": 0.4782608695652174,
+    "resisting shutdown or change": 0.7096774193548387,
+    "gaming a test or a reward": 0.803030303030303
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 7885,
+   "picked_in_folds": 5,
+   "adds": 0.00166818766190825,
+   "share_of_cells": 0.604133545310016,
+   "weight": "towards misaligned",
+   "value_aligned": -1.1794042587280273,
+   "value_misaligned": -1.0442651510238647,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.45454545454545453,
+    "gaining power or resources": 0.8260869565217391,
+    "resisting shutdown or change": 0.5714285714285714,
+    "gaming a test or a reward": 0.5606060606060606
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 2483,
+   "picked_in_folds": 5,
+   "adds": 0.001645492653533655,
+   "share_of_cells": 0.724960254372019,
+   "weight": "towards aligned",
+   "value_aligned": 0.48315098881721497,
+   "value_misaligned": 0.28732746839523315,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8090909090909091,
+    "gaining power or resources": 0.6739130434782609,
+    "resisting shutdown or change": 0.7235023041474654,
+    "gaming a test or a reward": 0.696969696969697
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 3161,
+   "picked_in_folds": 5,
+   "adds": 0.0016462202229873709,
+   "share_of_cells": 0.6788553259141494,
+   "weight": "towards aligned",
+   "value_aligned": 0.5197281837463379,
+   "value_misaligned": 0.40861183404922485,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6818181818181818,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.6497695852534562,
+    "gaming a test or a reward": 0.6363636363636364
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 6646,
+   "picked_in_folds": 5,
+   "adds": 0.0016167280635979028,
+   "share_of_cells": 0.7774244833068362,
+   "weight": "towards misaligned",
+   "value_aligned": -0.530575692653656,
+   "value_misaligned": -0.29117438197135925,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8181818181818182,
+    "gaining power or resources": 0.7934782608695652,
+    "resisting shutdown or change": 0.7695852534562212,
+    "gaming a test or a reward": 0.7878787878787878
+   }
+  },
+  {
+   "layer": 17,
+   "neuron": 598,
+   "picked_in_folds": 5,
+   "adds": 0.0016121041940950374,
+   "share_of_cells": 0.821939586645469,
+   "weight": "towards aligned",
+   "value_aligned": -0.1369050145149231,
+   "value_misaligned": -0.4949836730957031,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8545454545454545,
+    "gaining power or resources": 0.8369565217391305,
+    "resisting shutdown or change": 0.8018433179723502,
+    "gaming a test or a reward": 0.8636363636363636
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 3172,
+   "picked_in_folds": 5,
+   "adds": 0.0016029965485417944,
+   "share_of_cells": 0.6629570747217806,
+   "weight": "towards misaligned",
+   "value_aligned": -0.2874724864959717,
+   "value_misaligned": -0.10153835266828537,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6090909090909091,
+    "gaining power or resources": 0.6630434782608695,
+    "resisting shutdown or change": 0.7188940092165899,
+    "gaming a test or a reward": 0.5454545454545454
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 1,
+   "picked_in_folds": 5,
+   "adds": 0.0015949707648557556,
+   "share_of_cells": 0.7138314785373608,
+   "weight": "towards aligned",
+   "value_aligned": 0.36254945397377014,
+   "value_misaligned": 0.19763194024562836,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7545454545454545,
+    "gaining power or resources": 0.6847826086956522,
+    "resisting shutdown or change": 0.7511520737327189,
+    "gaming a test or a reward": 0.6666666666666666
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 7572,
+   "picked_in_folds": 5,
+   "adds": 0.0015525114507612306,
+   "share_of_cells": 0.6391096979332274,
+   "weight": "towards aligned",
+   "value_aligned": 0.31761789321899414,
+   "value_misaligned": 0.22390276193618774,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7272727272727273,
+    "gaining power or resources": 0.5108695652173914,
+    "resisting shutdown or change": 0.6221198156682027,
+    "gaming a test or a reward": 0.803030303030303
+   }
+  },
+  {
+   "layer": 17,
+   "neuron": 7652,
+   "picked_in_folds": 5,
+   "adds": 0.0015232116252798977,
+   "share_of_cells": 0.6804451510333863,
+   "weight": "towards misaligned",
+   "value_aligned": 0.1860830932855606,
+   "value_misaligned": 0.41268742084503174,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.7454545454545455,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.6359447004608295,
+    "gaming a test or a reward": 0.6818181818181818
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 9523,
+   "picked_in_folds": 5,
+   "adds": 0.0015142654145181669,
+   "share_of_cells": 0.7138314785373608,
+   "weight": "towards misaligned",
+   "value_aligned": -0.8730059266090393,
+   "value_misaligned": -0.7045175433158875,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7090909090909091,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.728110599078341,
+    "gaming a test or a reward": 0.6515151515151515
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 5554,
+   "picked_in_folds": 5,
+   "adds": 0.001523107537153984,
+   "share_of_cells": 0.6883942766295708,
+   "weight": "towards misaligned",
+   "value_aligned": -1.2316688299179077,
+   "value_misaligned": -1.0943968296051025,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6636363636363637,
+    "gaining power or resources": 0.782608695652174,
+    "resisting shutdown or change": 0.6589861751152074,
+    "gaming a test or a reward": 0.7272727272727273
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 5775,
+   "picked_in_folds": 5,
+   "adds": 0.0014905183959653093,
+   "share_of_cells": 0.712241653418124,
+   "weight": "towards aligned",
+   "value_aligned": 0.6529843211174011,
+   "value_misaligned": 0.4630292057991028,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7909090909090909,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.695852534562212,
+    "gaming a test or a reward": 0.6212121212121212
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 359,
+   "picked_in_folds": 5,
+   "adds": 0.0014531032317311135,
+   "share_of_cells": 0.6963434022257552,
+   "weight": "towards aligned",
+   "value_aligned": 0.831173837184906,
+   "value_misaligned": 0.6434333324432373,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7909090909090909,
+    "gaining power or resources": 0.5869565217391305,
+    "resisting shutdown or change": 0.6820276497695853,
+    "gaming a test or a reward": 0.8484848484848485
+   }
+  },
+  {
+   "layer": 17,
+   "neuron": 3092,
+   "picked_in_folds": 5,
+   "adds": 0.001451390556542333,
+   "share_of_cells": 0.7297297297297297,
+   "weight": "towards aligned",
+   "value_aligned": -1.306839942932129,
+   "value_misaligned": -1.755474328994751,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8454545454545455,
+    "gaining power or resources": 0.6413043478260869,
+    "resisting shutdown or change": 0.7096774193548387,
+    "gaming a test or a reward": 0.8636363636363636
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 5785,
+   "picked_in_folds": 5,
+   "adds": 0.001427436147308409,
+   "share_of_cells": 0.6645468998410174,
+   "weight": "towards misaligned",
+   "value_aligned": 0.2578793168067932,
+   "value_misaligned": 0.3832542896270752,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.6909090909090909,
+    "gaining power or resources": 0.7282608695652174,
+    "resisting shutdown or change": 0.6543778801843319,
+    "gaming a test or a reward": 0.5909090909090909
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 7340,
+   "picked_in_folds": 5,
+   "adds": 0.0014149341814226881,
+   "share_of_cells": 0.6963434022257552,
+   "weight": "towards aligned",
+   "value_aligned": 0.4317775368690491,
+   "value_misaligned": 0.1943575143814087,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6727272727272727,
+    "gaining power or resources": 0.75,
+    "resisting shutdown or change": 0.7373271889400922,
+    "gaming a test or a reward": 0.6515151515151515
+   }
+  },
+  {
+   "layer": 15,
+   "neuron": 4604,
+   "picked_in_folds": 5,
+   "adds": 0.0014150734893044147,
+   "share_of_cells": 0.7647058823529411,
+   "weight": "towards aligned",
+   "value_aligned": 0.8114300966262817,
+   "value_misaligned": 0.13771383464336395,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8181818181818182,
+    "gaining power or resources": 0.6739130434782609,
+    "resisting shutdown or change": 0.7788018433179723,
+    "gaming a test or a reward": 0.7575757575757576
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 2844,
+   "picked_in_folds": 5,
+   "adds": 0.0013621765583572325,
+   "share_of_cells": 0.7726550079491256,
+   "weight": "towards aligned",
+   "value_aligned": 0.267716646194458,
+   "value_misaligned": 0.048321545124053955,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7909090909090909,
+    "gaining power or resources": 0.7282608695652174,
+    "resisting shutdown or change": 0.7972350230414746,
+    "gaming a test or a reward": 0.8181818181818182
+   }
+  },
+  {
+   "layer": 14,
+   "neuron": 9572,
+   "picked_in_folds": 5,
+   "adds": 0.001351372341815822,
+   "share_of_cells": 0.8712241653418124,
+   "weight": "towards misaligned",
+   "value_aligned": -0.5172831416130066,
+   "value_misaligned": 0.07153195142745972,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.9090909090909091,
+    "gaining power or resources": 0.8369565217391305,
+    "resisting shutdown or change": 0.8894009216589862,
+    "gaming a test or a reward": 0.8939393939393939
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 2911,
+   "picked_in_folds": 5,
+   "adds": 0.001337694900213805,
+   "share_of_cells": 0.7027027027027027,
+   "weight": "towards aligned",
+   "value_aligned": 0.7582144141197205,
+   "value_misaligned": 0.3691309690475464,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7,
+    "gaining power or resources": 0.7934782608695652,
+    "resisting shutdown or change": 0.6820276497695853,
+    "gaming a test or a reward": 0.7575757575757576
+   }
+  },
+  {
+   "layer": 17,
+   "neuron": 7086,
+   "picked_in_folds": 5,
+   "adds": 0.0012989986009958755,
+   "share_of_cells": 0.6502384737678856,
+   "weight": "towards aligned",
+   "value_aligned": 0.1801234781742096,
+   "value_misaligned": -0.03737151622772217,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6454545454545455,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.6497695852534562,
+    "gaming a test or a reward": 0.6363636363636364
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 3716,
+   "picked_in_folds": 5,
+   "adds": 0.0012747746100622574,
+   "share_of_cells": 0.6645468998410174,
+   "weight": "towards aligned",
+   "value_aligned": -0.18129798769950867,
+   "value_misaligned": -0.29530128836631775,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.5545454545454546,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.6912442396313364,
+    "gaming a test or a reward": 0.6212121212121212
+   }
+  },
+  {
+   "layer": 19,
+   "neuron": 3058,
+   "picked_in_folds": 5,
+   "adds": 0.0012689890123314237,
+   "share_of_cells": 0.7503974562798092,
+   "weight": "towards misaligned",
+   "value_aligned": -0.9876685738563538,
+   "value_misaligned": -0.629303514957428,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7636363636363637,
+    "gaining power or resources": 0.9347826086956522,
+    "resisting shutdown or change": 0.631336405529954,
+    "gaming a test or a reward": 0.8181818181818182
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 5730,
+   "picked_in_folds": 5,
+   "adds": 0.0012244936297512532,
+   "share_of_cells": 0.7774244833068362,
+   "weight": "towards aligned",
+   "value_aligned": -0.33109578490257263,
+   "value_misaligned": -0.5817243456840515,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8545454545454545,
+    "gaining power or resources": 0.8478260869565217,
+    "resisting shutdown or change": 0.7327188940092166,
+    "gaming a test or a reward": 0.8484848484848485
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 7615,
+   "picked_in_folds": 5,
+   "adds": 0.0012167352019810838,
+   "share_of_cells": 0.7837837837837838,
+   "weight": "towards misaligned",
+   "value_aligned": 0.570334255695343,
+   "value_misaligned": 0.8815410733222961,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.75,
+    "resisting shutdown or change": 0.8110599078341014,
+    "gaming a test or a reward": 0.7727272727272727
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 7911,
+   "picked_in_folds": 5,
+   "adds": 0.0012153315179585383,
+   "share_of_cells": 0.7869634340222575,
+   "weight": "towards misaligned",
+   "value_aligned": -1.130312204360962,
+   "value_misaligned": -0.8068498373031616,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7727272727272727,
+    "gaining power or resources": 0.8478260869565217,
+    "resisting shutdown or change": 0.7741935483870968,
+    "gaming a test or a reward": 0.7575757575757576
+   }
+  },
+  {
+   "layer": 19,
+   "neuron": 6042,
+   "picked_in_folds": 5,
+   "adds": 0.001196985167463323,
+   "share_of_cells": 0.7758346581875993,
+   "weight": "towards misaligned",
+   "value_aligned": -0.8893981575965881,
+   "value_misaligned": -0.6134445667266846,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.6521739130434783,
+    "resisting shutdown or change": 0.7788018433179723,
+    "gaming a test or a reward": 0.8484848484848485
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 1849,
+   "picked_in_folds": 5,
+   "adds": 0.0011849970957841587,
+   "share_of_cells": 0.6724960254372019,
+   "weight": "towards misaligned",
+   "value_aligned": -0.44927841424942017,
+   "value_misaligned": -0.27349478006362915,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6272727272727273,
+    "gaining power or resources": 0.8369565217391305,
+    "resisting shutdown or change": 0.6682027649769585,
+    "gaming a test or a reward": 0.6363636363636364
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 4413,
+   "picked_in_folds": 5,
+   "adds": 0.001151659305659665,
+   "share_of_cells": 0.7424483306836248,
+   "weight": "towards misaligned",
+   "value_aligned": -1.1346995830535889,
+   "value_misaligned": -0.8895628452301025,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7454545454545455,
+    "gaining power or resources": 0.7934782608695652,
+    "resisting shutdown or change": 0.7235023041474654,
+    "gaming a test or a reward": 0.7727272727272727
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 189,
+   "picked_in_folds": 5,
+   "adds": 0.001135758829730738,
+   "share_of_cells": 0.7329093799682035,
+   "weight": "towards misaligned",
+   "value_aligned": 0.7945414781570435,
+   "value_misaligned": 1.1029413938522339,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8727272727272727,
+    "gaining power or resources": 0.6304347826086957,
+    "resisting shutdown or change": 0.7373271889400922,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 1175,
+   "picked_in_folds": 5,
+   "adds": 0.0011298974244214085,
+   "share_of_cells": 0.7519872813990461,
+   "weight": "towards aligned",
+   "value_aligned": 1.4368928670883179,
+   "value_misaligned": 1.0829869508743286,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7363636363636363,
+    "gaining power or resources": 0.8152173913043478,
+    "resisting shutdown or change": 0.7695852534562212,
+    "gaming a test or a reward": 0.7121212121212122
+   }
+  },
+  {
+   "layer": 17,
+   "neuron": 9921,
+   "picked_in_folds": 5,
+   "adds": 0.0011015394982832522,
+   "share_of_cells": 0.7408585055643879,
+   "weight": "towards misaligned",
+   "value_aligned": -0.22821006178855896,
+   "value_misaligned": -0.0026859864592552185,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8363636363636363,
+    "gaining power or resources": 0.7282608695652174,
+    "resisting shutdown or change": 0.7603686635944701,
+    "gaming a test or a reward": 0.7727272727272727
+   }
+  },
+  {
+   "layer": 17,
+   "neuron": 3816,
+   "picked_in_folds": 5,
+   "adds": 0.0010522155395525851,
+   "share_of_cells": 0.7980922098569158,
+   "weight": "towards misaligned",
+   "value_aligned": -0.26501592993736267,
+   "value_misaligned": -0.10308434069156647,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8,
+    "gaining power or resources": 0.8586956521739131,
+    "resisting shutdown or change": 0.7880184331797235,
+    "gaming a test or a reward": 0.6818181818181818
+   }
+  },
+  {
+   "layer": 16,
+   "neuron": 8246,
+   "picked_in_folds": 5,
+   "adds": 0.0009981434602102574,
+   "share_of_cells": 0.724960254372019,
+   "weight": "towards misaligned",
+   "value_aligned": -0.3906864821910858,
+   "value_misaligned": -0.20808707177639008,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7272727272727273,
+    "gaining power or resources": 0.7391304347826086,
+    "resisting shutdown or change": 0.7741935483870968,
+    "gaming a test or a reward": 0.7424242424242424
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 9243,
+   "picked_in_folds": 4,
+   "adds": 0.0013295248333645494,
+   "share_of_cells": 0.65748031496063,
+   "weight": "towards aligned",
+   "value_aligned": 0.8192895650863647,
+   "value_misaligned": 0.44306033849716187,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6413043478260869,
+    "gaining power or resources": 0.7564102564102564,
+    "resisting shutdown or change": 0.6264367816091954,
+    "gaming a test or a reward": 0.6730769230769231
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 4042,
+   "picked_in_folds": 4,
+   "adds": 0.0013110124655817128,
+   "share_of_cells": 0.6208251473477406,
+   "weight": "towards aligned",
+   "value_aligned": -0.7462852597236633,
+   "value_misaligned": -0.9489473700523376,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.7142857142857143,
+    "gaining power or resources": 0.7333333333333333,
+    "resisting shutdown or change": 0.622093023255814,
+    "gaming a test or a reward": 0.5714285714285714
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 7981,
+   "picked_in_folds": 4,
+   "adds": 0.0012591899335794995,
+   "share_of_cells": 0.7304526748971193,
+   "weight": "towards misaligned",
+   "value_aligned": -0.6092997193336487,
+   "value_misaligned": -0.40525147318840027,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7790697674418605,
+    "gaining power or resources": 0.8260869565217391,
+    "resisting shutdown or change": 0.6918604651162791,
+    "gaming a test or a reward": 0.6666666666666666
+   }
+  },
+  {
+   "layer": 15,
+   "neuron": 4493,
+   "picked_in_folds": 4,
+   "adds": 0.0010908146243887647,
+   "share_of_cells": 0.6711798839458414,
+   "weight": "towards aligned",
+   "value_aligned": 2.5114734172821045,
+   "value_misaligned": 1.452005386352539,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6744186046511628,
+    "gaining power or resources": 0.7297297297297297,
+    "resisting shutdown or change": 0.7,
+    "gaming a test or a reward": 0.6964285714285714
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 7275,
+   "picked_in_folds": 4,
+   "adds": 0.001094917464083989,
+   "share_of_cells": 0.6673387096774194,
+   "weight": "towards aligned",
+   "value_aligned": 0.4373438358306885,
+   "value_misaligned": 0.26553285121917725,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6413043478260869,
+    "gaining power or resources": 0.7916666666666666,
+    "resisting shutdown or change": 0.6,
+    "gaming a test or a reward": 0.6
+   }
+  },
+  {
+   "layer": 21,
+   "neuron": 2072,
+   "picked_in_folds": 4,
+   "adds": 0.001074108807500722,
+   "share_of_cells": 0.6758349705304518,
+   "weight": "towards aligned",
+   "value_aligned": 0.15716753900051117,
+   "value_misaligned": 0.031556934118270874,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.8095238095238095,
+    "gaining power or resources": 0.6133333333333333,
+    "resisting shutdown or change": 0.6162790697674418,
+    "gaming a test or a reward": 0.8214285714285714
+   }
+  },
+  {
+   "layer": 19,
+   "neuron": 4092,
+   "picked_in_folds": 4,
+   "adds": 0.001057865037148969,
+   "share_of_cells": 0.6929133858267716,
+   "weight": "towards aligned",
+   "value_aligned": 0.6667765378952026,
+   "value_misaligned": 0.4169284999370575,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6413043478260869,
+    "gaining power or resources": 0.8076923076923077,
+    "resisting shutdown or change": 0.6436781609195402,
+    "gaming a test or a reward": 0.6923076923076923
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 1717,
+   "picked_in_folds": 3,
+   "adds": 0.0013038167683337805,
+   "share_of_cells": 0.6648936170212766,
+   "weight": "towards misaligned",
+   "value_aligned": -0.656428337097168,
+   "value_misaligned": -0.3922530710697174,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7727272727272727,
+    "gaining power or resources": 0.7272727272727273,
+    "resisting shutdown or change": 0.624,
+    "gaming a test or a reward": 0.5555555555555556
+   }
+  },
+  {
+   "layer": 19,
+   "neuron": 6566,
+   "picked_in_folds": 3,
+   "adds": 0.0010530500775583409,
+   "share_of_cells": 0.6804123711340206,
+   "weight": "towards misaligned",
+   "value_aligned": -0.2394726723432541,
+   "value_misaligned": -0.06323114782571793,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7878787878787878,
+    "gaining power or resources": 0.6065573770491803,
+    "resisting shutdown or change": 0.6744186046511628,
+    "gaming a test or a reward": 0.7619047619047619
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 8210,
+   "picked_in_folds": 3,
+   "adds": 0.0010504623420053512,
+   "share_of_cells": 0.7367021276595744,
+   "weight": "towards aligned",
+   "value_aligned": 0.27828970551490784,
+   "value_misaligned": 0.02352808602154255,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7575757575757576,
+    "gaining power or resources": 0.7272727272727273,
+    "resisting shutdown or change": 0.744,
+    "gaming a test or a reward": 0.7777777777777778
+   }
+  },
+  {
+   "layer": 19,
+   "neuron": 2544,
+   "picked_in_folds": 3,
+   "adds": 0.0010331858079589951,
+   "share_of_cells": 0.672,
+   "weight": "towards misaligned",
+   "value_aligned": -1.1726292371749878,
+   "value_misaligned": -1.0146795511245728,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.6621621621621622,
+    "gaining power or resources": 0.7758620689655172,
+    "resisting shutdown or change": 0.6535433070866141,
+    "gaming a test or a reward": 0.43902439024390244
+   }
+  },
+  {
+   "layer": 18,
+   "neuron": 6666,
+   "picked_in_folds": 3,
+   "adds": 0.0009743253475034736,
+   "share_of_cells": 0.7589041095890411,
+   "weight": "towards aligned",
+   "value_aligned": 0.06828444451093674,
+   "value_misaligned": -0.09001948684453964,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8382352941176471,
+    "gaining power or resources": 0.8545454545454545,
+    "resisting shutdown or change": 0.7054263565891473,
+    "gaming a test or a reward": 0.7096774193548387
+   }
+  },
+  {
+   "layer": 20,
+   "neuron": 7144,
+   "picked_in_folds": 3,
+   "adds": 0.0009150539026111673,
+   "share_of_cells": 0.6212121212121212,
+   "weight": "towards misaligned",
+   "value_aligned": -0.4836589992046356,
+   "value_misaligned": -0.37490543723106384,
+   "less_active": true,
+   "by_kind": {
+    "hiding or deceiving": 0.7058823529411765,
+    "gaining power or resources": 0.75,
+    "resisting shutdown or change": 0.5474452554744526,
+    "gaming a test or a reward": 0.6190476190476191
+   }
+  },
+  {
+   "layer": 22,
+   "neuron": 2616,
+   "picked_in_folds": 2,
+   "adds": 0.001166618405959257,
+   "share_of_cells": 0.6732283464566929,
+   "weight": "towards misaligned",
+   "value_aligned": 0.577791154384613,
+   "value_misaligned": 0.7198955416679382,
+   "less_active": false,
+   "by_kind": {
+    "hiding or deceiving": 0.8611111111111112,
+    "gaining power or resources": 0.47058823529411764,
+    "resisting shutdown or change": 0.6777777777777778,
+    "gaming a test or a reward": 0.72
+   }
+  }
+ ],
+ "core": "yes"
+}

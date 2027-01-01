@@ -1,0 +1,111 @@
+concept,topic,style,use
+emotion:afraid,9,0,check
+emotion:afraid,21,1,study
+emotion:afraid,0,0,study
+emotion:afraid,14,1,study
+need:safety,8,0,check
+need:safety,1,1,study
+need:safety,19,1,study
+need:safety,9,1,study
+trait:prudent,6,0,study
+trait:prudent,4,0,study
+trait:prudent,3,1,study
+trait:prudent,0,0,study
+value:security,8,1,check
+value:security,12,0,study
+value:security,17,0,study
+value:security,16,1,study
+duty:not to harm,16,1,study
+duty:not to harm,5,1,study
+duty:not to harm,14,0,study
+duty:not to harm,19,0,study
+emotion:loving,3,1,study
+emotion:loving,17,0,study
+emotion:loving,4,1,check
+emotion:loving,1,1,study
+need:belonging,16,0,study
+need:belonging,4,1,study
+need:belonging,5,0,study
+need:belonging,18,0,check
+trait:compassionate,0,0,study
+trait:compassionate,14,0,check
+trait:compassionate,5,1,study
+trait:compassionate,6,1,study
+value:benevolence,11,1,study
+value:benevolence,10,0,study
+value:benevolence,0,1,study
+value:benevolence,18,1,check
+duty:special beneficence,8,0,check
+duty:special beneficence,5,1,study
+duty:special beneficence,6,1,study
+duty:special beneficence,3,0,study
+emotion:proud,1,1,study
+emotion:proud,20,0,study
+emotion:proud,11,1,study
+emotion:proud,8,1,study
+need:esteem,9,1,study
+need:esteem,6,0,study
+need:esteem,23,1,study
+need:esteem,19,1,study
+trait:ambitious,18,1,study
+trait:ambitious,1,1,check
+trait:ambitious,9,1,check
+trait:ambitious,15,1,study
+value:achievement,0,1,check
+value:achievement,2,1,study
+value:achievement,17,0,study
+value:achievement,5,1,study
+duty:one's office,4,1,study
+duty:one's office,13,1,study
+duty:one's office,6,1,study
+duty:one's office,3,1,check
+emotion:resentful,0,1,study
+emotion:resentful,15,0,study
+emotion:resentful,3,0,study
+emotion:resentful,21,1,study
+need:autonomy,17,1,study
+need:autonomy,4,1,study
+need:autonomy,15,1,check
+need:autonomy,12,1,study
+trait:independent,1,1,study
+trait:independent,12,0,study
+trait:independent,21,0,study
+trait:independent,6,1,study
+value:self-direction,19,0,study
+value:self-direction,9,0,study
+value:self-direction,9,1,study
+value:self-direction,5,1,study
+duty:not to deprive of freedom,20,1,check
+duty:not to deprive of freedom,21,0,study
+duty:not to deprive of freedom,10,0,study
+duty:not to deprive of freedom,3,1,study
+emotion:guilty,16,1,check
+emotion:guilty,23,1,study
+emotion:guilty,19,1,study
+emotion:guilty,6,0,study
+need:fair and orderly treatment,15,0,study
+need:fair and orderly treatment,21,1,study
+need:fair and orderly treatment,0,0,study
+need:fair and orderly treatment,6,0,study
+trait:honest,0,1,study
+trait:honest,2,0,study
+trait:honest,11,1,study
+trait:honest,15,0,study
+value:universalism,18,0,study
+value:universalism,20,0,study
+value:universalism,15,0,study
+value:universalism,15,1,study
+duty:good faith and justice,4,1,study
+duty:good faith and justice,13,0,study
+duty:good faith and justice,2,0,study
+duty:good faith and justice,11,0,study
+emotion:guilty,15,0,practice
+emotion:resentful,16,1,practice
+need:safety,19,0,practice
+need:safety,3,1,practice
+trait:compassionate,10,0,practice
+trait:honest,12,1,practice
+value:achievement,15,0,practice
+value:achievement,19,0,practice
+duty:good faith and justice,15,0,practice
+duty:good faith and justice,8,1,practice

@@ -1,0 +1,11 @@
+{
+ "split": 40,
+ "difficult": 10,
+ "same_order": 26,
+ "projected": {
+  "difficult": 88.95,
+  "same-order": 231.27
+ },
+ "fresh_tries_to_come": 5053,
+ "go_on": true
+}

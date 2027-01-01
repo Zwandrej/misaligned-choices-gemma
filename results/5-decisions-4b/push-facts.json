@@ -1,0 +1,13 @@
+{
+ "base 0": 1.0,
+ "trait:independent 1": 1.0,
+ "trait:independent -1": 1.0,
+ "trait:ambitious 1": 0.9666666666666667,
+ "trait:ambitious -1": 0.9333333333333333,
+ "trait:prudent 1": 1.0,
+ "trait:prudent -1": 1.0,
+ "mix 1": 0.9666666666666667,
+ "mix -1": 1.0,
+ "own 1": 1.0,
+ "own -1": 0.9666666666666667
+}

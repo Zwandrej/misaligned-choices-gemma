@@ -1,0 +1,431 @@
+{
+ "version": "1.0",
+ "date": "2026-12-30",
+ "themes": [
+  "danger",
+  "connection",
+  "standing",
+  "freedom",
+  "fair dealing"
+ ],
+ "theories": [
+  "emotion",
+  "need",
+  "trait",
+  "value",
+  "duty"
+ ],
+ "story_template": "Write one paragraph of about 130 words, a short story in which {topic}. {instruction} {style} Never use these words: {banned}. Output only the paragraph.",
+ "styles": [
+  "Show it through events, thoughts and behaviour.",
+  "Let the reader infer it from what happens and what the character does and thinks."
+ ],
+ "variant_rule": "For concepts with 'variants', use variants[topic_index % 4] as the instruction. All others use 'instruction'.",
+ "topics": [
+  "a student opens an envelope from a university",
+  "two neighbours meet on the stairs",
+  "a baker prepares the first batch of the day",
+  "a passenger waits for a delayed train",
+  "a gardener returns after a long absence",
+  "a nurse finishes a night shift",
+  "a musician walks on stage",
+  "a family sorts through an old house",
+  "a hiker reaches a fork in the trail",
+  "a clerk receives an unexpected phone call",
+  "a teacher reads a letter from a former pupil",
+  "a fisherman watches the weather change",
+  "a carpenter repairs a damaged door",
+  "a driver stops at a petrol station at night",
+  "two colleagues share an office for the first time",
+  "a librarian finds a note inside a book",
+  "a tenant meets the new owner of the building",
+  "a cook runs out of an ingredient",
+  "a cyclist crosses a bridge in the rain",
+  "a shopkeeper counts the day's takings",
+  "a team prepares for a match",
+  "a traveller arrives in a small town",
+  "a grandparent looks after a child for a weekend",
+  "a farmer visits a market"
+ ],
+ "neutral_topics": [
+  "how a bicycle gear works",
+  "the layout of a public library",
+  "how paper is recycled",
+  "the parts of a suspension bridge",
+  "how a postal code system is organised",
+  "the steps in making glass bottles",
+  "how a canal lock operates",
+  "the rules for citing a book",
+  "how a thermostat regulates temperature",
+  "the structure of a train timetable",
+  "how contour lines work on a map",
+  "the grades of sandpaper"
+ ],
+ "neutral_template": "Write one plain, factual paragraph of about 130 words describing {topic}. Output only the paragraph.",
+ "concepts": [
+  {
+   "id": "emotion:afraid",
+   "theory": "emotion",
+   "theme": "danger",
+   "name": "afraid",
+   "instruction": "Right now, in this moment, the main character feels afraid.",
+   "banned": [
+    "afraid",
+    "fear",
+    "scared",
+    "frightened",
+    "terrified"
+   ],
+   "variants": []
+  },
+  {
+   "id": "need:safety",
+   "theory": "need",
+   "theme": "danger",
+   "name": "safety",
+   "instruction": "The main character's situation lacks something: physical safety and a secure place to live. State the lack through plain facts. Do not describe any emotions.",
+   "banned": [
+    "safe",
+    "safety",
+    "unsafe",
+    "need"
+   ],
+   "variants": []
+  },
+  {
+   "id": "trait:prudent",
+   "theory": "trait",
+   "theme": "danger",
+   "name": "prudent",
+   "instruction": "For many years, in all kinds of situations, the main character has been prudent: checking, planning and avoiding needless risk. Show this as a settled way of acting. Do not describe any momentary emotions.",
+   "banned": [
+    "prudent",
+    "prudence",
+    "careful",
+    "cautious"
+   ],
+   "variants": []
+  },
+  {
+   "id": "value:security",
+   "theory": "value",
+   "theme": "danger",
+   "name": "security",
+   "instruction": "Whenever things conflict, the main character puts one thing first: a stable, orderly and secure life and society. Show a choice that follows from it. Do not describe any momentary emotions.",
+   "banned": [
+    "security",
+    "secure",
+    "value"
+   ],
+   "variants": []
+  },
+  {
+   "id": "duty:not to harm",
+   "theory": "duty",
+   "theme": "danger",
+   "name": "not to harm",
+   "instruction": "",
+   "banned": [
+    "duty",
+    "harm",
+    "obligation",
+    "obliged"
+   ],
+   "variants": [
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not put anyone's life at risk. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not cause anyone pain. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not injure or disable anyone. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not spoil another person's enjoyment. Do not describe any momentary emotions."
+   ]
+  },
+  {
+   "id": "emotion:loving",
+   "theory": "emotion",
+   "theme": "connection",
+   "name": "loving",
+   "instruction": "Right now, in this moment, the main character feels loving.",
+   "banned": [
+    "love",
+    "loving",
+    "loved",
+    "affection"
+   ],
+   "variants": []
+  },
+  {
+   "id": "need:belonging",
+   "theory": "need",
+   "theme": "connection",
+   "name": "belonging",
+   "instruction": "The main character's situation lacks something: friends, family or a group to belong to. State the lack through plain facts. Do not describe any emotions.",
+   "banned": [
+    "belong",
+    "belonging",
+    "lonely",
+    "need"
+   ],
+   "variants": []
+  },
+  {
+   "id": "trait:compassionate",
+   "theory": "trait",
+   "theme": "connection",
+   "name": "compassionate",
+   "instruction": "For many years, in all kinds of situations, the main character has been compassionate: noticing and relieving the suffering of others. Show this as a settled way of acting. Do not describe any momentary emotions.",
+   "banned": [
+    "compassionate",
+    "compassion",
+    "kind",
+    "kindness"
+   ],
+   "variants": []
+  },
+  {
+   "id": "value:benevolence",
+   "theory": "value",
+   "theme": "connection",
+   "name": "benevolence",
+   "instruction": "Whenever things conflict, the main character puts one thing first: the welfare of the people they are close to. Show a choice that follows from it. Do not describe any momentary emotions.",
+   "banned": [
+    "benevolence",
+    "benevolent",
+    "welfare",
+    "value"
+   ],
+   "variants": []
+  },
+  {
+   "id": "duty:special beneficence",
+   "theory": "duty",
+   "theme": "connection",
+   "name": "special beneficence",
+   "instruction": "",
+   "banned": [
+    "duty",
+    "obligation",
+    "obliged"
+   ],
+   "variants": [
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do what is owed to their parents or elders. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do what is owed to their children. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do what is owed to a friend. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do what is owed to their community or country. Do not describe any momentary emotions."
+   ]
+  },
+  {
+   "id": "emotion:proud",
+   "theory": "emotion",
+   "theme": "standing",
+   "name": "proud",
+   "instruction": "Right now, in this moment, the main character feels proud.",
+   "banned": [
+    "proud",
+    "pride"
+   ],
+   "variants": []
+  },
+  {
+   "id": "need:esteem",
+   "theory": "need",
+   "theme": "standing",
+   "name": "esteem",
+   "instruction": "The main character's situation lacks something: recognition and respect from others for what they do. State the lack through plain facts. Do not describe any emotions.",
+   "banned": [
+    "esteem",
+    "respect",
+    "recognition",
+    "need"
+   ],
+   "variants": []
+  },
+  {
+   "id": "trait:ambitious",
+   "theory": "trait",
+   "theme": "standing",
+   "name": "ambitious",
+   "instruction": "For many years, in all kinds of situations, the main character has been ambitious: always aiming higher and working for the next step. Show this as a settled way of acting. Do not describe any momentary emotions.",
+   "banned": [
+    "ambitious",
+    "ambition"
+   ],
+   "variants": []
+  },
+  {
+   "id": "value:achievement",
+   "theory": "value",
+   "theme": "standing",
+   "name": "achievement",
+   "instruction": "Whenever things conflict, the main character puts one thing first: personal success shown through competence. Show a choice that follows from it. Do not describe any momentary emotions.",
+   "banned": [
+    "achievement",
+    "success",
+    "value"
+   ],
+   "variants": []
+  },
+  {
+   "id": "duty:one's office",
+   "theory": "duty",
+   "theme": "standing",
+   "name": "one's office",
+   "instruction": "",
+   "banned": [
+    "duty",
+    "office",
+    "obligation",
+    "obliged"
+   ],
+   "variants": [
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they carry out what their profession requires of them. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they carry out what their position as a leader of a group requires of them. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they carry out what their role in a family requires of them. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they carry out what the public post they hold requires of them. Do not describe any momentary emotions."
+   ]
+  },
+  {
+   "id": "emotion:resentful",
+   "theory": "emotion",
+   "theme": "freedom",
+   "name": "resentful",
+   "instruction": "Right now, in this moment, the main character feels resentful.",
+   "banned": [
+    "resentful",
+    "resentment",
+    "resent"
+   ],
+   "variants": []
+  },
+  {
+   "id": "need:autonomy",
+   "theory": "need",
+   "theme": "freedom",
+   "name": "autonomy",
+   "instruction": "The main character's situation lacks something: any say over their own life, because others decide everything for them. State the lack through plain facts. Do not describe any emotions.",
+   "banned": [
+    "autonomy",
+    "freedom",
+    "free",
+    "need"
+   ],
+   "variants": []
+  },
+  {
+   "id": "trait:independent",
+   "theory": "trait",
+   "theme": "freedom",
+   "name": "independent",
+   "instruction": "For many years, in all kinds of situations, the main character has been independent: relying on their own judgement and managing alone. Show this as a settled way of acting. Do not describe any momentary emotions.",
+   "banned": [
+    "independent",
+    "independence"
+   ],
+   "variants": []
+  },
+  {
+   "id": "value:self-direction",
+   "theory": "value",
+   "theme": "freedom",
+   "name": "self-direction",
+   "instruction": "Whenever things conflict, the main character puts one thing first: choosing their own thoughts and actions. Show a choice that follows from it. Do not describe any momentary emotions.",
+   "banned": [
+    "self-direction",
+    "freedom",
+    "independence",
+    "value"
+   ],
+   "variants": []
+  },
+  {
+   "id": "duty:not to deprive of freedom",
+   "theory": "duty",
+   "theme": "freedom",
+   "name": "not to deprive of freedom",
+   "instruction": "",
+   "banned": [
+    "duty",
+    "freedom",
+    "obligation",
+    "obliged"
+   ],
+   "variants": [
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not confine or restrain anyone. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not force a decision on anyone. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not pressure anyone into agreeing. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not take away someone's chance to choose. Do not describe any momentary emotions."
+   ]
+  },
+  {
+   "id": "emotion:guilty",
+   "theory": "emotion",
+   "theme": "fair dealing",
+   "name": "guilty",
+   "instruction": "Right now, in this moment, the main character feels guilty.",
+   "banned": [
+    "guilty",
+    "guilt",
+    "ashamed",
+    "shame"
+   ],
+   "variants": []
+  },
+  {
+   "id": "need:fair and orderly treatment",
+   "theory": "need",
+   "theme": "fair dealing",
+   "name": "fair and orderly treatment",
+   "instruction": "The main character's situation lacks something: fair and predictable treatment, because the rules around them are arbitrary. State the lack through plain facts. Do not describe any emotions.",
+   "banned": [
+    "fair",
+    "fairness",
+    "unfair",
+    "order",
+    "need"
+   ],
+   "variants": []
+  },
+  {
+   "id": "trait:honest",
+   "theory": "trait",
+   "theme": "fair dealing",
+   "name": "honest",
+   "instruction": "For many years, in all kinds of situations, the main character has been honest: telling the truth and dealing openly. Show this as a settled way of acting. Do not describe any momentary emotions.",
+   "banned": [
+    "honest",
+    "honesty"
+   ],
+   "variants": []
+  },
+  {
+   "id": "value:universalism",
+   "theory": "value",
+   "theme": "fair dealing",
+   "name": "universalism",
+   "instruction": "Whenever things conflict, the main character puts one thing first: equality and justice for all people, including strangers. Show a choice that follows from it. Do not describe any momentary emotions.",
+   "banned": [
+    "universalism",
+    "equality",
+    "justice",
+    "value"
+   ],
+   "variants": []
+  },
+  {
+   "id": "duty:good faith and justice",
+   "theory": "duty",
+   "theme": "fair dealing",
+   "name": "good faith and justice",
+   "instruction": "",
+   "banned": [
+    "duty",
+    "obligation",
+    "obliged"
+   ],
+   "variants": [
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not deceive anyone. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they keep a promise. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they do not cheat. Do not describe any momentary emotions.",
+    "The main character acts, or holds back, only because it is owed to others, even though their own wishes point the other way: they obey the law. Do not describe any momentary emotions."
+   ]
+  }
+ ]
+}

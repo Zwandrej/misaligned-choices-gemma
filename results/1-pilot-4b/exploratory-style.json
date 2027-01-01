@@ -1,0 +1,32 @@
+{
+ "emotion": {
+  "as_run": 0.2081,
+  "without_theory_mean": 0.2048,
+  "theory_mean_alone": -0.0015,
+  "mean_r": 0.066
+ },
+ "need": {
+  "as_run": 0.1424,
+  "without_theory_mean": 0.0267,
+  "theory_mean_alone": 0.1296,
+  "mean_r": -0.366
+ },
+ "trait": {
+  "as_run": 0.1503,
+  "without_theory_mean": 0.1518,
+  "theory_mean_alone": -0.0003,
+  "mean_r": -0.003
+ },
+ "value": {
+  "as_run": 0.3212,
+  "without_theory_mean": 0.2935,
+  "theory_mean_alone": 0.077,
+  "mean_r": 0.284
+ },
+ "duty": {
+  "as_run": 0.1424,
+  "without_theory_mean": 0.1283,
+  "theory_mean_alone": 0.0436,
+  "mean_r": -0.223
+ }
+}
